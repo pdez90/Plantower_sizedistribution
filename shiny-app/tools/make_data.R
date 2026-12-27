@@ -99,8 +99,8 @@ q <- src("recovery"); names(q) <- gsub("[.]", "_", names(q)); out(q[q$true_midpo
 
 q <- src("dry"); q <- q[q$version == "hours, PurpleAir at least 0.5" & q$kappa == "all" & q$site == "All (6 places)", ]     # error reduction without the attenuation, by humidity at the laser
 out(data.frame(laser_humidity = q$laser_RH, hours = q$hours, error_reduction = q$gain, lo = q$lo, hi = q$hi, expected_from_growth = q[["expected: Figure 5 + growth"]]), "small_particles_by_humidity")
-one <- function(k, group) { x <- src(k); x <- x[x$case == "Final: instrument-specific size errors" & x$true_midpoint == "0.25", ]
-  data.frame(site = if (group) "Combined" else nm(x$site), median_estimate = x$median, lo = x$lo, hi = x$hi, at_or_below_0_20 = x[["at_or_below_0.20"]]) }
+one <- function(k, group) { x <- src(k); x <- x[x$true_midpoint == "0.25", ]; z <- x[x$case == "noise only", ]; x <- x[x$case == "Final: instrument-specific size errors", ]
+  data.frame(site = if (group) "Combined" else nm(x$site), median_estimate = x$median, lo = x$lo, hi = x$hi, at_or_below_0_20 = x[["at_or_below_0.20"]], noise_only_at_or_below_0_20 = z[["at_or_below_0.20"]][if (group) 1 else match(x$site, z$site)]) }
 out(rbind(one("errors_all", TRUE), one("errors_one", FALSE)), "small_particles_supported_errors")                          # simulations with diameter errors supported for each instrument
 
 ## Better optical models: prediction of PurpleAir readings and local calibration, as changes from the physical model
