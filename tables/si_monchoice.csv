@@ -1,0 +1,8 @@
+"Quantity","Days","Designated monitor","Median, same days","Median, all days (days)"
+"R2 of modeled optical response with the ratio, Rubidoux","141","0.41 (0.18 to 0.61)","0.44 (0.19 to 0.62)","0.30 (0.19 to 0.43) (324)"
+"R2 of modeled optical response with the ratio, Look Rock","198","0.33 (0.20 to 0.48)","0.31 (0.17 to 0.46)","0.24 (0.12 to 0.44) (218)"
+"R2 of modeled optical response with the ratio, South DeKalb","243","0.18 (0.06 to 0.32)","0.18 (0.06 to 0.33)","0.17 (0.06 to 0.32) (261)"
+"MAE of calibration from M1 to M2, Rubidoux","50","4.15 to 3.40","4.02 to 3.49","1.88 to 1.91 (161)"
+"MAE of calibration from M1 to M2, Look Rock","121","0.96 to 0.98","0.98 to 1.01","0.97 to 0.99 (159)"
+"MAE of calibration from M1 to M2, South DeKalb","213","0.83 to 0.80","0.83 to 0.80","0.83 to 0.80 (213)"
+"Reduction in MAE at Rubidoux","50","0.75 (-4.3 to 1.9)","0.53 (-4.8 to 1.7)","-0.03 (-0.16 to 0.05) (161)"

@@ -1,0 +1,24 @@
+# baseline_comparisons.R      EXPLORATORY: comparisons between model types were not the question set in flexible_models_plan.md.
+# Flexible baselines (no aerosol data) against the linear models and the EPA correction, on identical station-days. Same models, folds, seeds and week draws as flexible_models_check.R; no new model.
+# Predictions are recomputed with that script's own functions and must match its saved scores. Requested on 2026-12-23. Writes output/baseline_* only (the sourced step rewrites its own outputs, unchanged).
+HERE1 <- "./aim1_composition"
+source(file.path(HERE1,"flexible_models_setup.R"))
+SV <- fread(O("flexible_scores.csv")); near <- function(e,tst,k) { p <- strsplit(k,"|",fixed=TRUE)[[1]]; a <- SV; a <- a[a$test==tst&a$type==p[1]&a$model==p[2]]; max(abs(e[k,a$site]-a$value)) }
+k1 <- c("Linear|M1","Linear|M2","Linear|M3","Linear|M4","GAM|M1","Nonlinear|M1"); k2 <- c("Linear|M1","Linear|M3","GAM|M1","Nonlinear|M1"); sp <- function(k) strsplit(k,"|",fixed=TRUE)[[1]]
+S5 <- SITES; one1 <- function(d,k,H=NULL,mm=0) { p <- sp(k); months_pred(d,p[1],AE[[p[2]]],"cal",H=H,minn=mm) }; one2 <- function(d,k,H=NULL) { p <- sp(k); sites_pred(d,p[1],AE[[p[2]]],H=H) }
+r1 <- mclapply(k1,function(k) one1(C,k),mc.cores=NC,mc.preschedule=FALSE); r2p <- mclapply(k2,function(k) one2(G5,k),mc.cores=NC,mc.preschedule=FALSE); names(r1) <- k1; names(r2p) <- k2
+# Everything is scored in ug/m3. The EPA correction is negative on 13 of 1,176 days (low readings, high humidity); these are kept, as in the paper.
+mae <- function(d,P,ix) { a <- vapply(ix,function(i) colMeans(abs(P[i,,drop=FALSE]-d$ref[i]),na.rm=TRUE),numeric(ncol(P))); cbind(a,Mean=rowMeans(a)) }
+P1 <- exp(sapply(r1,`[[`,"P")); P2 <- exp(sapply(r2p,`[[`,"P")); stopifnot(!anyNA(P1),!anyNA(P2)); EPA <- function(d) .524*d$pa-.0862*100*d$rh+5.75; stopifnot(all(is.finite(EPA(G5))))
+P2 <- cbind(P2,`EPA correction`=EPA(G5)); e1 <- mae(C,P1,ixf(C,S3)); e2 <- mae(G5,P2,ixf(G5,S5))
+stopifnot(all(vapply(k1,function(k) near(e1,"months, calibration MAE",k),0)<1e-9),all(vapply(k2,function(k) near(e2,"stations, calibration MAE",k),0)<1e-9)); cat("Recomputed predictions match the saved scores\n")
+L5 <- loso(G5); stopifnot(max(abs(L5[["EPA correction"]]-P2[,"EPA correction"]))<1e-9); TS <- fread(O("transfer_scores.csv")); cat("\nStation-days in the paper's transfer table (Main) and in this test\n"); print(merge(TS[set=="Main"&model=="EPA correction",.(site,n_paper=n,EPA_paper=MAE)],data.table(site=S5,n_here=as.vector(table(factor(G5$site,S5))),EPA_here=e2["EPA correction",S5]),by="site"))
+cat("\nMAE, held-out months, 533 days\n"); print(round(e1,3)); cat("\nMAE, held-out stations, every model on the same",nrow(G5),"station-days\n"); print(round(e2,3)); fwrite(cbind(C[,.(site,day,ref)],P1),O("baseline_pred_months.csv")); fwrite(cbind(G5[,.(site,day,ref)],P2),O("baseline_pred_stations.csv"))
+D1 <- draws(C,S3,B,21); D2 <- draws(G5,S5,B,22); b1 <- mclapply(D1,function(j) mae(C,P1,j),mc.cores=NC); b2 <- mclapply(D2,function(j) mae(G5,P2,j),mc.cores=NC)
+rf1 <- ok(mclapply(D1[1:BR],function(j) { z <- C[unlist(j,use.names=FALSE)]; P <- sapply(k1,function(k) one1(z,k,H=if(k=="Nonlinear|M1") r1[[k]]$H,mm=MINREF)$P); P <- exp(P); colnames(P) <- k1; mae(z,P,ixf(z,S3)) },mc.cores=NC,mc.preschedule=FALSE),"months")
+rf2 <- ok(mclapply(D2[1:BR],function(j) { z <- G5[unlist(j,use.names=FALSE)]; P <- sapply(k2,function(k) one2(z,k,H=if(k=="Nonlinear|M1") r2p[[k]]$H)$P); P <- exp(P); colnames(P) <- k2; P <- cbind(P,`EPA correction`=EPA(z)); mae(z,P,ixf(z,S5)) },mc.cores=NC,mc.preschedule=FALSE),"stations"); say("refits done",length(rf1),length(rf2))
+cmp <- function(test,e,bo,rf,flex,others,S) rbindlist(lapply(flex,function(a) rbindlist(lapply(others,function(b) { row <- function(lab,g) { F <- q95(vapply(bo,g,0)); R <- q95(vapply(rf,g,0)); data.table(test=test,flexible=a,against=b,site=lab,MAE_flex=NA_real_,MAE_other=NA_real_,cut=g(e),lo=F[1],hi=F[2],refit_lo=R[1],refit_hi=R[2]) }
+  x <- rbindlist(c(lapply(c(S,"Mean"),function(s) row(s,function(m) m[b,s]-m[a,s])[,`:=`(MAE_flex=e[a,s],MAE_other=e[b,s])]),lapply(S,function(s) row(paste("Mean without",s),function(m) mean(m[b,setdiff(S,s)]-m[a,setdiff(S,s)]))))); x }))))
+FX <- c("GAM|M1","Nonlinear|M1"); A <- rbind(cmp("months",e1,b1,rf1,FX,k1[1:4],S3),cmp("stations",e2,b2,rf2,FX,c("Linear|M1","Linear|M3","EPA correction"),S5)); fwrite(A,O("baseline_comparisons.csv")); options(datatable.print.nrows=300)
+cat("\nCut in MAE from the flexible baseline (positive = flexible baseline better): estimate (fixed-model 95%) [refitted 95%]\n"); for(tt in unique(A$test)) { cat("\n##",tt,"\n"); print(A[test==tt,.(flexible,against,site,MAE_flex=round(MAE_flex,3),MAE_other=round(MAE_other,3),cut=sprintf("%+.3f (%+.3f, %+.3f) [%+.3f, %+.3f]",cut,lo,hi,refit_lo,refit_hi))]) }
+say("finished"); cat("DONE\n")

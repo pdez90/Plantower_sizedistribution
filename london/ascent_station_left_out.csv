@@ -1,0 +1,97 @@
+case,left_out,model,quantity,value,lo,hi
+ASCENT to London,LookRock,M1,first humidity: all stations,1.70772698188826,1.3778595164043,2.13967619473344
+ASCENT to London,LookRock,M1,first humidity: station left out,1.33794712683725,1.14557275876416,1.62911982153099
+ASCENT to London,LookRock,M1,first humidity: change,-0.369779855051013,-0.615320116679163,-0.151474112870611
+ASCENT to London,LookRock,M1,corrected humidity: all stations,1.72953930023712,1.39402617470102,2.17608995744962
+ASCENT to London,LookRock,M1,corrected humidity: station left out,1.33802193373106,1.14557513637732,1.62923657580472
+ASCENT to London,LookRock,M1,corrected humidity: change,-0.391517366506058,-0.645316069046837,-0.16969260856611
+ASCENT to London,LookRock,M1,all stations: corrected minus first,0.0218123183488561,-0.00200879001072924,0.0503158917766491
+ASCENT to London,LookRock,M1,change: corrected minus first,-0.0217375114550449,-0.0501114429135619,0.00189746108334862
+ASCENT to London,LookRock,M4,first humidity: all stations,1.69425711337802,1.39953675365888,2.12429966738164
+ASCENT to London,LookRock,M4,first humidity: station left out,1.3435543061669,1.1662276752224,1.61806489437397
+ASCENT to London,LookRock,M4,first humidity: change,-0.350702807211122,-0.616949779015644,-0.141508587065941
+ASCENT to London,LookRock,M4,corrected humidity: all stations,1.7208167311698,1.41100993928692,2.16062522625413
+ASCENT to London,LookRock,M4,corrected humidity: station left out,1.34365155870045,1.16631242323277,1.61838967530752
+ASCENT to London,LookRock,M4,corrected humidity: change,-0.377165172469348,-0.647572148080588,-0.157433567696823
+ASCENT to London,LookRock,M4,all stations: corrected minus first,0.0265596177917742,0.00162084817754652,0.0501664623084911
+ASCENT to London,LookRock,M4,change: corrected minus first,-0.0264623652582254,-0.0501606826694676,-0.00169555921838742
+ASCENT to London,Rubidoux,M1,first humidity: all stations,1.70772698188826,1.3778595164043,2.13967619473344
+ASCENT to London,Rubidoux,M1,first humidity: station left out,2.19643677363183,1.65491497192669,2.81487305538645
+ASCENT to London,Rubidoux,M1,first humidity: change,0.488709791743564,0.243864523177723,0.757890023778556
+ASCENT to London,Rubidoux,M1,corrected humidity: all stations,1.72953930023712,1.39402617470102,2.17608995744962
+ASCENT to London,Rubidoux,M1,corrected humidity: station left out,2.22016999077097,1.67934345043429,2.85071110173159
+ASCENT to London,Rubidoux,M1,corrected humidity: change,0.490630690533854,0.250988767250234,0.763318676255099
+ASCENT to London,Rubidoux,M1,all stations: corrected minus first,0.0218123183488561,-0.00200879001072924,0.0503158917766491
+ASCENT to London,Rubidoux,M1,change: corrected minus first,0.00192089879029056,-0.025534661793395,0.0335520394199041
+ASCENT to London,Rubidoux,M4,first humidity: all stations,1.69425711337802,1.39953675365888,2.12429966738164
+ASCENT to London,Rubidoux,M4,first humidity: station left out,2.61459699127277,1.86259949495687,3.39614816028295
+ASCENT to London,Rubidoux,M4,first humidity: change,0.920339877894743,0.39401960466669,1.44867442447446
+ASCENT to London,Rubidoux,M4,corrected humidity: all stations,1.7208167311698,1.41100993928692,2.16062522625413
+ASCENT to London,Rubidoux,M4,corrected humidity: station left out,2.61836243167803,1.8692475453823,3.40502896249188
+ASCENT to London,Rubidoux,M4,corrected humidity: change,0.89754570050823,0.386198104213166,1.42548285888481
+ASCENT to London,Rubidoux,M4,all stations: corrected minus first,0.0265596177917742,0.00162084817754652,0.0501664623084911
+ASCENT to London,Rubidoux,M4,change: corrected minus first,-0.0227941773865135,-0.068296519832084,0.0251901062207165
+ASCENT to London,SouthDeKalb,M1,first humidity: all stations,1.70772698188826,1.3778595164043,2.13967619473344
+ASCENT to London,SouthDeKalb,M1,first humidity: station left out,1.97867504955037,1.62650163850697,2.4228578108409
+ASCENT to London,SouthDeKalb,M1,first humidity: change,0.270948067662105,0.139719203338117,0.430648822907745
+ASCENT to London,SouthDeKalb,M1,corrected humidity: all stations,1.72953930023712,1.39402617470102,2.17608995744962
+ASCENT to London,SouthDeKalb,M1,corrected humidity: station left out,1.98820345375219,1.62826853807315,2.43467573477823
+ASCENT to London,SouthDeKalb,M1,corrected humidity: change,0.258664153515073,0.131546636775025,0.40932970877342
+ASCENT to London,SouthDeKalb,M1,all stations: corrected minus first,0.0218123183488561,-0.00200879001072924,0.0503158917766491
+ASCENT to London,SouthDeKalb,M1,change: corrected minus first,-0.0122839141470323,-0.0364651935836099,0.00802661498853864
+ASCENT to London,SouthDeKalb,M4,first humidity: all stations,1.69425711337802,1.39953675365888,2.12429966738164
+ASCENT to London,SouthDeKalb,M4,first humidity: station left out,2.00114121177135,1.66296313565655,2.46663156669078
+ASCENT to London,SouthDeKalb,M4,first humidity: change,0.306884098393323,0.136080350359503,0.514691702583675
+ASCENT to London,SouthDeKalb,M4,corrected humidity: all stations,1.7208167311698,1.41100993928692,2.16062522625413
+ASCENT to London,SouthDeKalb,M4,corrected humidity: station left out,2.00990857595729,1.66476619309467,2.47180411060891
+ASCENT to London,SouthDeKalb,M4,corrected humidity: change,0.289091844787492,0.121405173791881,0.496303031863186
+ASCENT to London,SouthDeKalb,M4,all stations: corrected minus first,0.0265596177917742,0.00162084817754652,0.0501664623084911
+ASCENT to London,SouthDeKalb,M4,change: corrected minus first,-0.0177922536058313,-0.0438874433957507,0.0104472995312416
+ASCENT to Manchester,LookRock,M1,first humidity: all stations,1.53808321673143,1.2710917042704,1.88039983092622
+ASCENT to Manchester,LookRock,M1,first humidity: station left out,1.42323618641519,1.21062081417372,1.71790578581246
+ASCENT to Manchester,LookRock,M1,first humidity: change,-0.114847030316234,-0.323501444204306,0.094937743819467
+ASCENT to Manchester,LookRock,M1,corrected humidity: all stations,1.55740995820966,1.28732779445066,1.90746277188746
+ASCENT to Manchester,LookRock,M1,corrected humidity: station left out,1.42322582103253,1.21063478402987,1.71788696782471
+ASCENT to Manchester,LookRock,M1,corrected humidity: change,-0.134184137177126,-0.351866079741507,0.0738039560624509
+ASCENT to Manchester,LookRock,M1,all stations: corrected minus first,0.0193267414782319,0.00138558287114182,0.0462603069326937
+ASCENT to Manchester,LookRock,M1,change: corrected minus first,-0.0193371068608919,-0.0461491501146516,-0.00143999598102059
+ASCENT to Manchester,LookRock,M4,first humidity: all stations,1.60614127637665,1.34456458057876,1.96772288502051
+ASCENT to Manchester,LookRock,M4,first humidity: station left out,1.39371631802224,1.23956794641859,1.7008491844653
+ASCENT to Manchester,LookRock,M4,first humidity: change,-0.21242495835442,-0.470344842266426,0.0412268677359794
+ASCENT to Manchester,LookRock,M4,corrected humidity: all stations,1.61398556326361,1.34682730702192,1.97918309023889
+ASCENT to Manchester,LookRock,M4,corrected humidity: station left out,1.39365615379892,1.23958830886895,1.7013839351183
+ASCENT to Manchester,LookRock,M4,corrected humidity: change,-0.220329409464694,-0.482406504317527,0.0387601134212957
+ASCENT to Manchester,LookRock,M4,all stations: corrected minus first,0.0078442868869546,-0.0213475881942565,0.034674761029547
+ASCENT to Manchester,LookRock,M4,change: corrected minus first,-0.00790445111027416,-0.0346414435273837,0.0208914926124587
+ASCENT to Manchester,Rubidoux,M1,first humidity: all stations,1.53808321673143,1.2710917042704,1.88039983092622
+ASCENT to Manchester,Rubidoux,M1,first humidity: station left out,1.95196089985313,1.53250959041173,2.43137705013749
+ASCENT to Manchester,Rubidoux,M1,first humidity: change,0.413877683121707,0.207977555199291,0.642568303436003
+ASCENT to Manchester,Rubidoux,M1,corrected humidity: all stations,1.55740995820966,1.28732779445066,1.90746277188746
+ASCENT to Manchester,Rubidoux,M1,corrected humidity: station left out,1.96841966982466,1.55442459570341,2.44909844346534
+ASCENT to Manchester,Rubidoux,M1,corrected humidity: change,0.411009711615003,0.20185427725836,0.630423030520165
+ASCENT to Manchester,Rubidoux,M1,all stations: corrected minus first,0.0193267414782319,0.00138558287114182,0.0462603069326937
+ASCENT to Manchester,Rubidoux,M1,change: corrected minus first,-0.00286797150670415,-0.033221224360099,0.0178373423761781
+ASCENT to Manchester,Rubidoux,M4,first humidity: all stations,1.60614127637665,1.34456458057876,1.96772288502051
+ASCENT to Manchester,Rubidoux,M4,first humidity: station left out,2.24190179052929,1.73769843852324,2.83978787177182
+ASCENT to Manchester,Rubidoux,M4,first humidity: change,0.635760514152636,0.143477430031935,1.05616148054722
+ASCENT to Manchester,Rubidoux,M4,corrected humidity: all stations,1.61398556326361,1.34682730702192,1.97918309023889
+ASCENT to Manchester,Rubidoux,M4,corrected humidity: station left out,2.23511817115323,1.73772322752459,2.83227264908042
+ASCENT to Manchester,Rubidoux,M4,corrected humidity: change,0.621132607889624,0.150586547972279,1.03243585555707
+ASCENT to Manchester,Rubidoux,M4,all stations: corrected minus first,0.0078442868869546,-0.0213475881942565,0.034674761029547
+ASCENT to Manchester,Rubidoux,M4,change: corrected minus first,-0.0146279062630121,-0.0649339692418085,0.0405872529263766
+ASCENT to Manchester,SouthDeKalb,M1,first humidity: all stations,1.53808321673143,1.2710917042704,1.88039983092622
+ASCENT to Manchester,SouthDeKalb,M1,first humidity: station left out,1.73759706839897,1.43319513994199,2.13745732245461
+ASCENT to Manchester,SouthDeKalb,M1,first humidity: change,0.199513851667543,0.0911050364067124,0.33623417619047
+ASCENT to Manchester,SouthDeKalb,M1,corrected humidity: all stations,1.55740995820966,1.28732779445066,1.90746277188746
+ASCENT to Manchester,SouthDeKalb,M1,corrected humidity: station left out,1.75684327083055,1.44939496693173,2.15809484047016
+ASCENT to Manchester,SouthDeKalb,M1,corrected humidity: change,0.199433312620897,0.0905462171942137,0.331411282246176
+ASCENT to Manchester,SouthDeKalb,M1,all stations: corrected minus first,0.0193267414782319,0.00138558287114182,0.0462603069326937
+ASCENT to Manchester,SouthDeKalb,M1,change: corrected minus first,-8.05390466460665e-05,-0.0228778662103796,0.0172791853614911
+ASCENT to Manchester,SouthDeKalb,M4,first humidity: all stations,1.60614127637665,1.34456458057876,1.96772288502051
+ASCENT to Manchester,SouthDeKalb,M4,first humidity: station left out,1.96816803871657,1.58638591778151,2.54431615617372
+ASCENT to Manchester,SouthDeKalb,M4,first humidity: change,0.362026762339913,0.114435095985129,0.717612679696328
+ASCENT to Manchester,SouthDeKalb,M4,corrected humidity: all stations,1.61398556326361,1.34682730702192,1.97918309023889
+ASCENT to Manchester,SouthDeKalb,M4,corrected humidity: station left out,1.96650714638638,1.58019847739995,2.53153763118479
+ASCENT to Manchester,SouthDeKalb,M4,corrected humidity: change,0.352521583122774,0.0993822411051285,0.711438534077704
+ASCENT to Manchester,SouthDeKalb,M4,all stations: corrected minus first,0.0078442868869546,-0.0213475881942565,0.034674761029547
+ASCENT to Manchester,SouthDeKalb,M4,change: corrected minus first,-0.00950517921713945,-0.0477321938027002,0.0202709645199396

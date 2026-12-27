@@ -1,0 +1,30 @@
+# flexible_models_check.R
+# Do more flexible calibration models change the finding that aerosol size and composition do not improve calibration?
+# Model list, settings and decision rule: flexible_models_plan.md, written before this was run. Requested on 2026-12-23. The linear models stay primary.
+# Run: Rscript flexible_models_check.R      Writes output/flexible_* (the sourced data step also rewrites composition_transfer.R's own outputs, unchanged).
+source("./aim1_composition/flexible_models_setup.R")
+
+## ---- Test 1: held-out months, 533 days
+J <- CJ(q=c("cal","bias"),ty=TY,m=M4,sorted=FALSE); r1 <- mclapply(seq_len(nrow(J)),function(i) months_pred(C,J$ty[i],AE[[J$m[i]]],J$q[i]),mc.cores=NC,mc.preschedule=FALSE)
+bad <- vapply(r1,inherits,NA,"try-error"); if(any(bad)) { print(J[bad]); stop(as.character(r1[bad][[1]])) }
+PM <- function(q) { z <- which(J$q==q); P <- sapply(r1[z],`[[`,"P"); colnames(P) <- tag(J$ty[z],J$m[z]); P }; Pc <- PM("cal"); Pb <- PM("bias"); stopifnot(!anyNA(Pc),!anyNA(Pb)); IX <- ixf(C,S3); e1 <- mae(C,Pc,IX); e1b <- rsq(C,Pb,IX)
+cat("Linear MAE, mean of stations:",round(e1[tag("Linear",M4),"Mean"],3),"  expected: 1.228 1.234 1.238 1.268\n"); stopifnot(max(abs(e1[tag("Linear",M4),"Mean"]-c(1.2279,1.2343,1.2383,1.2679)))<.0011); say("test 1 fitted")
+cat("\nPenalty and length scale chosen for the nonlinear calibration model: number of station-months\n"); hh <- rbindlist(lapply(which(J$q=="cal"&J$ty=="Nonlinear"),function(i) data.table(model=J$m[i],penalty=vapply(r1[[i]]$H,`[`,0,1),scale=vapply(r1[[i]]$H,`[`,0,2)))); print(dcast(hh,model~penalty,fun.aggregate=length,value.var="scale")); print(dcast(hh,model~scale,fun.aggregate=length,value.var="penalty"))
+DR <- draws(C,S3,B,21); b1 <- mclapply(DR,function(j) list(mae(C,Pc,j),rsq(C,Pb,j)),mc.cores=NC)
+HC <- setNames(lapply(which(J$q=="cal"&J$ty=="Nonlinear"),function(i) r1[[i]]$H),J$m[J$q=="cal"&J$ty=="Nonlinear"])
+rf1 <- ok(mclapply(DR[1:BR],function(j) { z <- C[unlist(j,use.names=FALSE)]; P <- sapply(TY,function(ty) sapply(M4,function(m) months_pred(z,ty,AE[[m]],"cal",H=if(ty=="Nonlinear") HC[[m]],minn=MINREF)$P),simplify=FALSE); P <- do.call(cbind,P); colnames(P) <- tag(rep(TY,each=4),rep(M4,4)); mae(z,P,ixf(z,S3)) },mc.cores=NC,mc.preschedule=FALSE),"held-out months"); say("test 1 refits done:",length(rf1))
+## ---- Test 2: held-out stations, five stations, composition only
+S5 <- SITES; M2s <- c("M1","M3"); J2 <- CJ(ty=TY,m=M2s,sorted=FALSE); r2p <- mclapply(seq_len(nrow(J2)),function(i) sites_pred(G5,J2$ty[i],AE[[J2$m[i]]]),mc.cores=NC,mc.preschedule=FALSE); bad <- vapply(r2p,inherits,NA,"try-error"); if(any(bad)) { print(J2[bad]); stop(as.character(r2p[bad][[1]])) }
+P5 <- sapply(r2p,`[[`,"P"); colnames(P5) <- tag(J2$ty,J2$m); stopifnot(!anyNA(P5)); e2 <- mae(G5,P5,ixf(G5,S5)); L5 <- loso(G5); L5e <- L5[,.(M1=mean(abs(get(BASE)-ref)),M3=mean(abs(get(CORE)-ref))),by=site]
+stopifnot(max(abs(e2["Linear|M1",L5e$site]-L5e$M1))<1e-6,max(abs(e2["Linear|M3",L5e$site]-L5e$M3))<1e-6); cat("\nLinear models match the paper's five-station transfer test\n"); print(G5[,.(days=.N,weeks=uniqueN(week)),by=site])
+cat("Nonlinear settings (penalty, length scale) by left-out station\n"); for(m in M2s) { H <- r2p[[which(J2$ty=="Nonlinear"&J2$m==m)]]$H; cat(" ",m,":",paste(names(H),vapply(H,paste,"",collapse="/"),collapse="  "),"\n") }
+DR5 <- draws(G5,S5,B,22); b2 <- mclapply(DR5,function(j) mae(G5,P5,j),mc.cores=NC); H5 <- setNames(lapply(M2s,function(m) r2p[[which(J2$ty=="Nonlinear"&J2$m==m)]]$H),M2s)
+rf2 <- ok(mclapply(DR5[1:BR],function(j) { z <- G5[unlist(j,use.names=FALSE)]; P <- sapply(seq_len(nrow(J2)),function(i) sites_pred(z,J2$ty[i],AE[[J2$m[i]]],H=if(J2$ty[i]=="Nonlinear") H5[[J2$m[i]]])$P); colnames(P) <- colnames(P5); mae(z,P,ixf(z,S5)) },mc.cores=NC,mc.preschedule=FALSE),"held-out stations"); say("test 2 refits done:",length(rf2))
+## ---- Tables
+tab <- function(test,e,bo,rf,sg,ms) rbindlist(lapply(TY,function(ty) rbindlist(lapply(ms,function(m) rbindlist(lapply(colnames(e),function(s) { k <- tag(ty,m); k1 <- tag(ty,"M1"); kl <- tag("Linear",m); g <- function(a) sg*(a[k,s]-a[k1,s]); g2 <- function(a) sg*(a[k,s]-a[kl,s]); F <- q95(vapply(bo,g,0)); R <- if(is.null(rf)) c(NA,NA) else q95(vapply(rf,g,0)); V <- q95(vapply(bo,g2,0)); V2 <- if(is.null(rf)) c(NA,NA) else q95(vapply(rf,g2,0))
+  data.table(test=test,type=ty,model=m,site=s,value=e[k,s],gain_vs_M1=g(e),lo=F[1],hi=F[2],refit_lo=R[1],refit_hi=R[2],better_than_linear=g2(e),l_lo=V[1],l_hi=V[2],l_refit_lo=V2[1],l_refit_hi=V2[2]) }))))))
+A <- rbind(tab("months, calibration MAE",e1,b1c <- lapply(b1,`[[`,1),rf1,-1,M4),tab("months, bias R2",e1b,lapply(b1,`[[`,2),NULL,1,M4),tab("stations, calibration MAE",e2,b2,rf2,-1,M2s)); fwrite(A,O("flexible_scores.csv")); ft <- function(x) factor(x,TY); options(datatable.print.nrows=200)
+for(tt in unique(A$test)) { a <- A[test==tt]; so <- unique(a$site); rf <- !all(is.na(a$refit_lo)); cat("\n\n########",tt,"\n"); print(dcast(a[,x:=round(value,3)],ft(type)+model~factor(site,so),value.var="x"))
+  cat("\nGain from aerosol information within each type (against M1 of that type; positive = better), fixed-model interval",if(rf) "[refitted]","\n"); print(dcast(a[model!="M1"][,x:=paste0(sprintf("%+.3f (%+.3f, %+.3f)",gain_vs_M1,lo,hi),if(rf) sprintf(" [%+.3f, %+.3f]",refit_lo,refit_hi) else "")],ft(type)+model~factor(site,so),value.var="x"))
+  cat("\nFlexible type against linear, same inputs (positive = flexible better)\n"); print(dcast(a[type!="Linear"&!(type=="RH interactions"&model=="M1")][,x:=paste0(sprintf("%+.3f (%+.3f, %+.3f)",better_than_linear,l_lo,l_hi),if(rf) sprintf(" [%+.3f, %+.3f]",l_refit_lo,l_refit_hi) else "")],ft(type)+model~factor(site,so),value.var="x")) }
+z <- A[site=="Mean"&model!="M1"&grepl("MAE",test)]; cat("\nDecision rule: mean gains in calibration MAE with a refitted interval above zero:",sum(z$refit_lo>0),"of",nrow(z),"; below zero:",sum(z$refit_hi<0),"\n"); print(z[refit_lo>0|refit_hi<0,.(test,type,model,gain_vs_M1,refit_lo,refit_hi)]); say("finished"); cat("DONE\n")

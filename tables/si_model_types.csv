@@ -1,0 +1,6 @@
+"Calibration","Months: no aerosol data","Months: size and composition","Stations: no aerosol data","Stations: composition"
+"Linear","1.23","1.27","1.86","2.14"
+"Simple linear","1.49","1.38","1.56","1.68"
+"Additive","1.11","1.14","1.53","1.74"
+"Regularized nonlinear","1.12","1.13","1.47","1.72"
+"EPA correction","","-","1.54",""

@@ -1,0 +1,99 @@
+set,site,days,humidity,calibration,MAE,gain_over_reported,lo,hi
+Matched days,Rubidoux,161,1 As reported,EPA,1.81017367224282,0,0,0
+Matched days,LookRock,159,1 As reported,EPA,2.61665869673173,0,0,0
+Matched days,SouthDeKalb,213,1 As reported,EPA,0.952506198727283,0,0,0
+Matched days,Mean,,1 As reported,EPA,1.79311285590061,0,0,0
+Matched days,Rubidoux,161,1 As reported,M1,1.8770925412219,0,0,0
+Matched days,LookRock,159,1 As reported,M1,0.989883069023303,0,0,0
+Matched days,SouthDeKalb,213,1 As reported,M1,0.834463691239465,0,0,0
+Matched days,Mean,,1 As reported,M1,1.23381310049489,0,0,0
+Matched days,Rubidoux,161,1 As reported,M4,2.0288655723096,0,0,0
+Matched days,LookRock,159,1 As reported,M4,1.01580538602224,0,0,0
+Matched days,SouthDeKalb,213,1 As reported,M4,0.777250552418848,0,0,0
+Matched days,Mean,,1 As reported,M4,1.2739738369169,0,0,0
+Matched days,Rubidoux,161,3 From outdoor dew point,EPA,1.78334897786669,0.0268246943761314,-0.00689042257928075,0.0605968171313212
+Matched days,LookRock,159,3 From outdoor dew point,EPA,2.57126272834593,0.0453959683858041,-0.0287002725946047,0.13217082556808
+Matched days,SouthDeKalb,213,3 From outdoor dew point,EPA,1.28860474745732,-0.336098548730042,-0.415254865032105,-0.250872902738366
+Matched days,Mean,,3 From outdoor dew point,EPA,1.88107215122331,-0.087959295322702,-0.12783681663313,-0.0457556312224014
+Matched days,Rubidoux,161,3 From outdoor dew point,M1,1.84663406268279,0.0304584785391111,-0.00315377272535187,0.0681474018677769
+Matched days,LookRock,159,3 From outdoor dew point,M1,0.971729098158213,0.0181539708650904,-0.00844198318980152,0.0429787494898953
+Matched days,SouthDeKalb,213,3 From outdoor dew point,M1,0.842915894386297,-0.00845220314683215,-0.028094848572087,0.012920913658325
+Matched days,Mean,,3 From outdoor dew point,M1,1.22042635174243,0.0133867487524564,-0.00209745035611775,0.0303824026943055
+Matched days,Rubidoux,161,3 From outdoor dew point,M4,2.00104025762548,0.0278253146841156,-0.00324702667145735,0.0600819346887515
+Matched days,LookRock,159,3 From outdoor dew point,M4,0.996700320181201,0.0191050658410413,-0.0104178219030355,0.0468092101045042
+Matched days,SouthDeKalb,213,3 From outdoor dew point,M4,0.784606342319226,-0.00735578990037766,-0.0291918703608209,0.0169868055531803
+Matched days,Mean,,3 From outdoor dew point,M4,1.26078230670864,0.0131915302082597,-0.00218494144283011,0.0296834359414337
+Matched days,Rubidoux,161,3a Outdoor RH,EPA,2.13364595201178,-0.323472279768959,-0.575954810995359,-0.0702206091351597
+Matched days,LookRock,159,3a Outdoor RH,EPA,3.14698399149171,-0.530325294759974,-0.64652782834276,-0.397527584261421
+Matched days,SouthDeKalb,213,3a Outdoor RH,EPA,2.61100244311058,-1.6584962443833,-1.85220553255525,-1.43915252454324
+Matched days,Mean,,3a Outdoor RH,EPA,2.63054412887135,-0.837431272970742,-0.957019018479499,-0.718003587887795
+Matched days,Rubidoux,161,3a Outdoor RH,M1,1.87561182597853,0.0014807152433749,-0.0592590140162571,0.0623546247186822
+Matched days,LookRock,159,3a Outdoor RH,M1,0.944603477614091,0.0452795914092127,-0.00527254312281924,0.0984541829274075
+Matched days,SouthDeKalb,213,3a Outdoor RH,M1,0.854345790915757,-0.0198820996762921,-0.039943004513977,0.00176449167136692
+Matched days,Mean,,3a Outdoor RH,M1,1.22485369816946,0.00895940232543158,-0.0180427828906299,0.0365570978065822
+Matched days,Rubidoux,161,3a Outdoor RH,M4,2.03846781216012,-0.00960223985052489,-0.0648988438981745,0.0464726266116897
+Matched days,LookRock,159,3a Outdoor RH,M4,0.97237085664505,0.0434345293771921,-0.0115651600683278,0.100949568743919
+Matched days,SouthDeKalb,213,3a Outdoor RH,M4,0.795702426715447,-0.0184518742965986,-0.0404691083264967,0.00562463644368062
+Matched days,Mean,,3a Outdoor RH,M4,1.26884703184021,0.0051268050766895,-0.0215136520961125,0.0323866283050281
+Matched days,Rubidoux,161,1 As reported,Gain of M4 over M1,,-0.151773031087697,-0.22720421127373,-0.0864542687777908
+Matched days,LookRock,159,1 As reported,Gain of M4 over M1,,-0.0259223169989391,-0.04560875204614,-0.00503570704414228
+Matched days,SouthDeKalb,213,1 As reported,Gain of M4 over M1,,0.0572131388206161,0.00234322009400585,0.111996459591052
+Matched days,Mean,,1 As reported,Gain of M4 over M1,,-0.0401607364220069,-0.0716431151184541,-0.01062457826588
+Matched days,Rubidoux,161,3 From outdoor dew point,Gain of M4 over M1,,-0.154406194942693,-0.231047946423234,-0.0869005435318438
+Matched days,LookRock,159,3 From outdoor dew point,Gain of M4 over M1,,-0.0249712220229882,-0.0424489255380863,-0.00724362993584459
+Matched days,SouthDeKalb,213,3 From outdoor dew point,Gain of M4 over M1,,0.0583095520670706,0.00321941813522452,0.114338887442781
+Matched days,Mean,,3 From outdoor dew point,Gain of M4 over M1,,-0.0403559549662036,-0.0720824205805863,-0.00995723900088132
+Matched days,Rubidoux,161,3a Outdoor RH,Gain of M4 over M1,,-0.162855986181597,-0.240264985172122,-0.0947651224529819
+Matched days,LookRock,159,3a Outdoor RH,Gain of M4 over M1,,-0.0277673790309597,-0.0469994402719945,-0.00957908203183133
+Matched days,SouthDeKalb,213,3a Outdoor RH,Gain of M4 over M1,,0.0586433642003096,0.00238901884802782,0.114943599448041
+Matched days,Mean,,3a Outdoor RH,Gain of M4 over M1,,-0.043993333670749,-0.075976475945037,-0.013904270650291
+"Rubidoux, failed sensors left out",Rubidoux,161,1 As reported,EPA,1.81017367224282,0,0,0
+"Rubidoux, failed sensors left out",Mean,,1 As reported,EPA,1.81017367224282,0,0,0
+"Rubidoux, failed sensors left out",Rubidoux,161,1 As reported,M1,1.8770925412219,0,0,0
+"Rubidoux, failed sensors left out",Mean,,1 As reported,M1,1.8770925412219,0,0,0
+"Rubidoux, failed sensors left out",Rubidoux,161,1 As reported,M4,2.0288655723096,0,0,0
+"Rubidoux, failed sensors left out",Mean,,1 As reported,M4,2.0288655723096,0,0,0
+"Rubidoux, failed sensors left out",Rubidoux,161,2 Failed sensors left out,EPA,1.81037927327486,-0.00020560103203926,-0.000649091917857353,0
+"Rubidoux, failed sensors left out",Mean,,2 Failed sensors left out,EPA,1.81037927327486,-0.00020560103203926,-0.000649091917857353,0
+"Rubidoux, failed sensors left out",Rubidoux,161,2 Failed sensors left out,M1,1.87747414187812,-0.000381600656222281,-0.00129202471061074,0.000607665187119893
+"Rubidoux, failed sensors left out",Mean,,2 Failed sensors left out,M1,1.87747414187812,-0.000381600656222281,-0.00129202471061074,0.000607665187119893
+"Rubidoux, failed sensors left out",Rubidoux,161,2 Failed sensors left out,M4,2.02987979318993,-0.00101422088032876,-0.00226915628855358,0.000263071142776461
+"Rubidoux, failed sensors left out",Mean,,2 Failed sensors left out,M4,2.02987979318993,-0.00101422088032876,-0.00226915628855358,0.000263071142776461
+"Rubidoux, failed sensors left out",Rubidoux,161,3 From outdoor dew point,EPA,1.78334897786669,0.0268246943761314,-0.00553930454105769,0.0583412660460814
+"Rubidoux, failed sensors left out",Mean,,3 From outdoor dew point,EPA,1.78334897786669,0.0268246943761314,-0.00553930454105769,0.0583412660460814
+"Rubidoux, failed sensors left out",Rubidoux,161,3 From outdoor dew point,M1,1.84663406268279,0.0304584785391111,-0.00377446086190432,0.0667807849646388
+"Rubidoux, failed sensors left out",Mean,,3 From outdoor dew point,M1,1.84663406268279,0.0304584785391111,-0.00377446086190432,0.0667807849646388
+"Rubidoux, failed sensors left out",Rubidoux,161,3 From outdoor dew point,M4,2.00104025762548,0.0278253146841156,-0.00385458059745087,0.0594346023363594
+"Rubidoux, failed sensors left out",Mean,,3 From outdoor dew point,M4,2.00104025762548,0.0278253146841156,-0.00385458059745087,0.0594346023363594
+"Rubidoux, failed sensors left out",Rubidoux,161,1 As reported,Gain of M4 over M1,,-0.151773031087697,-0.223934379971029,-0.0854562001122511
+"Rubidoux, failed sensors left out",Mean,,1 As reported,Gain of M4 over M1,,-0.151773031087697,-0.223934379971029,-0.0854562001122511
+"Rubidoux, failed sensors left out",Rubidoux,161,2 Failed sensors left out,Gain of M4 over M1,,-0.152405651311804,-0.225336802439741,-0.0858406620636472
+"Rubidoux, failed sensors left out",Mean,,2 Failed sensors left out,Gain of M4 over M1,,-0.152405651311804,-0.225336802439741,-0.0858406620636472
+"Rubidoux, failed sensors left out",Rubidoux,161,3 From outdoor dew point,Gain of M4 over M1,,-0.154406194942693,-0.228972561344688,-0.0871075130179483
+"Rubidoux, failed sensors left out",Mean,,3 From outdoor dew point,Gain of M4 over M1,,-0.154406194942693,-0.228972561344688,-0.0871075130179483
+"Look Rock, days covered by the second sensor",LookRock,121,1 As reported,EPA,2.62957514859986,0,0,0
+"Look Rock, days covered by the second sensor",Mean,,1 As reported,EPA,2.62957514859986,0,0,0
+"Look Rock, days covered by the second sensor",LookRock,121,1 As reported,M1,0.980536058468924,0,0,0
+"Look Rock, days covered by the second sensor",Mean,,1 As reported,M1,0.980536058468924,0,0,0
+"Look Rock, days covered by the second sensor",LookRock,121,1 As reported,M4,1.01451541410837,0,0,0
+"Look Rock, days covered by the second sensor",Mean,,1 As reported,M4,1.01451541410837,0,0,0
+"Look Rock, days covered by the second sensor",LookRock,121,2 Failed sensors left out,EPA,2.22635142102375,0.403223727576111,0.296656618308488,0.50806714556334
+"Look Rock, days covered by the second sensor",Mean,,2 Failed sensors left out,EPA,2.22635142102375,0.403223727576111,0.296656618308488,0.50806714556334
+"Look Rock, days covered by the second sensor",LookRock,121,2 Failed sensors left out,M1,0.997808396835836,-0.0172723383669118,-0.0455107469427633,0.00411058508886328
+"Look Rock, days covered by the second sensor",Mean,,2 Failed sensors left out,M1,0.997808396835836,-0.0172723383669118,-0.0455107469427633,0.00411058508886328
+"Look Rock, days covered by the second sensor",LookRock,121,2 Failed sensors left out,M4,1.02612325141813,-0.0116078373097601,-0.042779353410259,0.011223175936797
+"Look Rock, days covered by the second sensor",Mean,,2 Failed sensors left out,M4,1.02612325141813,-0.0116078373097601,-0.042779353410259,0.011223175936797
+"Look Rock, days covered by the second sensor",LookRock,121,3 From outdoor dew point,EPA,2.65349266871846,-0.0239175201185922,-0.0820974232446054,0.0339880418165057
+"Look Rock, days covered by the second sensor",Mean,,3 From outdoor dew point,EPA,2.65349266871846,-0.0239175201185922,-0.0820974232446054,0.0339880418165057
+"Look Rock, days covered by the second sensor",LookRock,121,3 From outdoor dew point,M1,0.984375811662667,-0.00383975319374286,-0.0249121359306583,0.0136889997328716
+"Look Rock, days covered by the second sensor",Mean,,3 From outdoor dew point,M1,0.984375811662667,-0.00383975319374286,-0.0249121359306583,0.0136889997328716
+"Look Rock, days covered by the second sensor",LookRock,121,3 From outdoor dew point,M4,1.0156277548252,-0.00111234071682875,-0.0252884622591089,0.017597998043863
+"Look Rock, days covered by the second sensor",Mean,,3 From outdoor dew point,M4,1.0156277548252,-0.00111234071682875,-0.0252884622591089,0.017597998043863
+"Look Rock, days covered by the second sensor",LookRock,121,1 As reported,Gain of M4 over M1,,-0.0339793556394499,-0.0643266690719409,-0.00330767514580095
+"Look Rock, days covered by the second sensor",Mean,,1 As reported,Gain of M4 over M1,,-0.0339793556394499,-0.0643266690719409,-0.00330767514580095
+"Look Rock, days covered by the second sensor",LookRock,121,2 Failed sensors left out,Gain of M4 over M1,,-0.0283148545822982,-0.0572626102670191,0.00174412036656008
+"Look Rock, days covered by the second sensor",Mean,,2 Failed sensors left out,Gain of M4 over M1,,-0.0283148545822982,-0.0572626102670191,0.00174412036656008
+"Look Rock, days covered by the second sensor",LookRock,121,3 From outdoor dew point,Gain of M4 over M1,,-0.0312519431625358,-0.0562193419888113,-0.00462975884178335
+"Look Rock, days covered by the second sensor",Mean,,3 From outdoor dew point,Gain of M4 over M1,,-0.0312519431625358,-0.0562193419888113,-0.00462975884178335
+"Look Rock, days with false saturation",LookRock,37,1 As reported,EPA,3.6992370949033,0,0,0
+"Look Rock, days with false saturation",LookRock,37,3 From outdoor dew point,EPA,3.29914673476502,0.400090360138272,0.256874394407454,0.579024675710869

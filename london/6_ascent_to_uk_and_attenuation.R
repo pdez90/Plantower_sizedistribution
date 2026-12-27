@@ -1,0 +1,40 @@
+# Step 6. (a) Calibration fitted on ASCENT, tested at the two UK sites. (b) Weight of particles below 0.30 um, beyond zero attenuation. Uses objects from steps 3 to 5.
+wols<-function(X,y,w){w<-sqrt(w); ols(X*w,y*w)}; sw<-function(s) as.vector(1/table(s)[s])
+ascent_to<-function(tr,te,case,Rv="R_fig5"){tr<-copy(tr); te<-copy(te); set(tr,j="lR",value=log(tr[[Rv]])); set(te,j="lR",value=log(te[[Rv]])); S<-lapply(SETS(),function(s) c("lpa",ME,s)); Xa<-lapply(S,XX,d=tr); Xb<-lapply(S,XX,d=te)
+  pr<-function(i,j){w<-sw(tr$site[i]); sapply(names(S),function(m) Xb[[m]][j,,drop=FALSE]%*%wols(Xa[[m]][i,,drop=FALSE],tr$lref[i],w))}
+  P<-pr(seq_len(nrow(tr)),seq_len(nrow(te))); off<-function(P,y) sweep(P,2,colMeans(P-y)); ae<-abs(exp(P)-te$ref); ao<-abs(exp(off(P,te$lref))-te$ref); set.seed(3); ga<-lapply(split(seq_len(nrow(tr)),tr$site),function(i) split(i,tr$wk[i])); wb<-draws(te,2)
+  bt<-vapply(seq_len(NB),function(b){i<-unlist(lapply(ga,function(g) unlist(g[sample.int(length(g),replace=TRUE)],use.names=FALSE)),use.names=FALSE); j<-wb[[b]]; p<-pr(i,j); r<-te$ref[j]; m<-colMeans(abs(exp(p)-r)); o<-colMeans(abs(exp(off(p,te$lref[j]))-r)); c(m-m[1],o-o[1])},numeric(8))
+  epa<-.524*te$pa-.0862*100*te$rh+5.75
+  data.table(case=case,model=names(S),train_days=nrow(tr),test_days=nrow(te),MAE=colMeans(ae),dMAE=colMeans(ae)-mean(ae[,1]),lo=apply(bt[1:4,],1,q95)[1,],hi=apply(bt[1:4,],1,q95)[2,],mean_error=colMeans(exp(P)-te$ref),R2_ln_pm=1-colSums((P-te$lref)^2)/sum((te$lref-mean(te$lref))^2),MAE_offset_removed=colMeans(ao),dMAE_off=colMeans(ao)-mean(ao[,1]),off_lo=apply(bt[5:8,],1,q95)[1,],off_hi=apply(bt[5:8,],1,q95)[2,],
+    MAE_local_M1=mean(abs(exp(lomoP(te,te$lref,S$M1))-te$ref)),MAE_EPA=mean(abs(epa-te$ref)),MAE_uncorrected=mean(abs(te$pa-te$ref)))}
+UKS<-list(London=L4,Manchester=M4d); A6<-list()
+for(u in names(UKS)){A6<-c(A6,list(ascent_to(AS,UKS[[u]],paste("ASCENT to",u)),ascent_to(AS,UKS[[u]],paste("ASCENT to",u,"- no attenuation"),"R_fig5_noatt"),ascent_to(AS,UKS[[u]],paste("ASCENT to",u,"- Equation 16"),"R_eq16")))
+  for(s in unique(AS$site)) A6<-c(A6,list(ascent_to(AS[site!=s],UKS[[u]],paste("ASCENT without",s,"to",u))))}
+A6<-rbindlist(A6); cat("\n== 9. ASCENT to the UK\n"); show(A6); fwrite(A6,"ascent_to_uk.csv")
+# effect on M1 and M4 of leaving out one ASCENT station, with the first and the corrected Look Rock and Rubidoux humidity; the same resampled weeks for every fit
+AS0<-fread("ascent_tables/ascent_daily_first_humidity.csv"); AS0[,`:=`(rh2=rh^2,lpa=log(pa),lref=log(ref))]; setorder(AS0,site,day); AS1<-copy(AS); setorder(AS1,site,day); stopifnot(identical(AS0$site,AS1$site),identical(AS0$day,AS1$day))
+leave<-function(te,s,case){te<-copy(te)[,lR:=log(R_fig5)]; tb<-list(AS0,AS1); st<-AS1$site; w0<-AS1$wk; ga<-lapply(split(seq_along(st),st),function(i) split(i,w0[i])); wb<-draws(te,2); set.seed(3); xs<-lapply(SETS()[c("M1","M4")],function(z) c("lpa",ME,z))
+  X<-lapply(tb,function(a) lapply(xs,XX,d=copy(a)[,lR:=log(R_fig5)])); Xb<-lapply(xs,XX,d=te)
+  mae<-function(h,m,i,j) mean(abs(exp(Xb[[m]][j,,drop=FALSE]%*%wols(X[[h]][[m]][i,,drop=FALSE],AS1$lref[i],sw(st[i])))-te$ref[j]))
+  f<-function(i,j) unlist(lapply(c("M1","M4"),function(m){k<-i[st[i]!=s]; x<-c(mae(1,m,i,j),mae(1,m,k,j),mae(2,m,i,j),mae(2,m,k,j)); c(x[1:2],x[2]-x[1],x[3:4],x[4]-x[3],x[3]-x[1],(x[4]-x[3])-(x[2]-x[1]))}))
+  v<-f(seq_along(st),seq_len(nrow(te))); b<-vapply(seq_len(NB),function(k) f(unlist(lapply(ga,function(g) unlist(g[sample.int(length(g),replace=TRUE)],use.names=FALSE)),use.names=FALSE),wb[[k]]),numeric(16)); ci<-apply(b,1,q95)
+  data.table(case=case,left_out=s,model=rep(c("M1","M4"),each=8),quantity=rep(c("first humidity: all stations","first humidity: station left out","first humidity: change","corrected humidity: all stations","corrected humidity: station left out","corrected humidity: change","all stations: corrected minus first","change: corrected minus first"),2),value=v,lo=ci[1,],hi=ci[2,])}
+LO6<-rbindlist(lapply(names(UKS),function(u) rbindlist(lapply(unique(AS1$site),function(s) leave(UKS[[u]],s,paste("ASCENT to",u)))))); cat("\neffect of leaving out one ASCENT station\n"); print(LO6[,.(case,left_out,model,quantity,value=round(value,3),lo=round(lo,3),hi=round(hi,3))],nrows=200); fwrite(LO6,"ascent_station_left_out.csv")
+cat("\nrange of predictors, 5th, 50th, 95th percentile\n"); RG<-rbindlist(lapply(c(split(AS,AS$site),UKS),function(d) d[,lapply(.SD,function(v) paste(signif(quantile(v,c(.05,.5,.95)),2),collapse=" / ")),.SDcols=c("pa","ref","rh","temp","sulf","nitr","R_fig5")]),idcol="site"); print(RG); fwrite(RG,"ascent_uk_predictor_ranges.csv")
+# sulfate from March 2021: the UK-AIR archive is about 0.62 of NPL's published monthly means, so the shares are tried with it scaled back
+UU<-copy(U); L4s<-{h<-copy(merge(RL,lon_comp(),by="day")); h[day>=as.IDate("2021-03-01"),so4:=so4/.62]; fold(h)}
+S6<-rbindlist(list(within4(L4s,"London, sulfate from Mar 2021 scaled to NPL report"),within4(copy(L4)[format(day,"%Y-%m")!="2021-01"],"London, without January 2021"))); show(S6); fwrite(S6,"london_sulfate_check.csv")
+Tt<-rbindlist(list(transfer(M4d,L4s,"Manchester to London, sulfate scaled"),transfer(L4s,M4d,"London to Manchester, sulfate scaled"))); show(Tt); fwrite(Tt,"london_sulfate_check_transfer.csv")
+# (b)
+WT<-c(setNames(lapply(c(2,1,.5,.25),function(a) function(d) Sf(d)*Pf(d)^a),paste0("Figure 5 attenuation x ",c(2,1,.5,.25))),setNames(lapply(c(0,.5,1,2,3),function(b) function(d) Sf(d)*ifelse(d<.3,(.3/d)^b,1)),paste0("(0.30/D)^",c(0,.5,1,2,3))))
+sig<-function(time,X,D){k<-D>=LO&D<=HI; o<-data.table(time=time); q<-pi/4*D[k]^2*qsca(D[k]); for(n in names(WT)) set(o,j=n,value=as.vector(X[,k,drop=FALSE]%*%(q*WT[[n]](D[k])))); o}
+dsig<-function(air,P){h<-merge(air[,.(time,pa=pa_med,ref,rh,temp)],P,by="time"); h<-h[complete.cases(h)]; h[,day:=as.IDate(time)]; h[,nh:=.N,by=day]; d<-h[nh>=18][,lapply(.SD,mean),by=day,.SDcols=c("pa","ref","rh","temp",names(WT))]; d[,`:=`(rh2=rh^2,mon=format(day,"%Y-%m"),wk=as.integer(floor((as.integer(day)-4)/7)))]; setorder(d,day); d[pa>0]}
+sweepw<-function(d,case){y<-log(d$pa); E<-sapply(names(WT),function(n){z<-copy(d); z[,q:=log(get(n))]; lomo(z,y,c("q",MET))}); w<-draws(d,1); ref0<-"(0.30/D)^0"; b<-vapply(w,function(i) sqrt(colMeans(E[i,]^2))-sqrt(mean(E[i,ref0]^2)),numeric(length(WT)))
+  data.table(case=case,response=names(WT),days=nrow(d),R2=apply(E,2,r2,y=y),RMSE=sqrt(colMeans(E^2)),minus_no_attenuation=sqrt(colMeans(E^2))-sqrt(mean(E[,ref0]^2)),lo=apply(b,1,q95)[1,],hi=apply(b,1,q95)[2,])}
+dl<-dsig(A,sig(HL$time,XL,DL)); dmm<-dsig(MA[,.(time,pa_med,ref,rh,temp)],sig(S1$time,XM,DM)); WW<-list(sweepw(dl,"London")); for(p in unique(pr3(dmm$day))) WW<-c(WW,list(sweepw(dmm[pr3(day)==p],paste("Manchester,",p))))
+WW<-rbindlist(WW); cat("\n== 10. weight of particles below 0.30 um\n"); show(WW); fwrite(WW,"small_particle_weight.csv")
+# (c) effect of the failed London humidity sensors on the US EPA correction: same days, humidity as first used (median of three sensors) against the sound sensor
+h8<-A[!is.na(pa_med)&!is.na(ref)&!is.na(rh)&!is.na(temp),.(rh_old=mean(rh_median3)/100),by=.(day=as.IDate(time))]; E8<-merge(L4[,.(day,wk,pa,ref,rh)],h8,by="day"); epa8<-function(pa,rh) .524*pa-8.62*rh+5.75
+E8[,`:=`(old=epa8(pa,rh_old)-ref,new=epa8(pa,rh)-ref)]; stopifnot(nrow(E8)==nrow(L4),!anyNA(E8$old))
+fault<-function(d,s){w<-draws(d,1); v<-abs(d$old)-abs(d$new); ci<-q95(vapply(w,function(i) mean(v[i]),0)); data.table(days=s,n=nrow(d),MAE_failed_sensors=mean(abs(d$old)),MAE_sound_sensor=mean(abs(d$new)),difference=mean(v),lo=ci[1],hi=ci[2],mean_error_failed=mean(d$old),mean_error_sound=mean(d$new),median_rh_failed=median(d$rh_old),median_rh_sound=median(d$rh))}
+E8<-rbind(fault(E8,paste("All",nrow(E8),"days")),fault(E8[day<as.IDate("2021-06-01")],"Before June 2021"),fault(E8[day>=as.IDate("2021-06-01")],"June to December 2021")); cat("\n== 10b. US EPA correction in London, failed against sound humidity sensors\n"); show(E8); fwrite(E8,"london_epa_humidity_fault.csv")

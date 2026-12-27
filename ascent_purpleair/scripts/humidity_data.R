@@ -1,0 +1,13 @@
+# humidity_data.R   Shared by humidity_scenarios.R and humidity_factorial.R: matched days with each version of daily humidity, and the calibration errors err()
+suppressPackageStartupMessages(library(data.table)); options(width=220,datatable.print.nrows=200); set.seed(1); NB <- 2000; S3 <- c("Rubidoux","LookRock","SouthDeKalb"); OUT <- "./ascent_purpleair/output/"
+es <- function(t) 6.1094*exp(17.625*t/(t+243.04)); m <- as.data.table(arrow::read_parquet(paste0(OUT,"merged_hourly.parquet"),col_select=c("site","station","hour","local_std_day","pa_n_readings","pa_cf1_a","pa_cf1_b","pa_ab_fail","pa_rh","pa_rh_reported","pa_temp_c","epa_rh","epa_temp_c","ref_pm25")))[site%in%S3]
+m[,pa:=(pa_cf1_a+pa_cf1_b)/2]; hl <- m[pa_n_readings>=23&!is.na(pa),.(f=mean(pa_ab_fail%in%TRUE)),by=.(site,station)]; m <- m[pa_n_readings>=23&!is.na(pa)&!(pa_ab_fail%in%TRUE)][hl[f<=.10,.(site,station)],on=.(site,station),nomatch=0]
+X <- fread(paste0(OUT,"rh_sensors_left_out.csv"),colClasses=c(station="character")); m[X,cut:=i.first,on="station"]; m[,qc:=fifelse(!is.na(cut)&format(hour,"%Y-%m",tz="UTC")>=cut,NA_real_,pa_rh_reported)]
+m[,ind:=pmin(100,epa_rh*es(epa_temp_c)/es(pa_temp_c))]; m[site=="LookRock",ind:=pa_rh]; md <- function(x) as.double(median(x,na.rm=TRUE))
+h <- m[!is.na(ref_pm25),.(r1=md(pa_rh_reported),r2=md(qc),r3=md(ind),r4=epa_rh[1]),by=.(site,hour,day=as.integer(local_std_day))][is.finite(r1)]
+d <- h[,.(n=.N,n2=sum(is.finite(r2)),r1=mean(r1)/100,r2=mean(r2,na.rm=TRUE)/100,r3=mean(r3,na.rm=TRUE)/100,r4=mean(r4,na.rm=TRUE)/100),by=.(site,day)]
+D <- fread("aim1_composition/output/connect_days.csv")[,.(site,day,mon,week,pa,ref,tc,lp,ly,V3,s_so4,s_no3)]; D <- merge(D,d,by=c("site","day"))[order(site,day)]; stopifnot(nrow(D)==533,!anyNA(D[,.(r1,r3,r4)])); D[n2<18,r2:=NA_real_]; fwrite(D[,.(site,day,rh_reported=r1)],paste0(OUT,"daily_rh_reported.csv"))
+fs <- fread(paste0(OUT,"look_rock_false_saturation_days.csv")); H <- c(r1="1 As reported",r2="2 Failed sensors left out",r3="3 From outdoor dew point",r4="3a Outdoor RH")
+cat("daily humidity, difference from 3 (points), and days\n"); print(D[,.(days=.N,days_2=sum(is.finite(r2)),reported=round(100*mean(r1-r3),1),largest=round(100*max(abs(r1-r3)),1),qc=round(100*mean(r2-r3,na.rm=TRUE),1)),by=site])
+err <- function(x,rv) { x <- copy(x); x[,rh:=get(rv)]; p1 <- p4 <- numeric(nrow(x)); for(mo in unique(x$mon)) { i <- which(x$mon==mo); tr <- x[mon!=mo]; p1[i] <- predict(lm(ly~lp+rh+I(rh^2)+tc,tr),x[i]); p4[i] <- predict(lm(ly~lp+rh+I(rh^2)+tc+V3+s_so4+s_no3,tr),x[i]) }
+  cbind(EPA=abs(.524*x$pa-8.62*x$rh+5.75-x$ref),M1=abs(exp(p1)-x$ref),M4=abs(exp(p4)-x$ref)) }

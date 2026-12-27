@@ -1,0 +1,7 @@
+"Calibration","Organic mass","M1","M3","Reduction in MAE","Median sulfate fraction","Median nitrate fraction"
+"Local","Reported OM","1.35","0.98","0.37 (0.18 to 0.61)","0.24","0.09"
+"Local","OC x 1.4","1.35","0.88","0.47 (0.25 to 0.74)","0.22","0.08"
+"Local","OC x 1.8","1.35","0.88","0.47 (0.24 to 0.74)","0.18","0.07"
+"Transferred","Reported OM","1.83","2.39","-0.56 (-0.68 to -0.44)","0.24","0.09"
+"Transferred","OC x 1.4","1.83","2.49","-0.65 (-0.84 to -0.47)","0.22","0.08"
+"Transferred","OC x 1.8","1.83","2.34","-0.50 (-0.66 to -0.35)","0.18","0.07"

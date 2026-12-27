@@ -1,0 +1,1 @@
+f <- "ascent_purpleair/mechanism/median_rule/output/J_wins_by_volume_range_with_july.csv"; stopifnot(file.exists(f)); invisible(file.rename(f,sub("median_rule","primary_v3",f)))   # written there by 12c with MR_OUT; read from primary_v3 by 42_old_vs_new.R

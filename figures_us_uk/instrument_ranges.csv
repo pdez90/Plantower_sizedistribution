@@ -1,0 +1,8 @@
+order,label,type,lower_um,upper_um
+1,"ASCENT, SMPS",Mobility,0.013,0.81
+2,"London, SMPS",Mobility,0.0166,0.604
+3,"Manchester, SMPS",Mobility,0.0146,0.66
+4,"Table Mtn., DMPS",Mobility,0.010,0.80
+5,"JPL, SEMS",Mobility,0.009,0.42
+6,"JPL, GRIMM",Optical,0.25,2.5
+7,"Manchester, FIDAS",Optical,0.166,10

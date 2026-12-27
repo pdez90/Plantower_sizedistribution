@@ -1,0 +1,16 @@
+# monitor_choice_setup.R   Shared by 29_monitor_choice.R, 33_rubidoux_channels.R and 34_settings_and_curve.R: hourly data for each monitor rule, models and scores
+source("./ascent_purpleair/mechanism/scripts/monitor_rules.R"); RNGkind("L'Ecuyer-CMRG"); set.seed(29); NC<-6; NB<-as.integer(Sys.getenv("NB","2000"))
+st<-station_hours(); P<-monitor_hours(1000)[hour>=T0&hour<T1]; HL<-health(P); print(HL[site%in%S4][order(site,-healthy,fail)],nrows=60)
+a<-P[ok&station==DES[site]&site%in%S4,.(site,hour,pa,k=1L)]; b<-P[ok&site%in%S4][HL[healthy==TRUE,.(site,station)],on=.(site,station),nomatch=0][,.(pa=median(pa),k=.N),by=.(site,hour)]
+HA<-full(merge(a,st,by=c("site","hour"))); HB<-full(merge(b,st,by=c("site","hour"))); HS<-merge(HA[,.(site,hour)],HB,by=c("site","hour")); cat("designated hours also valid under the median:",nrow(HS),"of",nrow(HA),"\n"); stopifnot(nrow(HS)==nrow(HA))
+# check: rule (a) is the reported main data set
+old<-readRDS(MO("daily_measures.rds"))[,.(site,day,pa0=pa,ref0=ref,V0=V3,s0=smd)]; x<-merge(to_daily(HA),old,by=c("site","day"),all=TRUE); cat("check against daily_measures.rds: days",nrow(x),"unmatched",x[is.na(pa)|is.na(pa0),.N],"largest differences",x[,c(max(abs(pa-pa0)),max(abs(ref-ref0)),max(abs(V3-V0)),max(abs(smd-s0)))],"\n"); stopifnot(!anyNA(x$pa),!anyNA(x$pa0),x[,max(abs(pa-pa0),abs(V3-V0))]<1e-8)
+chem<-function(h) { e<-h[is.finite(chem)&chem>.2]; e[,ratio:=NULL][] }
+DD<-function(h) to_daily(h); EE<-function(h) to_daily(h[is.finite(chem)&chem>.2])
+lo<-function(X,y,w) {X<-cbind(1,X);p<-y;for(i in split(seq_along(y),w)) p[i]<-X[i,,drop=FALSE]%*%.lm.fit(X[-i,,drop=FALSE],y[-i])$coefficients;y-p}
+MD<-list(M1=c("rh","ref"),M2=c("rh","ref","smd"),M3=c("rh","ref","V3"))
+prep<-function(d,e) { z<-function(d,v) scale(as.matrix(d[,v,with=FALSE])); L<-list(d=d,e=e,w=split(seq_len(nrow(d)),d$week),we=split(seq_len(nrow(e)),e$week)); L$r0<-lo(z(d,"V3"),d$ratio,d$week); L$rA<-lo(z(d,c("rh","ref")),d$ratio,d$week); L$rB<-lo(z(d,c("rh","ref","V3")),d$ratio,d$week); L$pV<-lo(z(d,c("rh","vol")),d$pa,d$week); L$pS<-lo(z(d,c("rh","sig")),d$pa,d$week)
+  if(nrow(e)>=20) {L$X<-lapply(MD,function(v) cbind(1,z(e,v)));L$E<-sapply(MD,function(v) lo(z(e,v),e$ratio,e$week))}; L }
+met<-function(L,i,j) { d<-L$d; rm<-function(v) sqrt(mean(v[i]^2)); sl<-coef(lm.fit(cbind(1,d$V3[i]),d$ratio[i]))[2]; o<-c(`Median PurpleAir/reference`=median(d$ratio[i]),`Ratio R2 on V3`=cor(d$ratio[i],d$V3[i])^2,`Slope of ratio on V3`=unname(sl),`Ratio RMSE, V3 alone`=rm(L$r0),`Ratio RMSE, RH + ref`=rm(L$rA),`Ratio RMSE, RH + ref + V3`=rm(L$rB),`Cut in ratio RMSE from V3`=rm(L$rA)-rm(L$rB),`PurpleAir RMSE, RH + volume`=rm(L$pV),`PurpleAir RMSE, RH + V3 signal`=rm(L$pS),`Volume minus V3 RMSE`=rm(L$pV)-rm(L$pS))
+  if(!is.null(L$X)) { y<-L$e$ratio[j]; t<-sum((y-mean(y))^2); ri<-sapply(L$X,function(x) 1-sum(.lm.fit(x[j,],y)$residuals^2)/t); rw<-1-colSums(L$E[j,]^2)/t; rr<-sqrt(colMeans(L$E[j,]^2)); o<-c(o,setNames(ri,paste(names(ri),"R2, fit")),setNames(rw,paste(names(rw),"R2, held-out weeks")),setNames(rr,paste(names(rr),"RMSE, held-out weeks")),`M2 - M1, R2 held out`=rw[[2]]-rw[[1]],`M3 - M1, R2 held out`=rw[[3]]-rw[[1]],`M3 - M2, R2 held out`=rw[[3]]-rw[[2]]) }; o }
+jul<-function(h) h[!(site=="Rubidoux"&day>=as.integer(as.Date("2024-07-18"))&day<=as.integer(as.Date("2024-07-30")))]

@@ -1,0 +1,7 @@
+"Quantity","Rule","M1","M2","M3","M4"
+"Predictive R2","Current","0.33","0.41","0.42","0.46"
+"Predictive R2","Same hours","0.33","0.41","0.43","0.46"
+"MAE","Current","1.23","1.24","1.24","1.27"
+"MAE","Same hours","1.23","1.24","1.25","1.28"
+"Effect on the gain in R2","Difference","-","0.001 (-0.003 to 0.005)","0.001 (-0.003 to 0.006)","0.002 (-0.003 to 0.008)"
+"Effect on the reduction in MAE","Difference","-","-0.001 (-0.002 to 0.001)","-0.003 (-0.008 to 0.001)","-0.004 (-0.009 to 0.001)"

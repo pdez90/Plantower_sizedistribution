@@ -1,0 +1,2 @@
+# synthetic_groups.R   Shared by 12_synthetic_experiment.R and 12c_wins_by_volume_range.R: station groups and noise levels
+GR<-list(Rubidoux=list("Rubidoux",FALSE),`Look Rock`=list("LookRock",FALSE),`South DeKalb`=list("SouthDeKalb",FALSE),`La Casa`=list("LaCasa",FALSE),`Pooled 3`=list(SITES[1:3],FALSE),`Rubidoux, no Jul 18-30`=list("Rubidoux",TRUE),`Pooled 3, no Jul 18-30`=list(SITES[1:3],TRUE)); LV<-data.table(level=c("a","b","c","b","b","c","c"),block=c("week","week","week","day","3week","day","3week"))

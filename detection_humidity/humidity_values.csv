@@ -1,0 +1,29 @@
+humidity,site,mean_rh,median_rh,p95_rh,share_at_limit,median_diameter_growth
+Housing,LookRock,61.054,62.973,89.99,0.050102,1.1157
+Housing,Rubidoux,44.356,45.362,72.798,0.00026831,1.0714
+Housing,SouthDeKalb,56.257,60.165,77.782,0.0009901,1.0919
+Outdoor minus 9.7,LookRock,60.042,61.3,89.3,0.016604,1.1079
+Outdoor minus 9.7,Rubidoux,47.232,49.3,88.3,0,1.0838
+Outdoor minus 9.7,SouthDeKalb,69.776,76.3,89.3,0,1.1786
+"Detection, +4.8 C",LookRock,53.303,54.898,78.379,0,1.0856
+"Detection, +4.8 C",Rubidoux,38.946,39.92,63.652,0,1.0577
+"Detection, +4.8 C",SouthDeKalb,49.424,52.753,68.423,0,1.0683
+"Detection, +3.2 C",LookRock,59.099,60.969,87.09,0.01806,1.1071
+"Detection, +3.2 C",Rubidoux,42.995,44.005,70.519,0.00026831,1.0678
+"Detection, +3.2 C",SouthDeKalb,54.539,58.277,75.428,0,1.0852
+"Detection from outdoor monitor, +4.8 C",LookRock,51.087,51.907,72.465,0,1.077
+"Detection from outdoor monitor, +4.8 C",Rubidoux,42.005,43.683,71.312,0,1.0679
+"Detection from outdoor monitor, +4.8 C",SouthDeKalb,58.818,63.464,74.299,0,1.1035
+"Detection from outdoor monitor, +3.2 C",LookRock,56.597,57.365,80.106,0,1.0945
+"Detection from outdoor monitor, +3.2 C",Rubidoux,46.427,48.269,79.178,0,1.081
+"Detection from outdoor monitor, +3.2 C",SouthDeKalb,64.943,70.05,81.666,0,1.1376
+Outdoor as measured,LookRock,69.742,71,99,0.20711,1.1581
+Outdoor as measured,Rubidoux,56.932,59,98,0.10545,1.12
+Outdoor as measured,SouthDeKalb,79.476,86,99,0.43644,1.2913
+Housing,Mean,53.889,56.167,80.19,0.01712,1.093
+Outdoor minus 9.7,Mean,59.016,62.3,88.967,0.0055345,1.1234
+"Detection, +4.8 C",Mean,47.224,49.19,70.152,0,1.0705
+"Detection, +3.2 C",Mean,52.211,54.417,77.679,0.0061094,1.0867
+"Detection from outdoor monitor, +4.8 C",Mean,50.637,53.018,72.692,0,1.0828
+"Detection from outdoor monitor, +3.2 C",Mean,55.989,58.561,80.317,0,1.1044
+Outdoor as measured,Mean,68.716,72,98.667,0.24966,1.1898

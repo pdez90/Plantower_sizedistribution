@@ -1,0 +1,12 @@
+# extend_sizes_wb.R (K3): extend_sizes() for 20_extended_predictors.R, using wu_boor/lognormal_extrapolate.R unchanged
+# Daily mean distributions are fitted (21_size_bins_missing.R); every hour of the day gets the day's added bins scaled by that hour's measured volume from 0.15 to 0.806 um.
+# Uses measured sizes only. Hours on days with fewer than 18 valid size hours, and B1 or B2 days whose fit was not acceptable, are left empty (NA). C is kept when its fit was not acceptable and counted in K3_fit_days.csv.
+source("./wu_boor/lognormal_extrapolate.R"); WB<-"./wu_boor/"; KD<-readRDS("./ascent_purpleair/mechanism/median_rule/output/K3_daily_size_bins.rds"); EL<-function(um) list(lo=um*10^(-1/256),hi=um*10^(1/256))
+wb_constant<-local({p<-read.csv(paste0(WB,"extrapolation_predictions.csv"));p<-p[p$method=="A"&!duplicated(paste(p$method,p$id)),];stopifnot(nrow(p)==109);w<-1/as.numeric(table(p$city)[p$city]);o<-order(p$t_miss);p$t_miss[o][which(cumsum(w[o])>=sum(w)/2)[1]]})     # city-weighted median share above 0.81 um, physical 2.5 um top
+wb_bins<-function(um) {e<-EL(um);x<-extend_dist(um^-3,e$lo,e$hi,"A");stopifnot(abs(x$cut-max(e$hi))<1e-9,abs(x$cut-.806)<.001);x$cut*exp(x$dln_ext*5*(0:40))}      # 40 added bins, each exactly 5 cells of the function's grid
+wb_fit<-function(um,Nd,m,cores=6) {e<-EL(um);b<-wb_bins(um);z<-extend_many(Nd,e$lo,e$hi,m,from=.15,cut=.81,top=2.5,out=b,cores=cores);list(info=z[,1:9],n=as.matrix(z[,grep("^n_",names(z))]))}
+wb_const_bins<-function(um,Nd) {b<-wb_bins(um);D<-sqrt(b[-1]*b[-41]);v<-.lnm(D,WB_PRIOR$Dc,WB_PRIOR$sigma_c);n<-v/sum(v)/(pi/6*D^3);V<-as.vector(ifelse(is.finite(Nd),Nd,0)%*%(pi/6*um^3));outer(V*wb_constant/(1-wb_constant),n)}
+WB_FITS<-list(); wb_all<-function(site) { if(is.null(WB_FITS[[site]])) {r<-KD[[site]];f<-setNames(lapply(c("B1","B2","C"),function(m) wb_fit(r$um,r$Nd,m)),c("B1","B2","C"));f$constant<-list(info=NULL,n=wb_const_bins(r$um,r$Nd));WB_FITS[[site]]<<-f}; WB_FITS[[site]] }
+extend_sizes<-function(site,hour,um,N,fill=FALSE) { r<-KD[[site]];stopifnot(identical(as.numeric(hour),as.numeric(r$hour)));f<-wb_all(site);b<-wb_bins(um);k<-um>=.15;vh<-as.vector(N[,k]%*%um[k]^3);vd<-as.vector(r$Nd[,k]%*%um[k]^3);d<-match(r$day,r$days)
+  mk<-function(m,failed) {n<-f[[m]]$n;if(!fill&&m%in%c("B1","B2")) n[!f[[m]]$info$ok,]<-NA;list(um=sqrt(b[-1]*b[-41]),dlog=log10(b[2]/b[1]),N=n[d,,drop=FALSE]*(vh/vd[d]),failed=failed)}
+  list(constant=mk("constant",FALSE),B1=mk("B1",TRUE),B2=mk("B2",FALSE),C=mk("C",FALSE)) }

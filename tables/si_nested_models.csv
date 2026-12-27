@@ -1,0 +1,5 @@
+"Model","R2, months excluded","MAE, months excluded","R2, stations excluded","MAE, stations excluded"
+"M1: baseline","0.33","1.23","-0.36","2.42"
+"M2: modeled optical response","0.41","1.23","-0.56","2.47"
+"M3: sulfate and nitrate fractions","0.42","1.24","-3.20","3.12"
+"M4: both","0.46","1.27","-2.09","3.10"

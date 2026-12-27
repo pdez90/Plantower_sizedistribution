@@ -1,0 +1,5 @@
+"Model","Analysis 1: R2","Analysis 2: MAE"
+"M1: baseline","0.43","1.08"
+"M2: modeled optical response","0.50","1.07"
+"M3: sulfate and nitrate fractions","0.51","1.07"
+"M4: both","0.55","1.07"

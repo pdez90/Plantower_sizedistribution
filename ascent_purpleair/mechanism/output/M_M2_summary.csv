@@ -1,0 +1,19 @@
+station,monitors,hours_used,monitors_in_window,pairs_with_20_days,pair_distance_m,median_overlap_days,hourly_r,hourly_ratio,hourly_mad,daily_r,daily_ratio,daily_mad
+Rubidoux,kept monitors,both pass the channel rule,26,41,0 to 330,295,0.99 (0.05 to 1.00),1.08 (1.00 to 17.01),2.75 (0.83 to 18.50),0.99 (0.14 to 1.00),1.09 (1.00 to 9.82),2.08 (0.65 to 11.39)
+Rubidoux,all monitors,both pass the channel rule,26,173,0 to 330,117,0.97 (-0.16 to 1.00),1.47 (1.00 to 3090.62),4.10 (0.22 to 5279.73),0.98 (-0.48 to 1.00),1.37 (1.00 to 4476.73),3.84 (0.10 to 5350.10)
+Rubidoux,all monitors,no channel rule,26,269,0 to 330,383,0.10 (-0.48 to 1.00),1.91 (1.00 to 6558.62),301.48 (0.85 to 4551.17),0.13 (-0.68 to 1.00),2.05 (1.00 to 3323.93),279.88 (0.66 to 4552.69)
+Look Rock,kept monitors,both pass the channel rule,2,1,9 to 9,255,0.96 (0.96 to 0.96),1.16 (1.16 to 1.16),1.40 (1.40 to 1.40),0.98 (0.98 to 0.98),1.16 (1.16 to 1.16),1.22 (1.22 to 1.22)
+Look Rock,all monitors,both pass the channel rule,2,1,9 to 9,255,0.96 (0.96 to 0.96),1.16 (1.16 to 1.16),1.40 (1.40 to 1.40),0.98 (0.98 to 0.98),1.16 (1.16 to 1.16),1.22 (1.22 to 1.22)
+Look Rock,all monitors,no channel rule,2,1,9 to 9,257,0.95 (0.95 to 0.95),1.16 (1.16 to 1.16),1.44 (1.44 to 1.44),0.98 (0.98 to 0.98),1.16 (1.16 to 1.16),1.26 (1.26 to 1.26)
+South DeKalb,kept monitors,both pass the channel rule,4,1,0 to 0,308,0.99 (0.99 to 0.99),1.03 (1.03 to 1.03),0.81 (0.81 to 0.81),0.99 (0.99 to 0.99),1.03 (1.03 to 1.03),0.72 (0.72 to 0.72)
+South DeKalb,all monitors,both pass the channel rule,4,3,0 to 0,200,0.97 (0.97 to 0.99),1.09 (1.03 to 1.11),1.67 (0.81 to 1.85),0.98 (0.97 to 0.99),1.09 (1.03 to 1.13),1.52 (0.72 to 1.64)
+South DeKalb,all monitors,no channel rule,4,3,0 to 0,304,0.07 (0.07 to 0.99),1.02 (1.02 to 1.03),32.12 (0.84 to 32.53),0.07 (0.07 to 0.99),1.03 (1.01 to 1.05),33.28 (0.74 to 33.86)
+La Casa,kept monitors,both pass the channel rule,3,1,13 to 13,21,0.97 (0.97 to 0.97),1.07 (1.07 to 1.07),1.32 (1.32 to 1.32),0.98 (0.98 to 0.98),1.09 (1.09 to 1.09),1.34 (1.34 to 1.34)
+La Casa,all monitors,both pass the channel rule,3,1,13 to 13,21,0.97 (0.97 to 0.97),1.07 (1.07 to 1.07),1.32 (1.32 to 1.32),0.98 (0.98 to 0.98),1.09 (1.09 to 1.09),1.34 (1.34 to 1.34)
+La Casa,all monitors,no channel rule,3,1,13 to 13,21,0.97 (0.97 to 0.97),1.07 (1.07 to 1.07),1.32 (1.32 to 1.32),0.98 (0.98 to 0.98),1.09 (1.09 to 1.09),1.34 (1.34 to 1.34)
+Queens College,kept monitors,both pass the channel rule,2,0,none,,none,none,none,none,none,none
+Queens College,all monitors,both pass the channel rule,2,0,none,,none,none,none,none,none,none
+Queens College,all monitors,no channel rule,2,0,none,,none,none,none,none,none,none
+Lawrenceville,kept monitors,both pass the channel rule,4,3,375 to 749,245,0.86 (0.85 to 0.95),1.15 (1.07 to 1.21),2.40 (1.86 to 2.67),0.98 (0.97 to 0.98),1.15 (1.05 to 1.20),1.96 (1.32 to 2.27)
+Lawrenceville,all monitors,both pass the channel rule,4,3,375 to 749,245,0.86 (0.85 to 0.95),1.15 (1.07 to 1.21),2.40 (1.86 to 2.67),0.98 (0.97 to 0.98),1.15 (1.05 to 1.20),1.96 (1.32 to 2.27)
+Lawrenceville,all monitors,no channel rule,4,3,375 to 749,261,-0.01 (-0.02 to 0.94),1.15 (1.06 to 1.21),61.00 (2.77 to 65.55),0.01 (-0.01 to 0.98),1.16 (1.04 to 1.21),65.36 (2.34 to 71.14)

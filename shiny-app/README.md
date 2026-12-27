@@ -4,7 +4,7 @@ An R Shiny app that explains how particle size and composition affect PurpleAir 
 
 Author: Dr Priyanka deSouza
 
-The results have not been peer reviewed, and several analyses are exploratory. The code of the analyses is not here yet. It will be added to this repository.
+The results have not been peer reviewed, and several analyses are exploratory. The code of the analyses is in the main folder of this repository.
 
 ## Run it on your computer
 
@@ -27,7 +27,7 @@ shiny::runApp("shiny-app")
 
 ## Refresh the numbers
 
-This step needs the result files of the analyses, which will be added with the analysis code. From this folder, after an analysis is rerun:
+This step reads the result files of the analyses in this repository. From this folder, after an analysis is rerun:
 
 ```sh
 Rscript tools/make_data.R        # reads the result files in the folder above

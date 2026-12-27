@@ -1,0 +1,10 @@
+site,set,days
+Rubidoux,named monitor,50
+LookRock,named monitor,121
+SouthDeKalb,named monitor,213
+Rubidoux,"median, same days",50
+LookRock,"median, same days",121
+SouthDeKalb,"median, same days",213
+Rubidoux,"median, all 533 days",161
+LookRock,"median, all 533 days",159
+SouthDeKalb,"median, all 533 days",213

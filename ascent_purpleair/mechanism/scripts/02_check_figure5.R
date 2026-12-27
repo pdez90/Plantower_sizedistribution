@@ -1,0 +1,7 @@
+# 02_check_figure5.R: Eq. 16 against Table 1, and Eq. 13/14 with the paper's Figure 5 assumptions (ammonium sulfate)
+source("./ascent_purpleair/mechanism/scripts/mech_helpers.R")
+t1 <- data.table(D=c(.4,.7,1,2,10),table1=c(.724,.340,.135,.047,.010)); t1[,`:=`(eq16_log10=round(exp(-3.22*log10(D/.3)),3),eq16_ln=round(exp(-3.22*log(D/.3)),3))]; print(t1); cat("uncapped Eq. 16 at 0.1, 0.2 um:",round(exp(-3.22*log10(c(.1,.2)/.3)),2),"\n")
+AS <- 1.51+0i; g <- 10^seq(log10(.02),log10(10),length.out=700); E0 <- cs(g,AS)/vol1(g)/1.7; Ep <- E0*sizing_eff(g); Eu <- E0*exp(-3.22*log10(g/.3))
+at <- c(.1,.2,.3,.4,.5,.6,.8,1,2); print(data.table(D=at,mono_theory=round(approx(g,E0,at)$y,2),mono_pms=round(approx(g,Ep,at)$y,2)))
+ln <- function(f,mmd,gsd) sapply(mmd,function(x) {w<-dnorm(log(g),log(x),log(gsd));sum(w*f)/sum(w)}); for(s in c(1.5,1.8)) print(data.table(gsd=s,MMD=at,theory=round(ln(E0,at,s),2),pms=round(ln(Ep,at,s),2)))
+fwrite(data.table(D=g,theory=E0,pms_capped=Ep,pms_uncapped=Eu),MO("02_figure5_curves.csv"))

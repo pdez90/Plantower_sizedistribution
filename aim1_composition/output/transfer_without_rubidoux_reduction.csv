@@ -1,0 +1,6 @@
+site,cut,lo,hi,comparison
+LookRock,0.0827842055993279,0.0310886520140057,0.133217893432502,"+ core composition vs + humidity, temp."
+SouthDeKalb,0.0943410822687667,0.057279768806878,0.132457862277715,"+ core composition vs + humidity, temp."
+QueensCollege,-0.0952369477540805,-0.29247534348743,0.0598008208529055,"+ core composition vs + humidity, temp."
+Lawrenceville,0.0264887059371241,-0.034720749757064,0.0874384033867232,"+ core composition vs + humidity, temp."
+Mean of sites,0.0270942615127846,-0.0247555780928991,0.0718588187362622,"+ core composition vs + humidity, temp."

@@ -1,0 +1,15 @@
+# humidity_scenarios.R: calibration error with reported, quality-controlled and independent humidity, beside the gain from size and composition.
+# Plan: ascent_purpleair/humidity_scenarios_plan.md. Run after composition work, first part.
+source("./ascent_purpleair/scripts/humidity_data.R")
+run <- function(SS,lab,hs) { E <- lapply(SS,function(x) { e <- do.call(cbind,lapply(hs,function(v) err(x,v))); colnames(e) <- paste(rep(hs,each=3),c("EPA","M1","M4")); e }); W <- lapply(SS,function(x) split(seq_len(nrow(x)),x$week))
+  f <- function(L) { s <- sapply(L,colMeans); s <- cbind(s,Mean=rowMeans(s)); s }; e <- f(E); B <- replicate(NB,f(Map(function(a,w) a[unlist(w[sample.int(length(w),replace=TRUE)]),,drop=FALSE],E,W))); q <- function(M) apply(M,1,quantile,c(.025,.975)); o <- list()
+  for(v in hs) for(k in c("EPA","M1","M4")) { n <- paste(v,k); b <- paste("r1",k); g <- q(B[b,,]-B[n,,]); o[[length(o)+1]] <- data.table(set=lab,site=colnames(e),days=c(sapply(SS,nrow),NA),humidity=H[[v]],calibration=k,MAE=e[n,],gain_over_reported=e[b,]-e[n,],lo=g[1,],hi=g[2,]) }
+  for(v in hs) { g <- q(B[paste(v,"M1"),,]-B[paste(v,"M4"),,]); o[[length(o)+1]] <- data.table(set=lab,site=colnames(e),days=c(sapply(SS,nrow),NA),humidity=H[[v]],calibration="Gain of M4 over M1",MAE=NA_real_,gain_over_reported=e[paste(v,"M1"),]-e[paste(v,"M4"),],lo=g[1,],hi=g[2,]) }
+  o <- rbindlist(o); cat("\n##",lab,"\n"); y <- copy(o)[,x:=ifelse(is.na(MAE),sprintf("%+.3f (%+.3f, %+.3f)",gain_over_reported,lo,hi),sprintf("%.2f  %+.3f (%+.3f, %+.3f)",MAE,gain_over_reported,lo,hi))]; print(dcast(y,factor(calibration,c("EPA","M1","M4","Gain of M4 over M1"))+humidity~factor(site,colnames(e)),value.var="x")); o }
+sp <- function(x) { s <- intersect(S3,unique(x$site)); setNames(lapply(s,function(k) x[site==k]),s) }
+R <- list(run(sp(D),"Matched days",c("r1","r3","r4")),run(sp(D[site=="Rubidoux"&is.finite(r2)]),"Rubidoux, failed sensors left out",c("r1","r2","r3")),run(sp(D[site=="LookRock"&is.finite(r2)]),"Look Rock, days covered by the second sensor",c("r1","r2","r3")))
+# EPA correction on days with false saturation (nothing is fitted, so a subset can be scored)
+z <- D[site=="LookRock"&day%in%fs$day]; e <- function(v) z[,abs(.524*pa-8.62*get(v)+5.75-ref)]; g <- e("r1")-e("r3"); w <- split(seq_len(nrow(z)),z$week); b <- replicate(NB,mean(g[unlist(w[sample.int(length(w),replace=TRUE)])])); q <- quantile(b,c(.025,.975))
+cat("\nLook Rock, matched days with false saturation:",nrow(z),"; EPA correction MAE reported",round(mean(e("r1")),2),"from dew point",round(mean(e("r3")),2),"gain",sprintf("%.3f (%.3f, %.3f)",mean(g),q[1],q[2]),"\n")
+R <- c(R,list(data.table(set="Look Rock, days with false saturation",site="LookRock",days=nrow(z),humidity=H[c("r1","r3")],calibration="EPA",MAE=c(mean(e("r1")),mean(e("r3"))),gain_over_reported=c(0,mean(g)),lo=c(0,q[1]),hi=c(0,q[2])))); fwrite(rbindlist(R),paste0(OUT,"humidity_scenarios.csv"))
+# the paper's pooled results without the false-saturation days: relative bias and calibration

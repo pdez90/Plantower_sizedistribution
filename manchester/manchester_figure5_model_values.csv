@@ -1,0 +1,10 @@
+model,R2,set
+"A. As reported, index 1.52",0.766389960386087,All 815 days
+A2. Diameters converted to 1.52,0.864819046056564,All 815 days
+A2 with no attenuation below 0.30 µm,0.912065979562681,All 815 days
+A2 with all diameters × 1.32,0.975865759071872,All 815 days
+A2 with humidity-dependent growth,0.9601984148162,All 815 days
+Fine volume below 0.5 µm,0.983453792240831,All 815 days
+B. Daily index from composition,0.843531406172023,471 days with composition
+C. B with water uptake,0.957714034774127,471 days with composition
+D. C with black carbon absorption,0.971999466461347,471 days with composition

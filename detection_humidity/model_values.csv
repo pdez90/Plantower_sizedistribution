@@ -1,0 +1,321 @@
+measure,attenuation,model,site,est,lo,hi
+R2_stations,P,A,Rubidoux,0.34573,-0.14333,0.56735
+R2_stations,P,A,LookRock,-0.33533,-0.76876,-0.046824
+R2_stations,P,A,SouthDeKalb,-1.7193,-3.8277,-0.78156
+R2_stations,P,A,Mean,-0.56963,-1.3771,-0.1835
+R2_stations,P,Housing,Rubidoux,0.33923,-0.17059,0.57337
+R2_stations,P,Housing,LookRock,-0.45842,-0.95923,-0.11164
+R2_stations,P,Housing,SouthDeKalb,-2.516,-5.0851,-1.3243
+R2_stations,P,Housing,Mean,-0.87839,-1.8291,-0.40422
+R2_stations,P,Outdoor minus 9.7,Rubidoux,0.34016,-0.16523,0.55187
+R2_stations,P,Outdoor minus 9.7,LookRock,-0.09481,-0.4556,0.13767
+R2_stations,P,Outdoor minus 9.7,SouthDeKalb,-0.56474,-1.6768,-0.084544
+R2_stations,P,Outdoor minus 9.7,Mean,-0.10646,-0.59337,0.11775
+R2_stations,P,"Detection, +4.8 C",Rubidoux,0.36231,-0.12755,0.59165
+R2_stations,P,"Detection, +4.8 C",LookRock,-0.40775,-0.87863,-0.083383
+R2_stations,P,"Detection, +4.8 C",SouthDeKalb,-2.2344,-4.6804,-1.1314
+R2_stations,P,"Detection, +4.8 C",Mean,-0.75994,-1.6773,-0.32624
+R2_stations,P,"Detection, +3.2 C",Rubidoux,0.3454,-0.14679,0.57819
+R2_stations,P,"Detection, +3.2 C",LookRock,-0.4448,-0.93636,-0.10124
+R2_stations,P,"Detection, +3.2 C",SouthDeKalb,-2.4089,-4.896,-1.254
+R2_stations,P,"Detection, +3.2 C",Mean,-0.83611,-1.7559,-0.3803
+R2_stations,P,"Detection from outdoor monitor, +4.8 C",Rubidoux,0.36364,-0.11269,0.58064
+R2_stations,P,"Detection from outdoor monitor, +4.8 C",LookRock,-0.28711,-0.70728,-0.0082325
+R2_stations,P,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,-1.4679,-3.2966,-0.65211
+R2_stations,P,"Detection from outdoor monitor, +4.8 C",Mean,-0.46378,-1.2172,-0.13415
+R2_stations,P,"Detection from outdoor monitor, +3.2 C",Rubidoux,0.34918,-0.14585,0.56759
+R2_stations,P,"Detection from outdoor monitor, +3.2 C",LookRock,-0.23636,-0.63946,0.033599
+R2_stations,P,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,-1.198,-2.8223,-0.47903
+R2_stations,P,"Detection from outdoor monitor, +3.2 C",Mean,-0.36174,-1.0322,-0.071058
+R2_stations,P,Outdoor as measured,Rubidoux,0.29856,-0.2593,0.52853
+R2_stations,P,Outdoor as measured,LookRock,-0.15681,-0.55341,0.10015
+R2_stations,P,Outdoor as measured,SouthDeKalb,-0.5786,-1.8238,-0.058362
+R2_stations,P,Outdoor as measured,Mean,-0.14562,-0.68468,0.1049
+R2_stations,noP,A,Rubidoux,0.41141,-0.032229,0.61862
+R2_stations,noP,A,LookRock,-0.36357,-0.80776,-0.067368
+R2_stations,noP,A,SouthDeKalb,-1.6388,-3.7283,-0.73484
+R2_stations,noP,A,Mean,-0.53033,-1.3126,-0.18396
+R2_stations,noP,Housing,Rubidoux,0.35534,-0.15348,0.59961
+R2_stations,noP,Housing,LookRock,-0.57491,-1.1385,-0.19218
+R2_stations,noP,Housing,SouthDeKalb,-2.5662,-5.1153,-1.2993
+R2_stations,noP,Housing,Mean,-0.9286,-1.8969,-0.44956
+R2_stations,noP,Outdoor minus 9.7,Rubidoux,0.36895,-0.070282,0.5657
+R2_stations,noP,Outdoor minus 9.7,LookRock,-0.055289,-0.41036,0.16297
+R2_stations,noP,Outdoor minus 9.7,SouthDeKalb,-0.39718,-1.4663,0.062936
+R2_stations,noP,Outdoor minus 9.7,Mean,-0.027838,-0.48629,0.18352
+R2_stations,noP,"Detection, +4.8 C",Rubidoux,0.37904,-0.10218,0.60735
+R2_stations,noP,"Detection, +4.8 C",LookRock,-0.48863,-0.99871,-0.14299
+R2_stations,noP,"Detection, +4.8 C",SouthDeKalb,-2.1892,-4.5535,-1.0612
+R2_stations,noP,"Detection, +4.8 C",Mean,-0.76626,-1.6662,-0.32629
+R2_stations,noP,"Detection, +3.2 C",Rubidoux,0.36054,-0.14155,0.60244
+R2_stations,noP,"Detection, +3.2 C",LookRock,-0.5522,-1.1015,-0.18263
+R2_stations,noP,"Detection, +3.2 C",SouthDeKalb,-2.4285,-4.9129,-1.2112
+R2_stations,noP,"Detection, +3.2 C",Mean,-0.87339,-1.8011,-0.4074
+R2_stations,noP,"Detection from outdoor monitor, +4.8 C",Rubidoux,0.38643,-0.069861,0.59618
+R2_stations,noP,"Detection from outdoor monitor, +4.8 C",LookRock,-0.29823,-0.72234,-0.017254
+R2_stations,noP,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,-1.2565,-3.0093,-0.49645
+R2_stations,noP,"Detection from outdoor monitor, +4.8 C",Mean,-0.38942,-1.0535,-0.076181
+R2_stations,noP,"Detection from outdoor monitor, +3.2 C",Rubidoux,0.373,-0.074195,0.58149
+R2_stations,noP,"Detection from outdoor monitor, +3.2 C",LookRock,-0.2281,-0.62579,0.034532
+R2_stations,noP,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,-0.96948,-2.4322,-0.3146
+R2_stations,noP,"Detection from outdoor monitor, +3.2 C",Mean,-0.27486,-0.84865,-0.0010702
+R2_stations,noP,Outdoor as measured,Rubidoux,0.33446,-0.15615,0.55215
+R2_stations,noP,Outdoor as measured,LookRock,-0.13876,-0.52957,0.11693
+R2_stations,noP,Outdoor as measured,SouthDeKalb,-0.39,-1.453,0.074501
+R2_stations,noP,Outdoor as measured,Mean,-0.064768,-0.54838,0.16264
+R2_months,P,A,Rubidoux,0.53367,0.20203,0.67138
+R2_months,P,A,LookRock,0.34527,0.12768,0.49441
+R2_months,P,A,SouthDeKalb,0.3647,0.0084217,0.52946
+R2_months,P,A,Mean,0.41455,0.2364,0.48797
+R2_months,P,Housing,Rubidoux,0.56901,0.26106,0.69057
+R2_months,P,Housing,LookRock,0.41031,0.20995,0.53312
+R2_months,P,Housing,SouthDeKalb,0.38285,0.046729,0.54243
+R2_months,P,Housing,Mean,0.45406,0.28482,0.51749
+R2_months,P,Outdoor minus 9.7,Rubidoux,0.57924,0.27601,0.69096
+R2_months,P,Outdoor minus 9.7,LookRock,0.47073,0.27496,0.58319
+R2_months,P,Outdoor minus 9.7,SouthDeKalb,0.36695,0.023547,0.53864
+R2_months,P,Outdoor minus 9.7,Mean,0.47231,0.30382,0.53522
+R2_months,P,"Detection, +4.8 C",Rubidoux,0.5618,0.24562,0.68791
+R2_months,P,"Detection, +4.8 C",LookRock,0.38852,0.17679,0.52755
+R2_months,P,"Detection, +4.8 C",SouthDeKalb,0.38387,0.047824,0.54262
+R2_months,P,"Detection, +4.8 C",Mean,0.44473,0.27468,0.51095
+R2_months,P,"Detection, +3.2 C",Rubidoux,0.56669,0.25656,0.69003
+R2_months,P,"Detection, +3.2 C",LookRock,0.40056,0.19541,0.52677
+R2_months,P,"Detection, +3.2 C",SouthDeKalb,0.38339,0.047825,0.54215
+R2_months,P,"Detection, +3.2 C",Mean,0.45021,0.2825,0.51547
+R2_months,P,"Detection from outdoor monitor, +4.8 C",Rubidoux,0.56167,0.24834,0.68611
+R2_months,P,"Detection from outdoor monitor, +4.8 C",LookRock,0.39786,0.18776,0.54089
+R2_months,P,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,0.38256,0.045721,0.54191
+R2_months,P,"Detection from outdoor monitor, +4.8 C",Mean,0.44736,0.2773,0.51447
+R2_months,P,"Detection from outdoor monitor, +3.2 C",Rubidoux,0.56721,0.25955,0.68677
+R2_months,P,"Detection from outdoor monitor, +3.2 C",LookRock,0.41746,0.21548,0.55055
+R2_months,P,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,0.37998,0.041097,0.53991
+R2_months,P,"Detection from outdoor monitor, +3.2 C",Mean,0.45488,0.28671,0.52012
+R2_months,P,Outdoor as measured,Rubidoux,0.57855,0.26479,0.688
+R2_months,P,Outdoor as measured,LookRock,0.41922,0.21921,0.53181
+R2_months,P,Outdoor as measured,SouthDeKalb,0.36853,0.024898,0.53656
+R2_months,P,Outdoor as measured,Mean,0.45543,0.28239,0.51849
+R2_months,noP,A,Rubidoux,0.54133,0.21284,0.67838
+R2_months,noP,A,LookRock,0.36482,0.1436,0.51435
+R2_months,noP,A,SouthDeKalb,0.37437,0.033133,0.53581
+R2_months,noP,A,Mean,0.42684,0.24862,0.49763
+R2_months,noP,Housing,Rubidoux,0.58895,0.28598,0.70207
+R2_months,noP,Housing,LookRock,0.4244,0.22384,0.53712
+R2_months,noP,Housing,SouthDeKalb,0.38578,0.047772,0.55089
+R2_months,noP,Housing,Mean,0.46638,0.29885,0.52834
+R2_months,noP,Outdoor minus 9.7,Rubidoux,0.59669,0.30157,0.69868
+R2_months,noP,Outdoor minus 9.7,LookRock,0.50163,0.32307,0.6087
+R2_months,noP,Outdoor minus 9.7,SouthDeKalb,0.36165,0.020647,0.53626
+R2_months,noP,Outdoor minus 9.7,Mean,0.48666,0.32293,0.55048
+R2_months,noP,"Detection, +4.8 C",Rubidoux,0.5784,0.26566,0.69771
+R2_months,noP,"Detection, +4.8 C",LookRock,0.40217,0.19639,0.53158
+R2_months,noP,"Detection, +4.8 C",SouthDeKalb,0.38784,0.050961,0.54954
+R2_months,noP,"Detection, +4.8 C",Mean,0.45613,0.28798,0.51933
+R2_months,noP,"Detection, +3.2 C",Rubidoux,0.58557,0.28283,0.70018
+R2_months,noP,"Detection, +3.2 C",LookRock,0.41276,0.20508,0.5306
+R2_months,noP,"Detection, +3.2 C",SouthDeKalb,0.38666,0.049622,0.55057
+R2_months,noP,"Detection, +3.2 C",Mean,0.46166,0.29428,0.52233
+R2_months,noP,"Detection from outdoor monitor, +4.8 C",Rubidoux,0.5762,0.26138,0.69557
+R2_months,noP,"Detection from outdoor monitor, +4.8 C",LookRock,0.41782,0.20845,0.55399
+R2_months,noP,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,0.38464,0.049756,0.547
+R2_months,noP,"Detection from outdoor monitor, +4.8 C",Mean,0.45956,0.29013,0.52408
+R2_months,noP,"Detection from outdoor monitor, +3.2 C",Rubidoux,0.58305,0.27223,0.69586
+R2_months,noP,"Detection from outdoor monitor, +3.2 C",LookRock,0.44008,0.24028,0.56896
+R2_months,noP,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,0.38034,0.048687,0.54301
+R2_months,noP,"Detection from outdoor monitor, +3.2 C",Mean,0.46783,0.30111,0.53228
+R2_months,noP,Outdoor as measured,Rubidoux,0.59215,0.28666,0.69506
+R2_months,noP,Outdoor as measured,LookRock,0.4232,0.2309,0.53402
+R2_months,noP,Outdoor as measured,SouthDeKalb,0.36207,0.018604,0.53433
+R2_months,noP,Outdoor as measured,Mean,0.45914,0.28845,0.52357
+slope,P,A,Rubidoux,0.43103,0.18756,0.65051
+slope,P,A,LookRock,0.96044,0.7502,1.2306
+slope,P,A,SouthDeKalb,0.32926,0.19621,0.47873
+slope,P,A,Mean,0.57358,0.45096,0.70156
+slope,P,Housing,Rubidoux,0.60312,0.34775,0.8396
+slope,P,Housing,LookRock,1.1421,0.92527,1.4279
+slope,P,Housing,SouthDeKalb,0.35047,0.21603,0.48696
+slope,P,Housing,Mean,0.69855,0.57778,0.83404
+slope,P,Outdoor minus 9.7,Rubidoux,0.57327,0.30592,0.79535
+slope,P,Outdoor minus 9.7,LookRock,1.22,0.97245,1.4985
+slope,P,Outdoor minus 9.7,SouthDeKalb,0.33568,0.19502,0.47328
+slope,P,Outdoor minus 9.7,Mean,0.70965,0.57983,0.83774
+slope,P,"Detection, +4.8 C",Rubidoux,0.56937,0.32733,0.79264
+slope,P,"Detection, +4.8 C",LookRock,1.0985,0.8902,1.3654
+slope,P,"Detection, +4.8 C",SouthDeKalb,0.35069,0.2166,0.4876
+slope,P,"Detection, +4.8 C",Mean,0.67284,0.55358,0.80769
+slope,P,"Detection, +3.2 C",Rubidoux,0.59267,0.34156,0.82482
+slope,P,"Detection, +3.2 C",LookRock,1.1224,0.90315,1.4
+slope,P,"Detection, +3.2 C",SouthDeKalb,0.35084,0.2163,0.487
+slope,P,"Detection, +3.2 C",Mean,0.68863,0.56874,0.82579
+slope,P,"Detection from outdoor monitor, +4.8 C",Rubidoux,0.54982,0.31384,0.76764
+slope,P,"Detection from outdoor monitor, +4.8 C",LookRock,1.108,0.90387,1.3687
+slope,P,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,0.34634,0.21046,0.48363
+slope,P,"Detection from outdoor monitor, +4.8 C",Mean,0.66807,0.55276,0.79684
+slope,P,"Detection from outdoor monitor, +3.2 C",Rubidoux,0.56153,0.31237,0.78706
+slope,P,"Detection from outdoor monitor, +3.2 C",LookRock,1.1483,0.9306,1.4108
+slope,P,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,0.34378,0.20867,0.48244
+slope,P,"Detection from outdoor monitor, +3.2 C",Mean,0.68453,0.56402,0.81506
+slope,P,Outdoor as measured,Rubidoux,0.55764,0.32635,0.78306
+slope,P,Outdoor as measured,LookRock,1.1004,0.84272,1.4174
+slope,P,Outdoor as measured,SouthDeKalb,0.32204,0.19258,0.4535
+slope,P,Outdoor as measured,Mean,0.66003,0.53168,0.79545
+slope,noP,A,Rubidoux,0.73576,0.3976,1.0571
+slope,noP,A,LookRock,1.5789,1.2611,2.0013
+slope,noP,A,SouthDeKalb,0.52653,0.32067,0.74623
+slope,noP,A,Mean,0.94705,0.76736,1.14
+slope,noP,Housing,Rubidoux,1.0312,0.64526,1.3692
+slope,noP,Housing,LookRock,1.8054,1.4577,2.2788
+slope,noP,Housing,SouthDeKalb,0.53653,0.33517,0.73828
+slope,noP,Housing,Mean,1.1244,0.94192,1.3286
+slope,noP,Outdoor minus 9.7,Rubidoux,0.89237,0.51475,1.1986
+slope,noP,Outdoor minus 9.7,LookRock,1.9255,1.5272,2.3747
+slope,noP,Outdoor minus 9.7,SouthDeKalb,0.4807,0.27612,0.67286
+slope,noP,Outdoor minus 9.7,Mean,1.0995,0.90868,1.2953
+slope,noP,"Detection, +4.8 C",Rubidoux,0.97185,0.60113,1.2984
+slope,noP,"Detection, +4.8 C",LookRock,1.7685,1.446,2.2207
+slope,noP,"Detection, +4.8 C",SouthDeKalb,0.54222,0.34154,0.74985
+slope,noP,"Detection, +4.8 C",Mean,1.0942,0.92354,1.3018
+slope,noP,"Detection, +3.2 C",Rubidoux,1.0131,0.63165,1.3508
+slope,noP,"Detection, +3.2 C",LookRock,1.7795,1.4309,2.2401
+slope,noP,"Detection, +3.2 C",SouthDeKalb,0.53872,0.33699,0.74126
+slope,noP,"Detection, +3.2 C",Mean,1.1104,0.93105,1.3194
+slope,noP,"Detection from outdoor monitor, +4.8 C",Rubidoux,0.91137,0.55567,1.2326
+slope,noP,"Detection from outdoor monitor, +4.8 C",LookRock,1.8044,1.4656,2.235
+slope,noP,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,0.52773,0.32563,0.7353
+slope,noP,"Detection from outdoor monitor, +4.8 C",Mean,1.0812,0.90812,1.2845
+slope,noP,"Detection from outdoor monitor, +3.2 C",Rubidoux,0.91674,0.55445,1.2436
+slope,noP,"Detection from outdoor monitor, +3.2 C",LookRock,1.8603,1.5148,2.3152
+slope,noP,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,0.51575,0.31721,0.71494
+slope,noP,"Detection from outdoor monitor, +3.2 C",Mean,1.0976,0.91661,1.3006
+slope,noP,Outdoor as measured,Rubidoux,0.8409,0.51466,1.1722
+slope,noP,Outdoor as measured,LookRock,1.6352,1.2286,2.1217
+slope,noP,Outdoor as measured,SouthDeKalb,0.44832,0.2671,0.62317
+slope,noP,Outdoor as measured,Mean,0.97481,0.79111,1.1881
+MAE_stations,P,A,Rubidoux,3.6959,2.5432,4.864
+MAE_stations,P,A,LookRock,1.869,1.6304,2.1306
+MAE_stations,P,A,SouthDeKalb,1.7856,1.4372,2.3497
+MAE_stations,P,A,Mean,2.4501,1.9929,2.9872
+MAE_stations,P,Housing,Rubidoux,3.6982,2.5668,4.8857
+MAE_stations,P,Housing,LookRock,1.9122,1.6526,2.1663
+MAE_stations,P,Housing,SouthDeKalb,1.8956,1.4972,2.4498
+MAE_stations,P,Housing,Mean,2.502,2.0314,3.035
+MAE_stations,P,Outdoor minus 9.7,Rubidoux,3.5706,2.4694,4.6891
+MAE_stations,P,Outdoor minus 9.7,LookRock,1.737,1.513,1.995
+MAE_stations,P,Outdoor minus 9.7,SouthDeKalb,1.4489,1.1754,1.9201
+MAE_stations,P,Outdoor minus 9.7,Mean,2.2522,1.8111,2.7751
+MAE_stations,P,"Detection, +4.8 C",Rubidoux,3.6831,2.5465,4.857
+MAE_stations,P,"Detection, +4.8 C",LookRock,1.8969,1.6411,2.1542
+MAE_stations,P,"Detection, +4.8 C",SouthDeKalb,1.8463,1.4621,2.3981
+MAE_stations,P,"Detection, +4.8 C",Mean,2.4754,2.0109,3.0042
+MAE_stations,P,"Detection, +3.2 C",Rubidoux,3.6936,2.5588,4.8771
+MAE_stations,P,"Detection, +3.2 C",LookRock,1.9066,1.6477,2.1609
+MAE_stations,P,"Detection, +3.2 C",SouthDeKalb,1.8735,1.4801,2.418
+MAE_stations,P,"Detection, +3.2 C",Mean,2.4912,2.0233,3.0207
+MAE_stations,P,"Detection from outdoor monitor, +4.8 C",Rubidoux,3.67,2.5495,4.8215
+MAE_stations,P,"Detection from outdoor monitor, +4.8 C",LookRock,1.8447,1.6052,2.1044
+MAE_stations,P,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,1.7221,1.3844,2.2482
+MAE_stations,P,"Detection from outdoor monitor, +4.8 C",Mean,2.4122,1.9456,2.9342
+MAE_stations,P,"Detection from outdoor monitor, +3.2 C",Rubidoux,3.6608,2.5457,4.79
+MAE_stations,P,"Detection from outdoor monitor, +3.2 C",LookRock,1.8169,1.5833,2.0707
+MAE_stations,P,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,1.6553,1.3312,2.1789
+MAE_stations,P,"Detection from outdoor monitor, +3.2 C",Mean,2.3777,1.9109,2.9139
+MAE_stations,P,Outdoor as measured,Rubidoux,3.6615,2.5508,4.7911
+MAE_stations,P,Outdoor as measured,LookRock,1.7478,1.5147,2.0017
+MAE_stations,P,Outdoor as measured,SouthDeKalb,1.4828,1.1832,1.9812
+MAE_stations,P,Outdoor as measured,Mean,2.2974,1.8444,2.8357
+MAE_stations,noP,A,Rubidoux,3.6322,2.5307,4.7397
+MAE_stations,noP,A,LookRock,1.8951,1.6444,2.1502
+MAE_stations,noP,A,SouthDeKalb,1.7421,1.3983,2.3032
+MAE_stations,noP,A,Mean,2.4231,1.9723,2.9453
+MAE_stations,noP,Housing,Rubidoux,3.6469,2.5462,4.8197
+MAE_stations,noP,Housing,LookRock,1.9819,1.7163,2.2342
+MAE_stations,noP,Housing,SouthDeKalb,1.838,1.4367,2.4
+MAE_stations,noP,Housing,Mean,2.4889,2.0343,3.019
+MAE_stations,noP,Outdoor minus 9.7,Rubidoux,3.4096,2.3624,4.4581
+MAE_stations,noP,Outdoor minus 9.7,LookRock,1.7085,1.4869,1.9515
+MAE_stations,noP,Outdoor minus 9.7,SouthDeKalb,1.3164,1.0787,1.7309
+MAE_stations,noP,Outdoor minus 9.7,Mean,2.1448,1.7397,2.6393
+MAE_stations,noP,"Detection, +4.8 C",Rubidoux,3.6325,2.5375,4.7771
+MAE_stations,noP,"Detection, +4.8 C",LookRock,1.9514,1.6949,2.2036
+MAE_stations,noP,"Detection, +4.8 C",SouthDeKalb,1.7885,1.413,2.3439
+MAE_stations,noP,"Detection, +4.8 C",Mean,2.4575,2.0002,2.9792
+MAE_stations,noP,"Detection, +3.2 C",Rubidoux,3.6428,2.5432,4.8023
+MAE_stations,noP,"Detection, +3.2 C",LookRock,1.9719,1.7074,2.225
+MAE_stations,noP,"Detection, +3.2 C",SouthDeKalb,1.8153,1.4238,2.3709
+MAE_stations,noP,"Detection, +3.2 C",Mean,2.4767,2.0207,3.0025
+MAE_stations,noP,"Detection from outdoor monitor, +4.8 C",Rubidoux,3.5913,2.5194,4.7071
+MAE_stations,noP,"Detection from outdoor monitor, +4.8 C",LookRock,1.8617,1.6107,2.1165
+MAE_stations,noP,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,1.6516,1.3133,2.1661
+MAE_stations,noP,"Detection from outdoor monitor, +4.8 C",Mean,2.3682,1.9121,2.8906
+MAE_stations,noP,"Detection from outdoor monitor, +3.2 C",Rubidoux,3.5614,2.4952,4.664
+MAE_stations,noP,"Detection from outdoor monitor, +3.2 C",LookRock,1.8174,1.5733,2.0722
+MAE_stations,noP,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,1.5651,1.2594,2.0611
+MAE_stations,noP,"Detection from outdoor monitor, +3.2 C",Mean,2.3147,1.8737,2.8396
+MAE_stations,noP,Outdoor as measured,Rubidoux,3.5626,2.4658,4.6671
+MAE_stations,noP,Outdoor as measured,LookRock,1.7282,1.4911,1.9778
+MAE_stations,noP,Outdoor as measured,SouthDeKalb,1.3852,1.1116,1.8703
+MAE_stations,noP,Outdoor as measured,Mean,2.2253,1.7886,2.7413
+MAE_months,P,A,Rubidoux,1.9069,1.4905,2.8649
+MAE_months,P,A,LookRock,0.98129,0.83148,1.2375
+MAE_months,P,A,SouthDeKalb,0.79778,0.64698,1.0435
+MAE_months,P,A,Mean,1.2287,1.0787,1.5703
+MAE_months,P,Housing,Rubidoux,1.8752,1.479,2.7329
+MAE_months,P,Housing,LookRock,0.96434,0.81724,1.2002
+MAE_months,P,Housing,SouthDeKalb,0.78029,0.62696,1.0128
+MAE_months,P,Housing,Mean,1.2066,1.0647,1.5196
+MAE_months,P,Outdoor minus 9.7,Rubidoux,1.8637,1.4728,2.7227
+MAE_months,P,Outdoor minus 9.7,LookRock,0.92959,0.7923,1.1425
+MAE_months,P,Outdoor minus 9.7,SouthDeKalb,0.79279,0.64085,1.021
+MAE_months,P,Outdoor minus 9.7,Mean,1.1954,1.0542,1.5013
+MAE_months,P,"Detection, +4.8 C",Rubidoux,1.8823,1.4812,2.7667
+MAE_months,P,"Detection, +4.8 C",LookRock,0.97001,0.82306,1.2182
+MAE_months,P,"Detection, +4.8 C",SouthDeKalb,0.78123,0.63112,1.0174
+MAE_months,P,"Detection, +4.8 C",Mean,1.2112,1.0718,1.526
+MAE_months,P,"Detection, +3.2 C",Rubidoux,1.8775,1.4791,2.7426
+MAE_months,P,"Detection, +3.2 C",LookRock,0.9668,0.81737,1.2096
+MAE_months,P,"Detection, +3.2 C",SouthDeKalb,0.78052,0.62732,1.0135
+MAE_months,P,"Detection, +3.2 C",Mean,1.2083,1.0655,1.5231
+MAE_months,P,"Detection from outdoor monitor, +4.8 C",Rubidoux,1.882,1.4785,2.7605
+MAE_months,P,"Detection from outdoor monitor, +4.8 C",LookRock,0.96576,0.81959,1.2102
+MAE_months,P,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,0.78268,0.63389,1.0134
+MAE_months,P,"Detection from outdoor monitor, +4.8 C",Mean,1.2101,1.0702,1.522
+MAE_months,P,"Detection from outdoor monitor, +3.2 C",Rubidoux,1.8769,1.4761,2.7454
+MAE_months,P,"Detection from outdoor monitor, +3.2 C",LookRock,0.95789,0.81088,1.1904
+MAE_months,P,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,0.7845,0.63459,1.0119
+MAE_months,P,"Detection from outdoor monitor, +3.2 C",Mean,1.2064,1.0615,1.5155
+MAE_months,P,Outdoor as measured,Rubidoux,1.8578,1.4873,2.7133
+MAE_months,P,Outdoor as measured,LookRock,0.9562,0.81287,1.1809
+MAE_months,P,Outdoor as measured,SouthDeKalb,0.7857,0.63729,1.0098
+MAE_months,P,Outdoor as measured,Mean,1.1999,1.0617,1.4958
+MAE_months,noP,A,Rubidoux,1.9142,1.4869,2.829
+MAE_months,noP,A,LookRock,0.98368,0.83164,1.2401
+MAE_months,noP,A,SouthDeKalb,0.79429,0.64138,1.0376
+MAE_months,noP,A,Mean,1.2307,1.0826,1.5584
+MAE_months,noP,Housing,Rubidoux,1.865,1.4795,2.6826
+MAE_months,noP,Housing,LookRock,0.96492,0.81675,1.1949
+MAE_months,noP,Housing,SouthDeKalb,0.77744,0.62222,1.0118
+MAE_months,noP,Housing,Mean,1.2025,1.0637,1.4875
+MAE_months,noP,Outdoor minus 9.7,Rubidoux,1.8573,1.467,2.6945
+MAE_months,noP,Outdoor minus 9.7,LookRock,0.91878,0.78045,1.1235
+MAE_months,noP,Outdoor minus 9.7,SouthDeKalb,0.79633,0.6419,1.0313
+MAE_months,noP,Outdoor minus 9.7,Mean,1.1908,1.0509,1.4781
+MAE_months,noP,"Detection, +4.8 C",Rubidoux,1.8762,1.4814,2.7202
+MAE_months,noP,"Detection, +4.8 C",LookRock,0.97166,0.82274,1.2211
+MAE_months,noP,"Detection, +4.8 C",SouthDeKalb,0.7791,0.62442,1.0148
+MAE_months,noP,"Detection, +4.8 C",Mean,1.209,1.0696,1.5042
+MAE_months,noP,"Detection, +3.2 C",Rubidoux,1.869,1.4814,2.6994
+MAE_months,noP,"Detection, +3.2 C",LookRock,0.9676,0.81831,1.2045
+MAE_months,noP,"Detection, +3.2 C",SouthDeKalb,0.77791,0.62278,1.012
+MAE_months,noP,"Detection, +3.2 C",Mean,1.2048,1.065,1.4949
+MAE_months,noP,"Detection from outdoor monitor, +4.8 C",Rubidoux,1.8783,1.4822,2.7252
+MAE_months,noP,"Detection from outdoor monitor, +4.8 C",LookRock,0.96585,0.8181,1.2109
+MAE_months,noP,"Detection from outdoor monitor, +4.8 C",SouthDeKalb,0.78201,0.63198,1.0134
+MAE_months,noP,"Detection from outdoor monitor, +4.8 C",Mean,1.2087,1.0691,1.5057
+MAE_months,noP,"Detection from outdoor monitor, +3.2 C",Rubidoux,1.8712,1.4805,2.7138
+MAE_months,noP,"Detection from outdoor monitor, +3.2 C",LookRock,0.95587,0.80984,1.1812
+MAE_months,noP,"Detection from outdoor monitor, +3.2 C",SouthDeKalb,0.7846,0.63461,1.0133
+MAE_months,noP,"Detection from outdoor monitor, +3.2 C",Mean,1.2039,1.0617,1.4981
+MAE_months,noP,Outdoor as measured,Rubidoux,1.8485,1.4812,2.6852
+MAE_months,noP,Outdoor as measured,LookRock,0.95697,0.81356,1.1753
+MAE_months,noP,Outdoor as measured,SouthDeKalb,0.78715,0.63816,1.0119
+MAE_months,noP,Outdoor as measured,Mean,1.1975,1.0598,1.4857

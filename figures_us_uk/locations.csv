@@ -1,0 +1,11 @@
+site,label,country,lon,lat,use,source
+Rubidoux,Rubidoux,US,-117.41601,33.99958,bias,ASCENT
+LookRock,Look Rock,US,-83.941606,35.63348,bias,ASCENT
+SouthDeKalb,South DeKalb,US,-84.2905,33.6878,bias,ASCENT
+QueensCollege,Queens College,US,-73.82153,40.73614,transfer,ASCENT
+Lawrenceville,Lawrenceville,US,-79.960757,40.46542,transfer,ASCENT
+LaCasa,La Casa,US,-105.00518,39.77949,model,ASCENT
+TableMountain,Table Mountain,US,-105.2368,40.12498,model,NOAA GML
+JPL,JPL,US,-118.17,34.20,jpl,JPL
+Manchester,Manchester,UK,-2.214244,53.456636,uk,CEDA files
+London,London Honor Oak Park,UK,-0.037418,51.449674,uk,UK-AIR

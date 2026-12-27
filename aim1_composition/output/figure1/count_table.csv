@@ -1,0 +1,19 @@
+step,Rubidoux,LookRock,SouthDeKalb,QueensCollege,Lawrenceville
+"1 monitor-hours in the merged file (already 23+ readings), 1 Dec 2022 to 31 Dec 2024",285404,19462,26876,4938,9525
+"2 monitor-hours, 23+ readings and both channels",285404,19462,26876,4938,9525
+"3 monitor-hours, channels agree",177416,19395,24887,4932,9382
+"4 monitor-hours, monitors with >10% disagreement removed",102893,19395,18344,4932,9382
+5 station-hours with any monitor,17917,13324,10990,4938,9525
+6 station-hours with a valid monitor,17634,13294,10619,4932,9382
+7 plus reference PM2.5,17159,11467,10565,4871,9151
+8 plus monitor humidity and temperature,17159,10084,10565,3677,9151
+9 plus composition,5806,6096,8765,2849,7589
+10 plus size distribution,4469,4479,5869,1945,939
+"A days, 18+ hours of monitor, reference and weather",702,358,419,152,351
+B plus 18+ hours of composition,220,237,344,114,274
+  removed: monitor mean <1 ug/m3,2,6,1,3,0
+  removed: reference mean <1 ug/m3,1,0,0,0,0
+  removed: either <1 ug/m3,3,6,1,3,0
+C both means 1+ ug/m3,217,231,343,111,274
+D five-station transfer days,217,231,343,111,274
+E also 18+ hours of size,161,159,213,75,26

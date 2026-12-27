@@ -1,0 +1,8 @@
+set,days
+"PurpleAir, reference and weather, 18 h",912
+"... and FIDAS sizes with flag 1, same hours (main analysis)",815
+"... of those, with ACSM (18 h)",547
+"PurpleAir, reference, weather and ACSM",605
+"... and SMPS, 18 h (calibration, main version)",569
+... calibration days that are also FIDAS flag-1 days,513
+... calibration days without FIDAS flag-1 sizes,56

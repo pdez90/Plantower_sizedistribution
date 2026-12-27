@@ -1,0 +1,505 @@
+set,question,test,site,days,model,rmse_log,R2,MAE
+"Main, V3",Explain,Fit,Rubidoux,161,Weather,0.230997662757979,0.612346853709957,
+"Main, V3",Explain,Fit,Rubidoux,161,+ size,0.222793774676809,0.639392923584236,
+"Main, V3",Explain,Fit,Rubidoux,161,+ composition,0.209559509476617,0.68096165175836,
+"Main, V3",Explain,Fit,Rubidoux,161,+ both,0.207449398155289,0.687354271053133,
+"Main, V3",Explain,Fit,LookRock,159,Weather,0.450794813466178,0.257358533939689,
+"Main, V3",Explain,Fit,LookRock,159,+ size,0.41194993008347,0.379830733386084,
+"Main, V3",Explain,Fit,LookRock,159,+ composition,0.417390231504563,0.363342389640978,
+"Main, V3",Explain,Fit,LookRock,159,+ both,0.393752677238321,0.43341064242001,
+"Main, V3",Explain,Fit,SouthDeKalb,213,Weather,0.150822453592519,0.417663589481089,
+"Main, V3",Explain,Fit,SouthDeKalb,213,+ size,0.142333801714346,0.48136951518729,
+"Main, V3",Explain,Fit,SouthDeKalb,213,+ composition,0.140081746940756,0.49765158057285,
+"Main, V3",Explain,Fit,SouthDeKalb,213,+ both,0.133660974994725,0.542647358846599,
+"Main, V3",Explain,Months held out,Rubidoux,161,Weather,0.259938785645865,0.509125679412782,
+"Main, V3",Explain,Months held out,Rubidoux,161,+ size,0.254098096272124,0.530937229560466,
+"Main, V3",Explain,Months held out,Rubidoux,161,+ composition,0.245024582422345,0.563838369971569,
+"Main, V3",Explain,Months held out,Rubidoux,161,+ both,0.246532228587166,0.558454416635716,
+"Main, V3",Explain,Months held out,LookRock,159,Weather,0.465199066556914,0.209141033958288,
+"Main, V3",Explain,Months held out,LookRock,159,+ size,0.428187799442775,0.329976630556537,
+"Main, V3",Explain,Months held out,LookRock,159,+ composition,0.438385020606956,0.29768363927247,
+"Main, V3",Explain,Months held out,LookRock,159,+ both,0.418750771240518,0.359185082372373,
+"Main, V3",Explain,Months held out,SouthDeKalb,213,Weather,0.168517159212037,0.27300704782651,
+"Main, V3",Explain,Months held out,SouthDeKalb,213,+ size,0.157531579962275,0.36470242229462,
+"Main, V3",Explain,Months held out,SouthDeKalb,213,+ composition,0.151588272451624,0.41173481146578,
+"Main, V3",Explain,Months held out,SouthDeKalb,213,+ both,0.145649058241201,0.456928135314065,
+"Main, V3",Explain,Site held out,Rubidoux,161,Weather,0.309403713516251,0.304528743538328,
+"Main, V3",Explain,Site held out,Rubidoux,161,+ size,0.308257944749722,0.309670076898382,
+"Main, V3",Explain,Site held out,Rubidoux,161,+ composition,0.975954393796859,-5.91969876902959,
+"Main, V3",Explain,Site held out,Rubidoux,161,+ both,0.804690178161692,-3.70419745579298,
+"Main, V3",Explain,Site held out,LookRock,159,Weather,0.624511007160327,-0.425284519100219,
+"Main, V3",Explain,Site held out,LookRock,159,+ size,0.580243468839524,-0.230387456450942,
+"Main, V3",Explain,Site held out,LookRock,159,+ composition,0.589869506781272,-0.271549481998875,
+"Main, V3",Explain,Site held out,LookRock,159,+ both,0.5466011322338,-0.0918486143777595,
+"Main, V3",Explain,Site held out,SouthDeKalb,213,Weather,0.277412291147547,-0.970122995961729,
+"Main, V3",Explain,Site held out,SouthDeKalb,213,+ size,0.328636696646666,-1.76486579002518,
+"Main, V3",Explain,Site held out,SouthDeKalb,213,+ composition,0.414768450094327,-3.4040614438701,
+"Main, V3",Explain,Site held out,SouthDeKalb,213,+ both,0.368984001439279,-2.48543521181617,
+"Main, V3",Calibrate,Fit,Rubidoux,161,Weather,0.183597454776967,0.75511541147609,1.58170687595377
+"Main, V3",Calibrate,Fit,Rubidoux,161,+ size,0.183210091689883,0.756147660870955,1.57510207511891
+"Main, V3",Calibrate,Fit,Rubidoux,161,+ composition,0.182204083621962,0.758818298698128,1.60648010708751
+"Main, V3",Calibrate,Fit,Rubidoux,161,+ both,0.182176176617391,0.758892173479214,1.61048857675148
+"Main, V3",Calibrate,Fit,LookRock,159,Weather,0.186771640996987,0.872519651370729,0.931556904770835
+"Main, V3",Calibrate,Fit,LookRock,159,+ size,0.186771556152641,0.872519767191143,0.931426389039284
+"Main, V3",Calibrate,Fit,LookRock,159,+ composition,0.186441016775874,0.872970584771033,0.920765996830225
+"Main, V3",Calibrate,Fit,LookRock,159,+ both,0.186412197176052,0.873009853533094,0.922546535966246
+"Main, V3",Calibrate,Fit,SouthDeKalb,213,Weather,0.111851392115313,0.679723754058296,0.731933489457679
+"Main, V3",Calibrate,Fit,SouthDeKalb,213,+ size,0.109273201008532,0.694318417844111,0.70466675880626
+"Main, V3",Calibrate,Fit,SouthDeKalb,213,+ composition,0.106337528013278,0.710522334014902,0.68740425606743
+"Main, V3",Calibrate,Fit,SouthDeKalb,213,+ both,0.105518224628081,0.714965852102186,0.685224838670629
+"Main, V3",Calibrate,Months held out,Rubidoux,161,Weather,0.208685243646393,0.683618104828822,1.87747414187813
+"Main, V3",Calibrate,Months held out,Rubidoux,161,+ size,0.212144004593069,0.673043732338599,1.91244999769157
+"Main, V3",Calibrate,Months held out,Rubidoux,161,+ composition,0.217861685687354,0.655182053628182,1.97330226430294
+"Main, V3",Calibrate,Months held out,Rubidoux,161,+ both,0.224134700783112,0.63503909813232,2.02987979318994
+"Main, V3",Calibrate,Months held out,LookRock,159,Weather,0.19400438108824,0.862455113811875,0.971729098158212
+"Main, V3",Calibrate,Months held out,LookRock,159,+ size,0.199053259165521,0.85520286827973,0.992763229270354
+"Main, V3",Calibrate,Months held out,LookRock,159,+ composition,0.196056285108708,0.859530216832592,0.970674222471768
+"Main, V3",Calibrate,Months held out,LookRock,159,+ both,0.20126241622574,0.851971022988306,0.9967003201812
+"Main, V3",Calibrate,Months held out,SouthDeKalb,213,Weather,0.125191735588863,0.598770125037665,0.834463691239468
+"Main, V3",Calibrate,Months held out,SouthDeKalb,213,+ size,0.121844050994972,0.619941367552268,0.79777747615557
+"Main, V3",Calibrate,Months held out,SouthDeKalb,213,+ composition,0.116515132192848,0.652458551907576,0.770825682431885
+"Main, V3",Calibrate,Months held out,SouthDeKalb,213,+ both,0.116298779660427,0.653748026689177,0.777250552418853
+"Main, V3",Calibrate,Site held out,Rubidoux,161,Weather,0.334968917260881,0.184850698638595,3.67729396598689
+"Main, V3",Calibrate,Site held out,Rubidoux,161,+ size,0.340370920167786,0.158347070821242,3.76778158283134
+"Main, V3",Calibrate,Site held out,Rubidoux,161,+ composition,0.557919669706815,-1.26136927729356,5.65909188331018
+"Main, V3",Calibrate,Site held out,Rubidoux,161,+ both,0.556324415616503,-1.24845594442539,5.64768000191568
+"Main, V3",Calibrate,Site held out,LookRock,159,Weather,0.458698676628534,0.231088515294136,1.86310027387423
+"Main, V3",Calibrate,Site held out,LookRock,159,+ size,0.454963301211906,0.243560661167995,1.84750458786264
+"Main, V3",Calibrate,Site held out,LookRock,159,+ composition,0.460904180893917,0.223676614675672,1.84881412782477
+"Main, V3",Calibrate,Site held out,LookRock,159,+ both,0.45364758074937,0.247929468941148,1.84497305460225
+"Main, V3",Calibrate,Site held out,SouthDeKalb,213,Weather,0.243535382335195,-0.518329660902332,1.70942912391965
+"Main, V3",Calibrate,Site held out,SouthDeKalb,213,+ size,0.252776471683037,-0.635743627272204,1.78205982172984
+"Main, V3",Calibrate,Site held out,SouthDeKalb,213,+ composition,0.257486082786259,-0.697264244981541,1.85169477770742
+"Main, V3",Calibrate,Site held out,SouthDeKalb,213,+ both,0.255528168662851,-0.671550519033938,1.80000056927946
+"Eq. 16 response, V1",Explain,Fit,Rubidoux,161,Weather,0.230997662757979,0.612346853709957,
+"Eq. 16 response, V1",Explain,Fit,Rubidoux,161,+ size,0.21854153611776,0.653026645745832,
+"Eq. 16 response, V1",Explain,Fit,Rubidoux,161,+ composition,0.209559509476617,0.68096165175836,
+"Eq. 16 response, V1",Explain,Fit,Rubidoux,161,+ both,0.201813468884292,0.704111261354147,
+"Eq. 16 response, V1",Explain,Fit,LookRock,159,Weather,0.450794813466178,0.257358533939689,
+"Eq. 16 response, V1",Explain,Fit,LookRock,159,+ size,0.404598418347114,0.401767869655086,
+"Eq. 16 response, V1",Explain,Fit,LookRock,159,+ composition,0.417390231504563,0.363342389640978,
+"Eq. 16 response, V1",Explain,Fit,LookRock,159,+ both,0.385552117636916,0.45676523046607,
+"Eq. 16 response, V1",Explain,Fit,SouthDeKalb,213,Weather,0.150822453592519,0.417663589481089,
+"Eq. 16 response, V1",Explain,Fit,SouthDeKalb,213,+ size,0.141061625698888,0.49059909615338,
+"Eq. 16 response, V1",Explain,Fit,SouthDeKalb,213,+ composition,0.140081746940756,0.49765158057285,
+"Eq. 16 response, V1",Explain,Fit,SouthDeKalb,213,+ both,0.131185800204874,0.559429311989801,
+"Eq. 16 response, V1",Explain,Months held out,Rubidoux,161,Weather,0.259938785645865,0.509125679412782,
+"Eq. 16 response, V1",Explain,Months held out,Rubidoux,161,+ size,0.251027321863226,0.542205967450264,
+"Eq. 16 response, V1",Explain,Months held out,Rubidoux,161,+ composition,0.245024582422345,0.563838369971569,
+"Eq. 16 response, V1",Explain,Months held out,Rubidoux,161,+ both,0.239820199298403,0.582169959637022,
+"Eq. 16 response, V1",Explain,Months held out,LookRock,159,Weather,0.465199066556914,0.209141033958288,
+"Eq. 16 response, V1",Explain,Months held out,LookRock,159,+ size,0.420197595492887,0.35474927798354,
+"Eq. 16 response, V1",Explain,Months held out,LookRock,159,+ composition,0.438385020606956,0.29768363927247,
+"Eq. 16 response, V1",Explain,Months held out,LookRock,159,+ both,0.409228676731388,0.387997083155843,
+"Eq. 16 response, V1",Explain,Months held out,SouthDeKalb,213,Weather,0.168517159212037,0.27300704782651,
+"Eq. 16 response, V1",Explain,Months held out,SouthDeKalb,213,+ size,0.155975793983985,0.377188888760672,
+"Eq. 16 response, V1",Explain,Months held out,SouthDeKalb,213,+ composition,0.151588272451624,0.41173481146578,
+"Eq. 16 response, V1",Explain,Months held out,SouthDeKalb,213,+ both,0.143000582065758,0.476498955786878,
+"Eq. 16 response, V1",Explain,Site held out,Rubidoux,161,Weather,0.309403713516251,0.304528743538328,
+"Eq. 16 response, V1",Explain,Site held out,Rubidoux,161,+ size,0.28791931342034,0.397759805350788,
+"Eq. 16 response, V1",Explain,Site held out,Rubidoux,161,+ composition,0.975954393796859,-5.91969876902959,
+"Eq. 16 response, V1",Explain,Site held out,Rubidoux,161,+ both,0.758890550449761,-3.18394948062663,
+"Eq. 16 response, V1",Explain,Site held out,LookRock,159,Weather,0.624511007160327,-0.425284519100219,
+"Eq. 16 response, V1",Explain,Site held out,LookRock,159,+ size,0.587929910996834,-0.263201068719582,
+"Eq. 16 response, V1",Explain,Site held out,LookRock,159,+ composition,0.589869506781272,-0.271549481998875,
+"Eq. 16 response, V1",Explain,Site held out,LookRock,159,+ both,0.537460899169911,-0.0556382598452163,
+"Eq. 16 response, V1",Explain,Site held out,SouthDeKalb,213,Weather,0.277412291147547,-0.970122995961729,
+"Eq. 16 response, V1",Explain,Site held out,SouthDeKalb,213,+ size,0.319914489163499,-1.62005110199036,
+"Eq. 16 response, V1",Explain,Site held out,SouthDeKalb,213,+ composition,0.414768450094327,-3.4040614438701,
+"Eq. 16 response, V1",Explain,Site held out,SouthDeKalb,213,+ both,0.371866469153126,-2.54010368621683,
+"Eq. 16 response, V1",Calibrate,Fit,Rubidoux,161,Weather,0.183597454776967,0.75511541147609,1.58170687595377
+"Eq. 16 response, V1",Calibrate,Fit,Rubidoux,161,+ size,0.182465819893581,0.758124885704379,1.56417145642553
+"Eq. 16 response, V1",Calibrate,Fit,Rubidoux,161,+ composition,0.182204083621962,0.758818298698128,1.60648010708751
+"Eq. 16 response, V1",Calibrate,Fit,Rubidoux,161,+ both,0.18191326834215,0.759587582766802,1.5939980845946
+"Eq. 16 response, V1",Calibrate,Fit,LookRock,159,Weather,0.186771640996987,0.872519651370729,0.931556904770835
+"Eq. 16 response, V1",Calibrate,Fit,LookRock,159,+ size,0.186756781634879,0.872539934978009,0.933137158573767
+"Eq. 16 response, V1",Calibrate,Fit,LookRock,159,+ composition,0.186441016775874,0.872970584771033,0.920765996830225
+"Eq. 16 response, V1",Calibrate,Fit,LookRock,159,+ both,0.186342530425221,0.873104754380341,0.92435813287021
+"Eq. 16 response, V1",Calibrate,Fit,SouthDeKalb,213,Weather,0.111851392115313,0.679723754058296,0.731933489457679
+"Eq. 16 response, V1",Calibrate,Fit,SouthDeKalb,213,+ size,0.109002262449921,0.695832389264387,0.702573228330238
+"Eq. 16 response, V1",Calibrate,Fit,SouthDeKalb,213,+ composition,0.106337528013278,0.710522334014902,0.68740425606743
+"Eq. 16 response, V1",Calibrate,Fit,SouthDeKalb,213,+ both,0.105363644921746,0.715800366171355,0.68650226542189
+"Eq. 16 response, V1",Calibrate,Months held out,Rubidoux,161,Weather,0.208685243646393,0.683618104828822,1.87747414187813
+"Eq. 16 response, V1",Calibrate,Months held out,Rubidoux,161,+ size,0.212481972027225,0.672001151941209,1.91689084150261
+"Eq. 16 response, V1",Calibrate,Months held out,Rubidoux,161,+ composition,0.217861685687354,0.655182053628182,1.97330226430294
+"Eq. 16 response, V1",Calibrate,Months held out,Rubidoux,161,+ both,0.22500691774336,0.632193091101096,2.01492663425714
+"Eq. 16 response, V1",Calibrate,Months held out,LookRock,159,Weather,0.19400438108824,0.862455113811875,0.971729098158212
+"Eq. 16 response, V1",Calibrate,Months held out,LookRock,159,+ size,0.198526571991742,0.85596810968504,0.991160868907575
+"Eq. 16 response, V1",Calibrate,Months held out,LookRock,159,+ composition,0.196056285108708,0.859530216832592,0.970674222471768
+"Eq. 16 response, V1",Calibrate,Months held out,LookRock,159,+ both,0.200749850772997,0.852724049054731,0.995807465851545
+"Eq. 16 response, V1",Calibrate,Months held out,SouthDeKalb,213,Weather,0.125191735588863,0.598770125037665,0.834463691239468
+"Eq. 16 response, V1",Calibrate,Months held out,SouthDeKalb,213,+ size,0.121457293039663,0.622350306012575,0.792464484389747
+"Eq. 16 response, V1",Calibrate,Months held out,SouthDeKalb,213,+ composition,0.116515132192848,0.652458551907576,0.770825682431885
+"Eq. 16 response, V1",Calibrate,Months held out,SouthDeKalb,213,+ both,0.116097425153651,0.654945959135032,0.776957625718361
+"Eq. 16 response, V1",Calibrate,Site held out,Rubidoux,161,Weather,0.334968917260881,0.184850698638595,3.67729396598689
+"Eq. 16 response, V1",Calibrate,Site held out,Rubidoux,161,+ size,0.335755880891149,0.181016035957079,3.69972075861327
+"Eq. 16 response, V1",Calibrate,Site held out,Rubidoux,161,+ composition,0.557919669706815,-1.26136927729356,5.65909188331018
+"Eq. 16 response, V1",Calibrate,Site held out,Rubidoux,161,+ both,0.567287537512998,-1.33794681549132,5.72892428944251
+"Eq. 16 response, V1",Calibrate,Site held out,LookRock,159,Weather,0.458698676628534,0.231088515294136,1.86310027387423
+"Eq. 16 response, V1",Calibrate,Site held out,LookRock,159,+ size,0.459486230091703,0.228445914455644,1.88040140591724
+"Eq. 16 response, V1",Calibrate,Site held out,LookRock,159,+ composition,0.460904180893917,0.223676614675672,1.84881412782477
+"Eq. 16 response, V1",Calibrate,Site held out,LookRock,159,+ both,0.454921776749292,0.243698735177628,1.8837197696798
+"Eq. 16 response, V1",Calibrate,Site held out,SouthDeKalb,213,Weather,0.243535382335195,-0.518329660902332,1.70942912391965
+"Eq. 16 response, V1",Calibrate,Site held out,SouthDeKalb,213,+ size,0.248539762345933,-0.581370741870423,1.737556749876
+"Eq. 16 response, V1",Calibrate,Site held out,SouthDeKalb,213,+ composition,0.257486082786259,-0.697264244981541,1.85169477770742
+"Eq. 16 response, V1",Calibrate,Site held out,SouthDeKalb,213,+ both,0.25862225428485,-0.712275835420918,1.83607214328481
+"ASCENT-named sensor, V3",Explain,Fit,Rubidoux,50,Weather,0.183026812691412,0.749064930014295,
+"ASCENT-named sensor, V3",Explain,Fit,Rubidoux,50,+ size,0.147996580944618,0.835927690079736,
+"ASCENT-named sensor, V3",Explain,Fit,Rubidoux,50,+ composition,0.149340338307949,0.832934725190242,
+"ASCENT-named sensor, V3",Explain,Fit,Rubidoux,50,+ both,0.106268066656152,0.915406404013563,
+"ASCENT-named sensor, V3",Explain,Fit,LookRock,121,Weather,0.39526128176555,0.261875469941707,
+"ASCENT-named sensor, V3",Explain,Fit,LookRock,121,+ size,0.356631144626407,0.399103569641854,
+"ASCENT-named sensor, V3",Explain,Fit,LookRock,121,+ composition,0.364427805471935,0.372542809260488,
+"ASCENT-named sensor, V3",Explain,Fit,LookRock,121,+ both,0.339486418978469,0.455489950511223,
+"ASCENT-named sensor, V3",Explain,Fit,SouthDeKalb,213,Weather,0.150822453592519,0.417663589481089,
+"ASCENT-named sensor, V3",Explain,Fit,SouthDeKalb,213,+ size,0.142333801714346,0.48136951518729,
+"ASCENT-named sensor, V3",Explain,Fit,SouthDeKalb,213,+ composition,0.140081746940756,0.49765158057285,
+"ASCENT-named sensor, V3",Explain,Fit,SouthDeKalb,213,+ both,0.133660974994725,0.542647358846599,
+"ASCENT-named sensor, V3",Explain,Months held out,Rubidoux,50,Weather,0.333394803461014,0.167374743624369,
+"ASCENT-named sensor, V3",Explain,Months held out,Rubidoux,50,+ size,0.229359554709343,0.605937052603008,
+"ASCENT-named sensor, V3",Explain,Months held out,Rubidoux,50,+ composition,0.238192066630051,0.575002365515953,
+"ASCENT-named sensor, V3",Explain,Months held out,Rubidoux,50,+ both,0.203082731398839,0.691057312927506,
+"ASCENT-named sensor, V3",Explain,Months held out,LookRock,121,Weather,0.405869056357579,0.221725192535183,
+"ASCENT-named sensor, V3",Explain,Months held out,LookRock,121,+ size,0.371812085330654,0.346857276300095,
+"ASCENT-named sensor, V3",Explain,Months held out,LookRock,121,+ composition,0.381102823604491,0.313808360852339,
+"ASCENT-named sensor, V3",Explain,Months held out,LookRock,121,+ both,0.360141600719436,0.387215642960381,
+"ASCENT-named sensor, V3",Explain,Months held out,SouthDeKalb,213,Weather,0.168517159212037,0.27300704782651,
+"ASCENT-named sensor, V3",Explain,Months held out,SouthDeKalb,213,+ size,0.157531579962275,0.36470242229462,
+"ASCENT-named sensor, V3",Explain,Months held out,SouthDeKalb,213,+ composition,0.151588272451624,0.41173481146578,
+"ASCENT-named sensor, V3",Explain,Months held out,SouthDeKalb,213,+ both,0.145649058241201,0.456928135314065,
+"ASCENT-named sensor, V3",Explain,Site held out,Rubidoux,50,Weather,0.218902156424008,0.641051611840109,
+"ASCENT-named sensor, V3",Explain,Site held out,Rubidoux,50,+ size,0.206165867222487,0.681605572499266,
+"ASCENT-named sensor, V3",Explain,Site held out,Rubidoux,50,+ composition,0.942069226464015,-5.64810029316495,
+"ASCENT-named sensor, V3",Explain,Site held out,Rubidoux,50,+ both,0.756484182491631,-3.2867842967617,
+"ASCENT-named sensor, V3",Explain,Site held out,LookRock,121,Weather,0.515051581459058,-0.253321642433938,
+"ASCENT-named sensor, V3",Explain,Site held out,LookRock,121,+ size,0.468554652498771,-0.0372455928870761,
+"ASCENT-named sensor, V3",Explain,Site held out,LookRock,121,+ composition,0.492998754563507,-0.148293042472388,
+"ASCENT-named sensor, V3",Explain,Site held out,LookRock,121,+ both,0.44712231719724,0.0554742902377512,
+"ASCENT-named sensor, V3",Explain,Site held out,SouthDeKalb,213,Weather,0.293180167138731,-1.2004480409827,
+"ASCENT-named sensor, V3",Explain,Site held out,SouthDeKalb,213,+ size,0.320532429684045,-1.63018255552234,
+"ASCENT-named sensor, V3",Explain,Site held out,SouthDeKalb,213,+ composition,0.35731303725294,-2.26843360398416,
+"ASCENT-named sensor, V3",Explain,Site held out,SouthDeKalb,213,+ both,0.310644680562712,-1.47041425290517,
+"ASCENT-named sensor, V3",Calibrate,Fit,Rubidoux,50,Weather,0.141272016776432,0.850498958556807,1.59628955616443
+"ASCENT-named sensor, V3",Calibrate,Fit,Rubidoux,50,+ size,0.121665400049163,0.889116709651072,1.49380024970271
+"ASCENT-named sensor, V3",Calibrate,Fit,Rubidoux,50,+ composition,0.138425664253883,0.856462571932607,1.53975023324959
+"ASCENT-named sensor, V3",Calibrate,Fit,Rubidoux,50,+ both,0.0962390845749888,0.930619904313778,1.28126707320352
+"ASCENT-named sensor, V3",Calibrate,Fit,LookRock,121,Weather,0.17694577163921,0.852075037714151,0.916655816866994
+"ASCENT-named sensor, V3",Calibrate,Fit,LookRock,121,+ size,0.176830525322049,0.852267664588129,0.910692993888759
+"ASCENT-named sensor, V3",Calibrate,Fit,LookRock,121,+ composition,0.175745766081636,0.85407462048532,0.895443141386287
+"ASCENT-named sensor, V3",Calibrate,Fit,LookRock,121,+ both,0.175741538003526,0.854081641723952,0.894796717929092
+"ASCENT-named sensor, V3",Calibrate,Fit,SouthDeKalb,213,Weather,0.111851392115313,0.679723754058296,0.731933489457679
+"ASCENT-named sensor, V3",Calibrate,Fit,SouthDeKalb,213,+ size,0.109273201008532,0.694318417844111,0.70466675880626
+"ASCENT-named sensor, V3",Calibrate,Fit,SouthDeKalb,213,+ composition,0.106337528013278,0.710522334014902,0.68740425606743
+"ASCENT-named sensor, V3",Calibrate,Fit,SouthDeKalb,213,+ both,0.105518224628081,0.714965852102186,0.685224838670629
+"ASCENT-named sensor, V3",Calibrate,Months held out,Rubidoux,50,Weather,0.323498257028046,0.216072647529168,4.15138022999268
+"ASCENT-named sensor, V3",Calibrate,Months held out,Rubidoux,50,+ size,0.268550812001578,0.459762325196268,3.40355645452327
+"ASCENT-named sensor, V3",Calibrate,Months held out,Rubidoux,50,+ composition,0.374954115651758,-0.0531450181566695,4.81082870676668
+"ASCENT-named sensor, V3",Calibrate,Months held out,Rubidoux,50,+ both,0.221849552741632,0.631320455062949,3.04007051506016
+"ASCENT-named sensor, V3",Calibrate,Months held out,LookRock,121,Weather,0.185241550011747,0.837879512220236,0.961811272027553
+"ASCENT-named sensor, V3",Calibrate,Months held out,LookRock,121,+ size,0.189631530794677,0.830104376768976,0.978062957327682
+"ASCENT-named sensor, V3",Calibrate,Months held out,LookRock,121,+ composition,0.185587995392829,0.837272538073239,0.950863487554304
+"ASCENT-named sensor, V3",Calibrate,Months held out,LookRock,121,+ both,0.190133627669141,0.829203503449404,0.969901266054926
+"ASCENT-named sensor, V3",Calibrate,Months held out,SouthDeKalb,213,Weather,0.125191735588863,0.598770125037665,0.834463691239468
+"ASCENT-named sensor, V3",Calibrate,Months held out,SouthDeKalb,213,+ size,0.121844050994972,0.619941367552268,0.79777747615557
+"ASCENT-named sensor, V3",Calibrate,Months held out,SouthDeKalb,213,+ composition,0.116515132192848,0.652458551907576,0.770825682431885
+"ASCENT-named sensor, V3",Calibrate,Months held out,SouthDeKalb,213,+ both,0.116298779660427,0.653748026689177,0.777250552418853
+"ASCENT-named sensor, V3",Calibrate,Site held out,Rubidoux,50,Weather,0.291932503584331,0.361594189257285,4.3295683170556
+"ASCENT-named sensor, V3",Calibrate,Site held out,Rubidoux,50,+ size,0.306596761929088,0.295846965157049,4.64861467583497
+"ASCENT-named sensor, V3",Calibrate,Site held out,Rubidoux,50,+ composition,0.61136775839908,-1.79986435200745,8.1199733081446
+"ASCENT-named sensor, V3",Calibrate,Site held out,Rubidoux,50,+ both,0.600153129594879,-1.69808779914573,8.0210299056779
+"ASCENT-named sensor, V3",Calibrate,Site held out,LookRock,121,Weather,0.366461239727134,0.36552110268479,1.66197432938054
+"ASCENT-named sensor, V3",Calibrate,Site held out,LookRock,121,+ size,0.366348702979525,0.365910727672786,1.62738517146651
+"ASCENT-named sensor, V3",Calibrate,Site held out,LookRock,121,+ composition,0.36663994773629,0.36490213349928,1.63937879910616
+"ASCENT-named sensor, V3",Calibrate,Site held out,LookRock,121,+ both,0.354526978929381,0.406173370825412,1.66692784577383
+"ASCENT-named sensor, V3",Calibrate,Site held out,SouthDeKalb,213,Weather,0.245033193990574,-0.537063409089795,1.7392218964484
+"ASCENT-named sensor, V3",Calibrate,Site held out,SouthDeKalb,213,+ size,0.255752179097139,-0.674482554976442,1.8580764089757
+"ASCENT-named sensor, V3",Calibrate,Site held out,SouthDeKalb,213,+ composition,0.251828152639973,-0.623493301452394,1.73841251098053
+"ASCENT-named sensor, V3",Calibrate,Site held out,SouthDeKalb,213,+ both,0.245096093961385,-0.537852638100119,1.65184189110409
+"Without July and August 2024, V3",Explain,Fit,Rubidoux,161,Weather,0.230997662757979,0.612346853709957,
+"Without July and August 2024, V3",Explain,Fit,Rubidoux,161,+ size,0.222793774676809,0.639392923584236,
+"Without July and August 2024, V3",Explain,Fit,Rubidoux,161,+ composition,0.209559509476617,0.68096165175836,
+"Without July and August 2024, V3",Explain,Fit,Rubidoux,161,+ both,0.207449398155289,0.687354271053133,
+"Without July and August 2024, V3",Explain,Fit,LookRock,153,Weather,0.456370006814964,0.258588300651611,
+"Without July and August 2024, V3",Explain,Fit,LookRock,153,+ size,0.417914894853556,0.37827125601005,
+"Without July and August 2024, V3",Explain,Fit,LookRock,153,+ composition,0.423433974026475,0.361741441293335,
+"Without July and August 2024, V3",Explain,Fit,LookRock,153,+ both,0.399199386973214,0.432710196536498,
+"Without July and August 2024, V3",Explain,Fit,SouthDeKalb,172,Weather,0.145753268266627,0.461112111007792,
+"Without July and August 2024, V3",Explain,Fit,SouthDeKalb,172,+ size,0.135506935002224,0.534215680514064,
+"Without July and August 2024, V3",Explain,Fit,SouthDeKalb,172,+ composition,0.134610459023037,0.540358291725498,
+"Without July and August 2024, V3",Explain,Fit,SouthDeKalb,172,+ both,0.125528618036808,0.600287881969688,
+"Without July and August 2024, V3",Explain,Months held out,Rubidoux,161,Weather,0.259938785645865,0.509125679412782,
+"Without July and August 2024, V3",Explain,Months held out,Rubidoux,161,+ size,0.254098096272124,0.530937229560466,
+"Without July and August 2024, V3",Explain,Months held out,Rubidoux,161,+ composition,0.245024582422345,0.563838369971569,
+"Without July and August 2024, V3",Explain,Months held out,Rubidoux,161,+ both,0.246532228587166,0.558454416635716,
+"Without July and August 2024, V3",Explain,Months held out,LookRock,153,Weather,0.472187382309693,0.206304346985254,
+"Without July and August 2024, V3",Explain,Months held out,LookRock,153,+ size,0.435143673220943,0.325952358978104,
+"Without July and August 2024, V3",Explain,Months held out,LookRock,153,+ composition,0.445198513827809,0.294442101578545,
+"Without July and August 2024, V3",Explain,Months held out,LookRock,153,+ both,0.425308888068524,0.356076665275295,
+"Without July and August 2024, V3",Explain,Months held out,SouthDeKalb,172,Weather,0.169178925504572,0.273970371276704,
+"Without July and August 2024, V3",Explain,Months held out,SouthDeKalb,172,+ size,0.155885958875642,0.383581283177384,
+"Without July and August 2024, V3",Explain,Months held out,SouthDeKalb,172,+ composition,0.151498636582903,0.417790525672803,
+"Without July and August 2024, V3",Explain,Months held out,SouthDeKalb,172,+ both,0.142482615217307,0.485025676999238,
+"Without July and August 2024, V3",Explain,Site held out,Rubidoux,161,Weather,0.324391720790319,0.235517295000259,
+"Without July and August 2024, V3",Explain,Site held out,Rubidoux,161,+ size,0.330600669490164,0.205972398854583,
+"Without July and August 2024, V3",Explain,Site held out,Rubidoux,161,+ composition,0.918823190178529,-5.13326934586915,
+"Without July and August 2024, V3",Explain,Site held out,Rubidoux,161,+ both,0.77960104898295,-3.41542966740696,
+"Without July and August 2024, V3",Explain,Site held out,LookRock,153,Weather,0.630157104781401,-0.413588229995141,
+"Without July and August 2024, V3",Explain,Site held out,LookRock,153,+ size,0.587646705070312,-0.229299930310795,
+"Without July and August 2024, V3",Explain,Site held out,LookRock,153,+ composition,0.59830400338002,-0.274292314492803,
+"Without July and August 2024, V3",Explain,Site held out,LookRock,153,+ both,0.553271082551333,-0.0896855448698479,
+"Without July and August 2024, V3",Explain,Site held out,SouthDeKalb,172,Weather,0.270180919414415,-0.851702317505673,
+"Without July and August 2024, V3",Explain,Site held out,SouthDeKalb,172,+ size,0.343700174770264,-1.99654859881025,
+"Without July and August 2024, V3",Explain,Site held out,SouthDeKalb,172,+ composition,0.422666162624304,-3.5316543984967,
+"Without July and August 2024, V3",Explain,Site held out,SouthDeKalb,172,+ both,0.377358353674855,-2.61218310232102,
+"Without July and August 2024, V3",Calibrate,Fit,Rubidoux,161,Weather,0.183597454776967,0.75511541147609,1.58170687595377
+"Without July and August 2024, V3",Calibrate,Fit,Rubidoux,161,+ size,0.183210091689883,0.756147660870955,1.57510207511891
+"Without July and August 2024, V3",Calibrate,Fit,Rubidoux,161,+ composition,0.182204083621962,0.758818298698128,1.60648010708751
+"Without July and August 2024, V3",Calibrate,Fit,Rubidoux,161,+ both,0.182176176617391,0.758892173479214,1.61048857675148
+"Without July and August 2024, V3",Calibrate,Fit,LookRock,153,Weather,0.187908497519962,0.874304975706864,0.926430052691491
+"Without July and August 2024, V3",Calibrate,Fit,LookRock,153,+ size,0.187908134944836,0.874305460771093,0.926026750128678
+"Without July and August 2024, V3",Calibrate,Fit,LookRock,153,+ composition,0.187492130900522,0.87486138726884,0.912883230910083
+"Without July and August 2024, V3",Calibrate,Fit,LookRock,153,+ both,0.187460735117477,0.874903292982684,0.915703500783316
+"Without July and August 2024, V3",Calibrate,Fit,SouthDeKalb,172,Weather,0.108046000761571,0.703872177931756,0.738793781951855
+"Without July and August 2024, V3",Calibrate,Fit,SouthDeKalb,172,+ size,0.104565972489513,0.722640796574917,0.691003652201809
+"Without July and August 2024, V3",Calibrate,Fit,SouthDeKalb,172,+ composition,0.102764973614076,0.732112746442255,0.689062274442124
+"Without July and August 2024, V3",Calibrate,Fit,SouthDeKalb,172,+ both,0.101278695724218,0.739805555654605,0.67922842737592
+"Without July and August 2024, V3",Calibrate,Months held out,Rubidoux,161,Weather,0.208685243646393,0.683618104828822,1.87747414187813
+"Without July and August 2024, V3",Calibrate,Months held out,Rubidoux,161,+ size,0.212144004593069,0.673043732338599,1.91244999769157
+"Without July and August 2024, V3",Calibrate,Months held out,Rubidoux,161,+ composition,0.217861685687354,0.655182053628182,1.97330226430294
+"Without July and August 2024, V3",Calibrate,Months held out,Rubidoux,161,+ both,0.224134700783112,0.63503909813232,2.02987979318994
+"Without July and August 2024, V3",Calibrate,Months held out,LookRock,153,Weather,0.195860531201908,0.863441385371021,0.971817361942622
+"Without July and August 2024, V3",Calibrate,Months held out,LookRock,153,+ size,0.202193553373414,0.854467545011289,1.00142240543239
+"Without July and August 2024, V3",Calibrate,Months held out,LookRock,153,+ composition,0.197787374951745,0.86074128635535,0.96991779437437
+"Without July and August 2024, V3",Calibrate,Months held out,LookRock,153,+ both,0.204385152985047,0.851295560261271,1.00609549989447
+"Without July and August 2024, V3",Calibrate,Months held out,SouthDeKalb,172,Weather,0.123969255974001,0.610156938421327,0.863387160870295
+"Without July and August 2024, V3",Calibrate,Months held out,SouthDeKalb,172,+ size,0.119870410780684,0.635509841245203,0.804781511417987
+"Without July and August 2024, V3",Calibrate,Months held out,SouthDeKalb,172,+ composition,0.115976766180882,0.658804095408495,0.795469854066098
+"Without July and August 2024, V3",Calibrate,Months held out,SouthDeKalb,172,+ both,0.115420196653117,0.66207101841267,0.787782186503144
+"Without July and August 2024, V3",Calibrate,Site held out,Rubidoux,161,Weather,0.333519521979342,0.191889664937938,3.63623825172877
+"Without July and August 2024, V3",Calibrate,Site held out,Rubidoux,161,+ size,0.339040305694207,0.164914767743006,3.73709837641182
+"Without July and August 2024, V3",Calibrate,Site held out,Rubidoux,161,+ composition,0.493541508593364,-0.769601632391995,5.15377890258656
+"Without July and August 2024, V3",Calibrate,Site held out,Rubidoux,161,+ both,0.493816968225864,-0.771577514208614,5.15581755165817
+"Without July and August 2024, V3",Calibrate,Site held out,LookRock,153,Weather,0.46066268753596,0.244575057632092,1.84343460217553
+"Without July and August 2024, V3",Calibrate,Site held out,LookRock,153,+ size,0.457837502990871,0.253812490999928,1.826569137243
+"Without July and August 2024, V3",Calibrate,Site held out,LookRock,153,+ composition,0.46382183894845,0.234178361901262,1.8281285228077
+"Without July and August 2024, V3",Calibrate,Site held out,LookRock,153,+ both,0.456770303564285,0.257287098344695,1.82385876136694
+"Without July and August 2024, V3",Calibrate,Site held out,SouthDeKalb,172,Weather,0.222627553399558,-0.257244217470972,1.56070608058037
+"Without July and August 2024, V3",Calibrate,Site held out,SouthDeKalb,172,+ size,0.238401360855136,-0.441714544936612,1.68449864609198
+"Without July and August 2024, V3",Calibrate,Site held out,SouthDeKalb,172,+ composition,0.235704165486336,-0.409276905460654,1.66870482100381
+"Without July and August 2024, V3",Calibrate,Site held out,SouthDeKalb,172,+ both,0.238187389875919,-0.439127759060695,1.67710397171065
+"Black carbon share added, V3",Explain,Fit,Rubidoux,146,Weather,0.231136191940386,0.596750978896414,
+"Black carbon share added, V3",Explain,Fit,Rubidoux,146,+ size,0.224562277624722,0.619362981321919,
+"Black carbon share added, V3",Explain,Fit,Rubidoux,146,+ composition,0.204652866381305,0.683864637847793,
+"Black carbon share added, V3",Explain,Fit,Rubidoux,146,+ both,0.202560081005332,0.690297195451563,
+"Black carbon share added, V3",Explain,Fit,LookRock,147,Weather,0.438618283160294,0.243761980584778,
+"Black carbon share added, V3",Explain,Fit,LookRock,147,+ size,0.393955514497631,0.389930358243932,
+"Black carbon share added, V3",Explain,Fit,LookRock,147,+ composition,0.415938148767167,0.31994732182908,
+"Black carbon share added, V3",Explain,Fit,LookRock,147,+ both,0.382191354884236,0.425821714074771,
+"Black carbon share added, V3",Explain,Fit,SouthDeKalb,211,Weather,0.151305497000313,0.414250172044311,
+"Black carbon share added, V3",Explain,Fit,SouthDeKalb,211,+ size,0.14291888441307,0.477384853979922,
+"Black carbon share added, V3",Explain,Fit,SouthDeKalb,211,+ composition,0.138231203652417,0.511105742428643,
+"Black carbon share added, V3",Explain,Fit,SouthDeKalb,211,+ both,0.131971183388242,0.5543837917265,
+"Black carbon share added, V3",Explain,Months held out,Rubidoux,146,Weather,0.258896505407584,0.494070747385311,
+"Black carbon share added, V3",Explain,Months held out,Rubidoux,146,+ size,0.257068301482106,0.50119078243254,
+"Black carbon share added, V3",Explain,Months held out,Rubidoux,146,+ composition,0.242893012874641,0.554684862710452,
+"Black carbon share added, V3",Explain,Months held out,Rubidoux,146,+ both,0.244899181311429,0.547298346525063,
+"Black carbon share added, V3",Explain,Months held out,LookRock,147,Weather,0.451541783043295,0.198541695418859,
+"Black carbon share added, V3",Explain,Months held out,LookRock,147,+ size,0.408120376358878,0.345270961531804,
+"Black carbon share added, V3",Explain,Months held out,LookRock,147,+ composition,0.446533301981339,0.216222569459083,
+"Black carbon share added, V3",Explain,Months held out,LookRock,147,+ both,0.411034487322854,0.335887628181483,
+"Black carbon share added, V3",Explain,Months held out,SouthDeKalb,211,Weather,0.169156588830838,0.267882826721757,
+"Black carbon share added, V3",Explain,Months held out,SouthDeKalb,211,+ size,0.158289340717924,0.358929050052422,
+"Black carbon share added, V3",Explain,Months held out,SouthDeKalb,211,+ composition,0.149217444491316,0.430305596952338,
+"Black carbon share added, V3",Explain,Months held out,SouthDeKalb,211,+ both,0.143880168526902,0.470330906286546,
+"Black carbon share added, V3",Explain,Site held out,Rubidoux,146,Weather,0.320634393013422,0.224007319499943,
+"Black carbon share added, V3",Explain,Site held out,Rubidoux,146,+ size,0.295715789641316,0.339935398840931,
+"Black carbon share added, V3",Explain,Site held out,Rubidoux,146,+ composition,0.999749276025265,-6.54431148109177,
+"Black carbon share added, V3",Explain,Site held out,Rubidoux,146,+ both,0.800635320146865,-3.83845720823507,
+"Black carbon share added, V3",Explain,Site held out,LookRock,147,Weather,0.636839821379776,-0.594209783083552,
+"Black carbon share added, V3",Explain,Site held out,LookRock,147,+ size,0.585599747216478,-0.347990424974482,
+"Black carbon share added, V3",Explain,Site held out,LookRock,147,+ composition,0.653356925195274,-0.677977154382587,
+"Black carbon share added, V3",Explain,Site held out,LookRock,147,+ both,0.603470855109852,-0.431520748798814,
+"Black carbon share added, V3",Explain,Site held out,SouthDeKalb,211,Weather,0.276502275356688,-0.956141090106752,
+"Black carbon share added, V3",Explain,Site held out,SouthDeKalb,211,+ size,0.323002668566597,-1.66940812242449,
+"Black carbon share added, V3",Explain,Site held out,SouthDeKalb,211,+ composition,0.418139152673642,-3.47346894214525,
+"Black carbon share added, V3",Explain,Site held out,SouthDeKalb,211,+ both,0.370213428831284,-2.50676846744001,
+"Black carbon share added, V3",Calibrate,Fit,Rubidoux,146,Weather,0.185163987980723,0.74120822707188,1.5830344736256
+"Black carbon share added, V3",Calibrate,Fit,Rubidoux,146,+ size,0.185008076690253,0.741643857915939,1.58044150646909
+"Black carbon share added, V3",Calibrate,Fit,Rubidoux,146,+ composition,0.178608287929838,0.759208789962699,1.56152745594975
+"Black carbon share added, V3",Calibrate,Fit,Rubidoux,146,+ both,0.178601773777529,0.759226353783854,1.5634430906212
+"Black carbon share added, V3",Calibrate,Fit,LookRock,147,Weather,0.184123897710163,0.866738294865004,0.933568293918878
+"Black carbon share added, V3",Calibrate,Fit,LookRock,147,+ size,0.184074500679604,0.866809788566693,0.930473925627849
+"Black carbon share added, V3",Calibrate,Fit,LookRock,147,+ composition,0.183909096420267,0.867049043111071,0.934558100452351
+"Black carbon share added, V3",Calibrate,Fit,LookRock,147,+ both,0.183878030609914,0.867093955303622,0.933002880332384
+"Black carbon share added, V3",Calibrate,Fit,SouthDeKalb,211,Weather,0.112311931164905,0.677258698109793,0.733611659123237
+"Black carbon share added, V3",Calibrate,Fit,SouthDeKalb,211,+ size,0.109756388149596,0.69177889676125,0.708396318158162
+"Black carbon share added, V3",Calibrate,Fit,SouthDeKalb,211,+ composition,0.105801259102063,0.713592471880476,0.678951886285842
+"Black carbon share added, V3",Calibrate,Fit,SouthDeKalb,211,+ both,0.104960580377432,0.718125879746922,0.677555417205804
+"Black carbon share added, V3",Calibrate,Months held out,Rubidoux,146,Weather,0.209999134191127,0.667131711893986,1.85945986849098
+"Black carbon share added, V3",Calibrate,Months held out,Rubidoux,146,+ size,0.21406296455606,0.65412395404333,1.91471238094672
+"Black carbon share added, V3",Calibrate,Months held out,Rubidoux,146,+ composition,0.218679333695501,0.639045136351047,1.94878636886991
+"Black carbon share added, V3",Calibrate,Months held out,Rubidoux,146,+ both,0.225065502642758,0.617655119325981,1.99088754638622
+"Black carbon share added, V3",Calibrate,Months held out,LookRock,147,Weather,0.191638044287319,0.855639457172927,0.971631619556834
+"Black carbon share added, V3",Calibrate,Months held out,LookRock,147,+ size,0.194870348233116,0.850728612848617,0.981293423289916
+"Black carbon share added, V3",Calibrate,Months held out,LookRock,147,+ composition,0.197018656342069,0.84741924767438,0.997927899172849
+"Black carbon share added, V3",Calibrate,Months held out,LookRock,147,+ both,0.200960311278685,0.841252960175496,1.01145158547897
+"Black carbon share added, V3",Calibrate,Months held out,SouthDeKalb,211,Weather,0.125811644630415,0.595009872996245,0.837620373023873
+"Black carbon share added, V3",Calibrate,Months held out,SouthDeKalb,211,+ size,0.122499948337437,0.616050091941069,0.803321464375889
+"Black carbon share added, V3",Calibrate,Months held out,SouthDeKalb,211,+ composition,0.116006162744376,0.655677914830722,0.76108987949243
+"Black carbon share added, V3",Calibrate,Months held out,SouthDeKalb,211,+ both,0.115992596524783,0.655758442895372,0.772599221495094
+"Black carbon share added, V3",Calibrate,Site held out,Rubidoux,146,Weather,0.333837428056077,0.158784113501381,3.58635083148409
+"Black carbon share added, V3",Calibrate,Site held out,Rubidoux,146,+ size,0.335134743137809,0.152233364899007,3.64167143093676
+"Black carbon share added, V3",Calibrate,Site held out,Rubidoux,146,+ composition,0.574917494217691,-1.49487311024412,5.72628611429686
+"Black carbon share added, V3",Calibrate,Site held out,Rubidoux,146,+ both,0.565354640990239,-1.41256674635583,5.65962251954314
+"Black carbon share added, V3",Calibrate,Site held out,LookRock,147,Weather,0.471946047759158,0.124472577563605,1.89865854939034
+"Black carbon share added, V3",Calibrate,Site held out,LookRock,147,+ size,0.466326613154442,0.145198159324033,1.87597341366034
+"Black carbon share added, V3",Calibrate,Site held out,LookRock,147,+ composition,0.520016149182986,-0.0629643714274557,2.14421911485882
+"Black carbon share added, V3",Calibrate,Site held out,LookRock,147,+ both,0.511559550348463,-0.0286732349942862,2.14101174666838
+"Black carbon share added, V3",Calibrate,Site held out,SouthDeKalb,211,Weather,0.237522513816159,-0.44348514459672,1.64794315150982
+"Black carbon share added, V3",Calibrate,Site held out,SouthDeKalb,211,+ size,0.248431619572294,-0.579124959749877,1.74262357744893
+"Black carbon share added, V3",Calibrate,Site held out,SouthDeKalb,211,+ composition,0.249106900828791,-0.587721311195726,1.77495051036169
+"Black carbon share added, V3",Calibrate,Site held out,SouthDeKalb,211,+ both,0.249001621856217,-0.586379571194912,1.74059673189377
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,LookRock,159,Weather,0.450794813466178,0.257358533939689,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,LookRock,159,+ size,0.41194993008347,0.379830733386084,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,LookRock,159,+ composition,0.417390231504563,0.363342389640978,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,LookRock,159,+ both,0.393752677238321,0.43341064242001,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,QueensCollege,75,Weather,0.240661924950778,0.508186036291412,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,QueensCollege,75,+ size,0.214200497317077,0.610392747544338,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,QueensCollege,75,+ composition,0.203616459455154,0.647943922399195,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,QueensCollege,75,+ both,0.192486950984037,0.685378302778912,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,Rubidoux,161,Weather,0.230997662757979,0.612346853709957,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,Rubidoux,161,+ size,0.222793774676809,0.639392923584236,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,Rubidoux,161,+ composition,0.209559509476617,0.68096165175836,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,Rubidoux,161,+ both,0.207449398155289,0.687354271053133,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,SouthDeKalb,213,Weather,0.150822453592519,0.417663589481089,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,SouthDeKalb,213,+ size,0.142333801714346,0.48136951518729,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,SouthDeKalb,213,+ composition,0.140081746940756,0.49765158057285,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Fit,SouthDeKalb,213,+ both,0.133660974994725,0.542647358846599,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,LookRock,159,Weather,0.465199066556914,0.209141033958288,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,LookRock,159,+ size,0.428187799442775,0.329976630556537,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,LookRock,159,+ composition,0.438385020606956,0.29768363927247,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,LookRock,159,+ both,0.418750771240518,0.359185082372373,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,QueensCollege,75,Weather,0.306721791643953,0.201131406620122,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,QueensCollege,75,+ size,0.270750677945684,0.377520306522369,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,QueensCollege,75,+ composition,0.296871171512201,0.251620064098448,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,QueensCollege,75,+ both,0.265744645547238,0.400326125859338,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,Rubidoux,161,Weather,0.259938785645865,0.509125679412782,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,Rubidoux,161,+ size,0.254098096272124,0.530937229560466,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,Rubidoux,161,+ composition,0.245024582422345,0.563838369971569,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,Rubidoux,161,+ both,0.246532228587166,0.558454416635716,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,SouthDeKalb,213,Weather,0.168517159212037,0.27300704782651,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,SouthDeKalb,213,+ size,0.157531579962275,0.36470242229462,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,SouthDeKalb,213,+ composition,0.151588272451624,0.41173481146578,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Months held out,SouthDeKalb,213,+ both,0.145649058241201,0.456928135314065,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,LookRock,159,Weather,0.604656012361744,-0.336097417607855,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,LookRock,159,+ size,0.556662581040816,-0.132414525006635,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,LookRock,159,+ composition,0.58068383186292,-0.232255716136686,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,LookRock,159,+ both,0.551962126466814,-0.113371068137435,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,QueensCollege,75,Weather,0.298338434449404,0.244204162440429,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,QueensCollege,75,+ size,0.2713004412322,0.374989831455722,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,QueensCollege,75,+ composition,0.293365284771039,0.269191610971081,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,QueensCollege,75,+ both,0.294595452490074,0.263049767623649,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,Rubidoux,161,Weather,0.311628558456508,0.294490862162825,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,Rubidoux,161,+ size,0.310503105378858,0.299577582257478,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,Rubidoux,161,+ composition,0.601284130279406,-1.62656180796521,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,Rubidoux,161,+ both,0.492128646260569,-0.759484449630066,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,SouthDeKalb,213,Weather,0.231319058133405,-0.369824004713474,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,SouthDeKalb,213,+ size,0.345407243355773,-2.05425169279783,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,SouthDeKalb,213,+ composition,0.32344209786724,-1.67815082999125,
+"All sites with 30+ matched days, V3 ( 4 sites )",Explain,Site held out,SouthDeKalb,213,+ both,0.369789477349863,-2.50066892570557,
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,LookRock,159,Weather,0.186771640996987,0.872519651370729,0.931556904770835
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,LookRock,159,+ size,0.186771556152641,0.872519767191143,0.931426389039284
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,LookRock,159,+ composition,0.186441016775874,0.872970584771033,0.920765996830225
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,LookRock,159,+ both,0.186412197176052,0.873009853533094,0.922546535966246
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,QueensCollege,75,Weather,0.14940218688265,0.810460385921817,0.968004283373831
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,QueensCollege,75,+ size,0.141165387452042,0.830783568638527,0.88416770802923
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,QueensCollege,75,+ composition,0.13193406016458,0.852191320066276,0.837523597456505
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,QueensCollege,75,+ both,0.129026176774834,0.858635051149514,0.801375031227597
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,Rubidoux,161,Weather,0.183597454776967,0.75511541147609,1.58170687595377
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,Rubidoux,161,+ size,0.183210091689883,0.756147660870955,1.57510207511891
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,Rubidoux,161,+ composition,0.182204083621962,0.758818298698128,1.60648010708751
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,Rubidoux,161,+ both,0.182176176617391,0.758892173479214,1.61048857675148
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,SouthDeKalb,213,Weather,0.111851392115313,0.679723754058296,0.731933489457679
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,SouthDeKalb,213,+ size,0.109273201008532,0.694318417844111,0.70466675880626
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,SouthDeKalb,213,+ composition,0.106337528013278,0.710522334014902,0.68740425606743
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Fit,SouthDeKalb,213,+ both,0.105518224628081,0.714965852102186,0.685224838670629
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,LookRock,159,Weather,0.19400438108824,0.862455113811875,0.971729098158212
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,LookRock,159,+ size,0.199053259165521,0.85520286827973,0.992763229270354
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,LookRock,159,+ composition,0.196056285108708,0.859530216832592,0.970674222471768
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,LookRock,159,+ both,0.20126241622574,0.851971022988306,0.9967003201812
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,QueensCollege,75,Weather,0.190355771989299,0.692306598341107,1.27926388958985
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,QueensCollege,75,+ size,0.179427306046415,0.726622255426102,1.12338958177197
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,QueensCollege,75,+ composition,0.189695698318356,0.694436800938612,1.22726858104649
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,QueensCollege,75,+ both,0.179648411486184,0.725948082128084,1.1602040674575
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,Rubidoux,161,Weather,0.208685243646393,0.683618104828822,1.87747414187813
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,Rubidoux,161,+ size,0.212144004593069,0.673043732338599,1.91244999769157
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,Rubidoux,161,+ composition,0.217861685687354,0.655182053628182,1.97330226430294
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,Rubidoux,161,+ both,0.224134700783112,0.63503909813232,2.02987979318994
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,SouthDeKalb,213,Weather,0.125191735588863,0.598770125037665,0.834463691239468
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,SouthDeKalb,213,+ size,0.121844050994972,0.619941367552268,0.79777747615557
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,SouthDeKalb,213,+ composition,0.116515132192848,0.652458551907576,0.770825682431885
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Months held out,SouthDeKalb,213,+ both,0.116298779660427,0.653748026689177,0.777250552418853
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,LookRock,159,Weather,0.410126201123,0.385309637586566,1.72985480781845
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,LookRock,159,+ size,0.4004557019029,0.413955847572125,1.6874953257478
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,LookRock,159,+ composition,0.414950304562329,0.370764018662432,1.72159313652256
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,LookRock,159,+ both,0.413592703704706,0.374874650048178,1.71767748018382
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,QueensCollege,75,Weather,0.192190861475234,0.686345480402336,1.34634623753712
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,QueensCollege,75,+ size,0.168394576833849,0.759207872052436,1.15588856118098
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,QueensCollege,75,+ composition,0.191887689886995,0.687334248935334,1.34307710811636
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,QueensCollege,75,+ both,0.16971691374671,0.755411330699701,1.14685707972689
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,Rubidoux,161,Weather,0.299078745024231,0.350170772223502,3.28347080110642
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,Rubidoux,161,+ size,0.301006650188785,0.341765982245681,3.3284198744674
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,Rubidoux,161,+ composition,0.3995019629127,-0.159487248363162,4.37495188778926
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,Rubidoux,161,+ both,0.37393985398794,-0.0158548303385067,4.12700706145094
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,SouthDeKalb,213,Weather,0.191820110614543,0.0580448691787907,1.30723864444165
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,SouthDeKalb,213,+ size,0.23430039478366,-0.40536127595565,1.62316668165561
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,SouthDeKalb,213,+ composition,0.196196766925095,0.0145703285164521,1.32721361839478
+"All sites with 30+ matched days, V3 ( 4 sites )",Calibrate,Site held out,SouthDeKalb,213,+ both,0.231671596488474,-0.374002506003715,1.59628806614724
+"Without Rubidoux, V3",Explain,Fit,LookRock,159,Weather,0.450794813466178,0.257358533939689,
+"Without Rubidoux, V3",Explain,Fit,LookRock,159,+ size,0.41194993008347,0.379830733386084,
+"Without Rubidoux, V3",Explain,Fit,LookRock,159,+ composition,0.417390231504563,0.363342389640978,
+"Without Rubidoux, V3",Explain,Fit,LookRock,159,+ both,0.393752677238321,0.43341064242001,
+"Without Rubidoux, V3",Explain,Fit,SouthDeKalb,213,Weather,0.150822453592519,0.417663589481089,
+"Without Rubidoux, V3",Explain,Fit,SouthDeKalb,213,+ size,0.142333801714346,0.48136951518729,
+"Without Rubidoux, V3",Explain,Fit,SouthDeKalb,213,+ composition,0.140081746940756,0.49765158057285,
+"Without Rubidoux, V3",Explain,Fit,SouthDeKalb,213,+ both,0.133660974994725,0.542647358846599,
+"Without Rubidoux, V3",Explain,Months held out,LookRock,159,Weather,0.465199066556914,0.209141033958288,
+"Without Rubidoux, V3",Explain,Months held out,LookRock,159,+ size,0.428187799442775,0.329976630556537,
+"Without Rubidoux, V3",Explain,Months held out,LookRock,159,+ composition,0.438385020606956,0.29768363927247,
+"Without Rubidoux, V3",Explain,Months held out,LookRock,159,+ both,0.418750771240518,0.359185082372373,
+"Without Rubidoux, V3",Explain,Months held out,SouthDeKalb,213,Weather,0.168517159212037,0.27300704782651,
+"Without Rubidoux, V3",Explain,Months held out,SouthDeKalb,213,+ size,0.157531579962275,0.36470242229462,
+"Without Rubidoux, V3",Explain,Months held out,SouthDeKalb,213,+ composition,0.151588272451624,0.41173481146578,
+"Without Rubidoux, V3",Explain,Months held out,SouthDeKalb,213,+ both,0.145649058241201,0.456928135314065,
+"Without Rubidoux, V3",Explain,Site held out,LookRock,159,Weather,0.603481607002353,-0.330912333499288,
+"Without Rubidoux, V3",Explain,Site held out,LookRock,159,+ size,0.571926420882538,-0.19536818550314,
+"Without Rubidoux, V3",Explain,Site held out,LookRock,159,+ composition,0.556142874661205,-0.1303010424511,
+"Without Rubidoux, V3",Explain,Site held out,LookRock,159,+ both,0.533175535728195,-0.038871426312719,
+"Without Rubidoux, V3",Explain,Site held out,SouthDeKalb,213,Weather,0.554540623942112,-6.87242760111385,
+"Without Rubidoux, V3",Explain,Site held out,SouthDeKalb,213,+ size,0.457737218887307,-4.36382246756572,
+"Without Rubidoux, V3",Explain,Site held out,SouthDeKalb,213,+ composition,0.39579818174797,-3.01041698944262,
+"Without Rubidoux, V3",Explain,Site held out,SouthDeKalb,213,+ both,0.367642386107909,-2.46013540374335,
+"Without Rubidoux, V3",Calibrate,Fit,LookRock,159,Weather,0.186771640996987,0.872519651370729,0.931556904770835
+"Without Rubidoux, V3",Calibrate,Fit,LookRock,159,+ size,0.186771556152641,0.872519767191143,0.931426389039284
+"Without Rubidoux, V3",Calibrate,Fit,LookRock,159,+ composition,0.186441016775874,0.872970584771033,0.920765996830225
+"Without Rubidoux, V3",Calibrate,Fit,LookRock,159,+ both,0.186412197176052,0.873009853533094,0.922546535966246
+"Without Rubidoux, V3",Calibrate,Fit,SouthDeKalb,213,Weather,0.111851392115313,0.679723754058296,0.731933489457679
+"Without Rubidoux, V3",Calibrate,Fit,SouthDeKalb,213,+ size,0.109273201008532,0.694318417844111,0.70466675880626
+"Without Rubidoux, V3",Calibrate,Fit,SouthDeKalb,213,+ composition,0.106337528013278,0.710522334014902,0.68740425606743
+"Without Rubidoux, V3",Calibrate,Fit,SouthDeKalb,213,+ both,0.105518224628081,0.714965852102186,0.685224838670629
+"Without Rubidoux, V3",Calibrate,Months held out,LookRock,159,Weather,0.19400438108824,0.862455113811875,0.971729098158212
+"Without Rubidoux, V3",Calibrate,Months held out,LookRock,159,+ size,0.199053259165521,0.85520286827973,0.992763229270354
+"Without Rubidoux, V3",Calibrate,Months held out,LookRock,159,+ composition,0.196056285108708,0.859530216832592,0.970674222471768
+"Without Rubidoux, V3",Calibrate,Months held out,LookRock,159,+ both,0.20126241622574,0.851971022988306,0.9967003201812
+"Without Rubidoux, V3",Calibrate,Months held out,SouthDeKalb,213,Weather,0.125191735588863,0.598770125037665,0.834463691239468
+"Without Rubidoux, V3",Calibrate,Months held out,SouthDeKalb,213,+ size,0.121844050994972,0.619941367552268,0.79777747615557
+"Without Rubidoux, V3",Calibrate,Months held out,SouthDeKalb,213,+ composition,0.116515132192848,0.652458551907576,0.770825682431885
+"Without Rubidoux, V3",Calibrate,Months held out,SouthDeKalb,213,+ both,0.116298779660427,0.653748026689177,0.777250552418853
+"Without Rubidoux, V3",Calibrate,Site held out,LookRock,159,Weather,0.425303602743098,0.338972546720719,1.81968330074661
+"Without Rubidoux, V3",Calibrate,Site held out,LookRock,159,+ size,0.421851417530876,0.349660101410328,1.81488252324872
+"Without Rubidoux, V3",Calibrate,Site held out,LookRock,159,+ composition,0.406324496729819,0.396652683307717,1.69935070903325
+"Without Rubidoux, V3",Calibrate,Site held out,LookRock,159,+ both,0.407710487917238,0.392529573395875,1.721444293288
+"Without Rubidoux, V3",Calibrate,Site held out,SouthDeKalb,213,Weather,0.303857749122192,-1.36364676896247,2.05397856432156
+"Without Rubidoux, V3",Calibrate,Site held out,SouthDeKalb,213,+ size,0.303801307812608,-1.36276875989886,2.05349272559948
+"Without Rubidoux, V3",Calibrate,Site held out,SouthDeKalb,213,+ composition,0.294783389490828,-1.22457964050505,1.97831860956757
+"Without Rubidoux, V3",Calibrate,Site held out,SouthDeKalb,213,+ both,0.295027215266343,-1.22826121958027,1.98078719060915

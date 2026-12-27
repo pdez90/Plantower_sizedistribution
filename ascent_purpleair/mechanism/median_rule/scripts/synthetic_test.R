@@ -1,0 +1,4 @@
+# synthetic_test.R   Shared by 15_probability_check.R and 28_surplus_volume_test.R: joint test of real against synthetic gains
+sim<-function(g,truth,variant,R) { ix<-syn_days(GR[[g]][[1]],GR[[g]][[2]]);M<-syn_measures(DV[ix,]);X<-syn_design(ix,M)[c("Volume","V1","V3")];w<-syn_week(ix);bl<-if(variant%like%"three") "3week" else "week"; v<-SG[[truth]]
+  if(variant%like%"own") {Y<-matrix(0,length(ix),R);for(s in unique(D$site[ix])){j<-which(D$site[ix]==s);Y[j,]<-syn_purpleair(syn_truth(ix[j],M[j,v]),"b",bl,R)}} else Y<-syn_purpleair(syn_truth(ix,M[,v]),"b",bl,R)
+  f<-function(E) rbind(E["Volume",]-E["V3",],E["Volume",]-E["V1",]);x<-f(syn_rmse(X,w,Y));y<-f(syn_rmse(X,w,cbind(D$pa[ix],D$pa[ix])))[,1];C<-solve(cov(t(x)));m<-rowMeans(x);d<-function(z) colSums(z*(C%*%z));z0<-d(as.matrix(y-m));c(b=sum(d(x-m)>=z0),chi=pchisq(z0,2,lower.tail=FALSE)) }

@@ -1,0 +1,8 @@
+"Response shape","Rubidoux","Look Rock","South DeKalb","Denver La Casa"
+"Primary response function","3.61","2.66","3.10","2.08"
+"Alternative response function","2.90","2.49","2.77","2.10"
+"Particle volume, 0.10-0.81 um","2.73","2.65","3.04","3.05"
+"Narrow peak at 0.20 um","5.84","3.07","3.34","3.57"
+"Narrow peak at 0.65 um","5.51","3.73","4.59","4.37"
+"Primary response function minus particle volume","0.88 (0.19 to 1.59)","0.01 (-0.22 to 0.28)","0.06 (-0.35 to 0.48)","-0.97 (-1.42 to -0.45)"
+"Alternative response function minus particle volume","0.17 (-0.24 to 0.64)","-0.16 (-0.28 to -0.02)","-0.28 (-0.54 to -0.01)","-0.95 (-1.27 to -0.65)"

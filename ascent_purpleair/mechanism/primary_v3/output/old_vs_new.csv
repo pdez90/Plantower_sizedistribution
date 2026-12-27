@@ -1,0 +1,1046 @@
+section,quantity,station,old,old_low,old_high,new,new_low,new_high,old_days,new_days,conclusion_changed,note,source_file
+1 Averaging,"Ratio R2 with V3, 1-hour means",Rubidoux,0.1475,,,0.165,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Ratio R2 with V3, 1-hour means",Look Rock,0.01472,,,0.01472,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Ratio R2 with V3, 1-hour means",South DeKalb,0.1976,,,0.1976,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Ratio R2 with V3, 1-hour means",La Casa,0.2101,,,0.2101,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Ratio R2 with V3, 24-hour means",Rubidoux,0.305,,,0.3588,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Ratio R2 with V3, 24-hour means",Look Rock,0.2404,,,0.2404,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Ratio R2 with V3, 24-hour means",South DeKalb,0.1731,,,0.1731,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Ratio R2 with V3, 24-hour means",La Casa,0.2322,,,0.2322,,,,,no,reference at least 1 ug/m3 in every block; block counts in G_averaging.csv,G_averaging.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 0 ug/m3",La Casa,0.2051,,,0.2051,,,,,no,hours 2808 to 2808,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 0 ug/m3",Look Rock,0.01472,,,0.01472,,,,,no,hours 5887 to 5887,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 0 ug/m3",Rubidoux,0.03244,,,0.03699,,,,,no,hours 8130 to 7818,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 0 ug/m3",South DeKalb,0.1963,,,0.1963,,,,,no,hours 7122 to 7122,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 1 ug/m3",La Casa,0.2101,,,0.2101,,,,,no,hours 2754 to 2754,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 1 ug/m3",Look Rock,0.01472,,,0.01472,,,,,no,hours 5887 to 5887,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 1 ug/m3",Rubidoux,0.1475,,,0.165,,,,,no,hours 7976 to 7664,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 1 ug/m3",South DeKalb,0.1976,,,0.1976,,,,,no,hours 7113 to 7113,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 2 ug/m3",La Casa,0.1986,,,0.1986,,,,,no,hours 2608 to 2608,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 2 ug/m3",Look Rock,0.04117,,,0.04117,,,,,no,hours 5691 to 5691,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 2 ug/m3",Rubidoux,0.1755,,,0.196,,,,,no,hours 7752 to 7440,N_hourly_minimum.csv
+1 Averaging,"Hourly ratio R2 with V3, reference at least 2 ug/m3",South DeKalb,0.1923,,,0.1923,,,,,no,hours 7071 to 7071,N_hourly_minimum.csv
+1 Ratio R2,"R2 with PurpleAir/reference: V3 (fig5, primary)",Rubidoux,0.2999,0.1857,0.431,0.3532,0.2402,0.4747,324,311,stronger,"range over stations was 0.17 to 0.30, now 0.17 to 0.35",04_versions_r2.csv
+1 Ratio R2,"R2 with PurpleAir/reference: V3 (fig5, primary)",Look Rock,0.2404,0.1205,0.4431,0.2404,0.1205,0.4431,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,"R2 with PurpleAir/reference: V3 (fig5, primary)",South DeKalb,0.1731,0.06305,0.3154,0.1731,0.06305,0.3154,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,"R2 with PurpleAir/reference: V3 (fig5, primary)",La Casa,0.233,0.0954,0.3888,0.233,0.0954,0.3888,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V1,Rubidoux,0.3671,0.2521,0.4921,0.4002,0.2831,0.5258,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V1,Look Rock,0.2793,0.145,0.5025,0.2793,0.145,0.5025,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V1,South DeKalb,0.232,0.1064,0.3709,0.232,0.1064,0.3709,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V1,La Casa,0.2336,0.1028,0.4111,0.2336,0.1028,0.4111,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V2,Rubidoux,0.3052,0.1913,0.4363,0.358,0.2461,0.4803,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V2,Look Rock,0.2461,0.1248,0.4523,0.2461,0.1248,0.4523,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V2,South DeKalb,0.1791,0.06707,0.3207,0.1791,0.06707,0.3207,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V2,La Casa,0.2354,0.09765,0.395,0.2354,0.09765,0.395,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V4,Rubidoux,0.2388,0.1228,0.373,0.3096,0.2027,0.4262,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V4,Look Rock,0.1912,0.0886,0.3776,0.1912,0.0886,0.3776,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V4,South DeKalb,0.1239,0.02826,0.267,0.1239,0.02826,0.267,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: V4,La Casa,0.2008,0.06909,0.3454,0.2008,0.06909,0.3454,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: volume median diameter,Rubidoux,0.07077,0.003835,0.2731,0.2398,0.1356,0.361,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: volume median diameter,Look Rock,0.2593,0.131,0.4654,0.2593,0.131,0.4654,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: volume median diameter,South DeKalb,0.1114,0.006003,0.3153,0.1114,0.006003,0.3153,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: volume median diameter,La Casa,0.2141,0.08014,0.3765,0.2141,0.08014,0.3765,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.10 um,Rubidoux,0.0973,0.01486,0.2455,0.2111,0.1141,0.323,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.10 um,Look Rock,0.2305,0.1235,0.4162,0.2305,0.1235,0.4162,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.10 um,South DeKalb,0.05998,0.001307,0.1934,0.05998,0.001307,0.1934,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.10 um,La Casa,0.1396,0.0325,0.2866,0.1396,0.0325,0.2866,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.25 um,Rubidoux,0.1133,0.05371,0.1815,0.09801,0.03013,0.1954,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.25 um,Look Rock,0.17,0.06912,0.2969,0.17,0.06912,0.2969,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.25 um,South DeKalb,0.1745,0.06754,0.2973,0.1745,0.06754,0.2973,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,R2 with PurpleAir/reference: Sauter from 0.25 um,La Casa,0.204,0.08118,0.3813,0.204,0.08118,0.3813,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,"Slope of ratio on V3, per um-1",Rubidoux,0.6585,0.5277,0.7775,0.7126,0.6066,0.8045,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,"Slope of ratio on V3, per um-1",Look Rock,0.827,0.6476,1.012,0.827,0.6476,1.012,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,"Slope of ratio on V3, per um-1",South DeKalb,0.4126,0.2409,0.619,0.4126,0.2409,0.619,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,"Slope of ratio on V3, per um-1",La Casa,0.9442,0.5432,1.547,0.9442,0.5432,1.547,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,"Elasticity, V3 (log-log)",Rubidoux,1.015,0.798,1.231,1.103,0.9062,1.274,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,"Elasticity, V3 (log-log)",Look Rock,1.501,1.189,1.846,1.501,1.189,1.846,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,"Elasticity, V3 (log-log)",South DeKalb,0.5504,0.3003,0.8413,0.5504,0.3003,0.8413,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,"Elasticity, V3 (log-log)",La Casa,1.292,0.7826,1.898,1.292,0.7826,1.898,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,"Gain in R2 after RH + reference PM2.5: V3 (fig5, primary)",Rubidoux,0.06461,0.0203,0.129,0.08312,0.0295,0.1495,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,"Gain in R2 after RH + reference PM2.5: V3 (fig5, primary)",Look Rock,0.1114,0.0443,0.2221,0.1114,0.0443,0.2221,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,"Gain in R2 after RH + reference PM2.5: V3 (fig5, primary)",South DeKalb,0.05675,0.01233,0.1315,0.05675,0.01233,0.1315,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,"Gain in R2 after RH + reference PM2.5: V3 (fig5, primary)",La Casa,0.07583,0.01711,0.1517,0.07583,0.01711,0.1517,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: V1,Rubidoux,0.0924,0.0375,0.1633,0.1059,0.04561,0.1793,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: V1,Look Rock,0.1404,0.06284,0.2545,0.1404,0.06284,0.2545,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: V1,South DeKalb,0.08626,0.03587,0.1509,0.08626,0.03587,0.1509,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: V1,La Casa,0.05645,0.008553,0.1313,0.05645,0.008553,0.1313,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: volume median diameter,Rubidoux,0.005778,8.556e-06,0.05606,0.04008,0.007395,0.08952,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: volume median diameter,Look Rock,0.1246,0.05035,0.242,0.1246,0.05035,0.242,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: volume median diameter,South DeKalb,0.01527,3.744e-05,0.1193,0.01527,3.744e-05,0.1193,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: volume median diameter,La Casa,0.05893,0.01111,0.1255,0.05893,0.01111,0.1255,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: Sauter from 0.10 um,Rubidoux,0.007715,2.531e-05,0.04556,0.02797,0.002464,0.06848,324,311,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: Sauter from 0.10 um,Look Rock,0.1045,0.04029,0.2103,0.1045,0.04029,0.2103,218,218,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: Sauter from 0.10 um,South DeKalb,0.005331,2.062e-05,0.06944,0.005331,2.062e-05,0.06944,261,261,no,"",04_versions_r2.csv
+1 Ratio R2,Gain in R2 after RH + reference PM2.5: Sauter from 0.10 um,La Casa,0.03442,0.003492,0.08321,0.03442,0.003492,0.08321,112,112,no,"",04_versions_r2.csv
+1 Ratio R2,Ratio R2: V3 minus volume median diameter,Rubidoux,0.2291,0.111,0.2988,0.1134,0.0693,0.1525,324,311,weaker,"V3 still clearly ahead, by half as much",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus volume median diameter,Look Rock,-0.01895,-0.03941,-0.001698,-0.01895,-0.03941,-0.001698,218,218,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus volume median diameter,South DeKalb,0.06172,-0.01232,0.09903,0.06172,-0.01232,0.09903,261,261,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus volume median diameter,La Casa,0.0189,-0.01167,0.04958,0.0189,-0.01167,0.04958,112,112,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.10 um,Rubidoux,0.2026,0.1347,0.2552,0.1421,0.1105,0.1741,324,311,weaker,"V3 still clearly ahead, by less",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.10 um,Look Rock,0.009873,-0.0223,0.06208,0.009873,-0.0223,0.06208,218,218,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.10 um,South DeKalb,0.1131,0.06049,0.1502,0.1131,0.06049,0.1502,261,261,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.10 um,La Casa,0.0934,0.04727,0.1645,0.0934,0.04727,0.1645,112,112,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.25 um,Rubidoux,0.1866,0.02331,0.3541,0.2552,0.08523,0.422,324,311,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.25 um,Look Rock,0.07037,-0.06118,0.2807,0.07037,-0.06118,0.2807,218,218,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.25 um,South DeKalb,-0.001358,-0.2015,0.1883,-0.001358,-0.2015,0.1883,261,261,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus Sauter from 0.25 um,La Casa,0.02904,-0.1485,0.2016,0.02904,-0.1485,0.2016,112,112,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus V1,Rubidoux,-0.06723,-0.09655,-0.04022,-0.047,-0.0644,-0.02903,324,311,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus V1,Look Rock,-0.03892,-0.07153,-0.01819,-0.03892,-0.07153,-0.01819,218,218,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus V1,South DeKalb,-0.05891,-0.08298,-0.02972,-0.05891,-0.08298,-0.02972,261,261,no,"",04_versions_paired.csv
+1 Ratio R2,Ratio R2: V3 minus V1,La Casa,-0.0006292,-0.05029,0.03133,-0.0006292,-0.05029,0.03133,112,112,no,"",04_versions_paired.csv
+1 Ratio R2,"Shared function, ratio R2: fig5",Rubidoux,0.2999,,,0.3532,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig5",Look Rock,0.2404,,,0.2404,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig5",South DeKalb,0.1731,,,0.1731,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig5",La Casa,0.233,,,0.233,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig5",Rubidoux,0.4205,,,0.4045,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig5",Look Rock,0.5766,,,0.5766,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig5",South DeKalb,0.2754,,,0.2754,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig5",La Casa,0.5144,,,0.5144,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig5",Rubidoux,4.945,,,3.606,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig5",Look Rock,2.656,,,2.656,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig5",South DeKalb,3.102,,,3.102,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig5",La Casa,2.079,,,2.079,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7",Rubidoux,0.2426,,,0.3108,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7",Look Rock,0.1875,,,0.1875,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7",South DeKalb,0.1221,,,0.1221,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7",La Casa,0.2006,,,0.2006,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7",Rubidoux,0.4379,,,0.4174,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7",Look Rock,0.5968,,,0.5968,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7",South DeKalb,0.2841,,,0.2841,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7",La Casa,0.5207,,,0.5207,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7",Rubidoux,5.466,,,4.053,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7",Look Rock,2.858,,,2.858,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7",South DeKalb,3.461,,,3.461,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7",La Casa,2.457,,,2.457,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7_published",Rubidoux,0.2507,,,0.3168,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7_published",Look Rock,0.1924,,,0.1924,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7_published",South DeKalb,0.1274,,,0.1274,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: fig7_published",La Casa,0.2066,,,0.2066,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7_published",Rubidoux,0.4354,,,0.4156,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7_published",Look Rock,0.595,,,0.595,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7_published",South DeKalb,0.2832,,,0.2832,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: fig7_published",La Casa,0.5192,,,0.5192,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7_published",Rubidoux,5.406,,,4.015,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7_published",Look Rock,2.848,,,2.848,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7_published",South DeKalb,3.438,,,3.438,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: fig7_published",La Casa,2.413,,,2.413,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: none",Rubidoux,0.3567,,,0.3924,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: none",Look Rock,0.273,,,0.273,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: none",South DeKalb,0.2235,,,0.2235,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio R2: none",La Casa,0.2337,,,0.2337,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: none",Rubidoux,0.4028,,,0.3923,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: none",Look Rock,0.5637,,,0.5637,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: none",South DeKalb,0.2666,,,0.2666,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, ratio held-out RMSE: none",La Casa,0.5167,,,0.5167,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: none",Rubidoux,4.338,,,2.967,,,324,311,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: none",Look Rock,2.499,,,2.499,,,218,218,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: none",South DeKalb,2.802,,,2.802,,,261,261,no,"",K1_ascent_fit.csv
+1 Ratio R2,"Shared function, PurpleAir held-out RMSE, ug/m3: none",La Casa,2.138,,,2.138,,,112,112,no,"",K1_ascent_fit.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V3,Rubidoux,0.1386,,,0.1416,,,324,311,no,"",04_signal_below_030.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V3,Look Rock,0.2506,,,0.2506,,,218,218,no,"",04_signal_below_030.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V3,South DeKalb,0.2091,,,0.2091,,,261,261,no,"",04_signal_below_030.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V3,La Casa,0.1765,,,0.1765,,,112,112,no,"",04_signal_below_030.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V1,Rubidoux,0.2925,,,0.2984,,,324,311,no,"",04_signal_below_030.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V1,Look Rock,0.4715,,,0.4715,,,218,218,no,"",04_signal_below_030.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V1,South DeKalb,0.4111,,,0.4111,,,261,261,no,"",04_signal_below_030.csv
+1 Ratio R2,Share of signal from particles below 0.30 um: V1,La Casa,0.365,,,0.365,,,112,112,no,"",04_signal_below_030.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 12 hours per day",La Casa,0.2232,0.09779,0.3717,0.2232,0.09779,0.3717,118,118,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 12 hours per day",Look Rock,0.1488,0.0577,0.2988,0.1488,0.0577,0.2988,258,258,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 12 hours per day",Rubidoux,0.2928,0.1796,0.4256,0.3448,0.2435,0.4625,355,341,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 12 hours per day",South DeKalb,0.1978,0.07493,0.3414,0.1978,0.07493,0.3414,301,301,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 20 hours per day",La Casa,0.233,0.09458,0.4083,0.233,0.09458,0.4083,112,112,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 20 hours per day",Look Rock,0.2366,0.1131,0.4338,0.2366,0.1131,0.4338,210,210,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 20 hours per day",Rubidoux,0.3168,0.1772,0.4606,0.3757,0.2624,0.5005,315,302,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: 20 hours per day",South DeKalb,0.1759,0.05691,0.3282,0.1759,0.05691,0.3282,247,247,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 1",La Casa,0.2322,0.09151,0.4059,0.2322,0.09151,0.4059,111,111,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 1",Look Rock,0.2404,0.1183,0.4358,0.2404,0.1183,0.4358,218,218,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 1",Rubidoux,0.305,0.1678,0.4406,0.3588,0.2503,0.4807,323,310,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 1",South DeKalb,0.1731,0.06749,0.32,0.1731,0.06749,0.32,261,261,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 2",La Casa,0.2283,0.08698,0.4043,0.2283,0.08698,0.4043,110,110,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 2",Look Rock,0.2404,0.1183,0.4358,0.2404,0.1183,0.4358,218,218,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 2",Rubidoux,0.3051,0.1798,0.441,0.3609,0.2425,0.4932,318,305,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: daily reference at least 2",South DeKalb,0.1731,0.06749,0.32,0.1731,0.06749,0.32,261,261,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: without the two near-zero monitors",La Casa,0.233,0.09458,0.4083,0.233,0.09458,0.4083,112,112,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: without the two near-zero monitors",Look Rock,0.2404,0.1183,0.4358,0.2404,0.1183,0.4358,218,218,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: without the two near-zero monitors",Rubidoux,0.2997,0.1616,0.437,0.3532,0.2441,0.4794,324,311,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"R2 with PurpleAir/reference, V3, check: without the two near-zero monitors",South DeKalb,0.1731,0.06749,0.32,0.1731,0.06749,0.32,261,261,no,"",N_checks_by_day_set.csv
+1 Ratio R2,"Predicted response V3, um-1: mean",Rubidoux,2.061,,,2.047,,,324,311,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: median",Rubidoux,2.017,,,1.993,,,324,311,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 10th percentile",Rubidoux,1.548,,,1.546,,,324,311,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 90th percentile",Rubidoux,2.628,,,2.635,,,324,311,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: mean",Look Rock,1.609,,,1.609,,,218,218,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: median",Look Rock,1.584,,,1.584,,,218,218,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 10th percentile",Look Rock,1.124,,,1.124,,,218,218,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 90th percentile",Look Rock,2.118,,,2.118,,,218,218,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: mean",South DeKalb,1.737,,,1.737,,,261,261,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: median",South DeKalb,1.717,,,1.717,,,261,261,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 10th percentile",South DeKalb,1.368,,,1.368,,,261,261,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 90th percentile",South DeKalb,2.147,,,2.147,,,261,261,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: mean",La Casa,1.757,,,1.757,,,112,112,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: median",La Casa,1.658,,,1.658,,,112,112,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 10th percentile",La Casa,1.465,,,1.465,,,112,112,no,"",daily_measures.rds
+1 Ratio R2,"Predicted response V3, um-1: 90th percentile",La Casa,2.202,,,2.202,,,112,112,no,"",daily_measures.rds
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: real sensor",Rubidoux,0.4367,0.1437,0.7372,0.7204,0.5627,0.8494,324,311,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: real sensor",Look Rock,1.508,1.163,1.848,1.508,1.163,1.848,218,218,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: real sensor",South DeKalb,0.4157,0.0339,0.8416,0.4157,0.0339,0.8416,261,261,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: real sensor",La Casa,1.319,0.6406,2.197,1.319,0.6406,2.197,112,112,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic V3 sensor",Rubidoux,0.9952,0.8519,1.087,0.9742,0.794,1.102,324,311,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic V3 sensor",Look Rock,1.848,1.528,2.154,1.848,1.528,2.154,218,218,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic V3 sensor",South DeKalb,0.8194,0.3754,1.238,0.8194,0.3754,1.238,261,261,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic V3 sensor",La Casa,0.4818,0.05417,0.9549,0.4818,0.05417,0.9549,112,112,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic sensor with no size preference",Rubidoux,0.2547,0.006292,0.4355,0.05852,-0.1236,0.1851,324,311,certainty changed: now includes zero,set by rule: the 95% interval crossed zero,C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic sensor with no size preference",Look Rock,0.7065,0.4576,0.9599,0.7065,0.4576,0.9599,218,218,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic sensor with no size preference",South DeKalb,-0.5746,-0.8758,-0.2768,-0.5746,-0.8758,-0.2768,261,261,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.1 um, per 100 nm: synthetic sensor with no size preference",La Casa,-0.9122,-1.317,-0.4747,-0.9122,-1.317,-0.4747,112,112,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: real sensor",Rubidoux,-0.5957,-0.9734,-0.4287,-0.8477,-1.233,-0.4637,324,311,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: real sensor",Look Rock,-1.615,-2.078,-1.104,-1.615,-2.078,-1.104,218,218,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: real sensor",South DeKalb,-0.8043,-1.045,-0.515,-0.8043,-1.045,-0.515,261,261,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: real sensor",La Casa,-1.401,-2.229,-0.7505,-1.401,-2.229,-0.7505,112,112,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic V3 sensor",Rubidoux,0.5767,0.01646,0.7844,0.04298,-0.3455,0.4464,324,311,certainty changed: now includes zero,set by rule: the 95% interval crossed zero,C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic V3 sensor",Look Rock,-1.033,-1.481,-0.4513,-1.033,-1.481,-0.4513,218,218,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic V3 sensor",South DeKalb,0.1014,-0.3142,0.5979,0.1014,-0.3142,0.5979,261,261,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic V3 sensor",La Casa,0.2681,-0.003268,0.5398,0.2681,-0.003268,0.5398,112,112,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic sensor with no size preference",Rubidoux,0.2915,-0.3481,0.525,-0.3597,-0.6611,-0.06093,324,311,certainty changed: now leaves out zero,set by rule: the 95% interval crossed zero,C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic sensor with no size preference",Look Rock,-0.9924,-1.302,-0.5853,-0.9924,-1.302,-0.5853,218,218,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic sensor with no size preference",South DeKalb,0.1207,-0.3207,0.6412,0.1207,-0.3207,0.6412,261,261,no,"",C_slopes.csv
+1 Sauter reversal,"Slope of ratio on Sauter diameter from 0.25 um, per 100 nm: synthetic sensor with no size preference",La Casa,0.8982,0.5842,1.123,0.8982,0.5842,1.123,112,112,no,"",C_slopes.csv
+2 Models,"M1 reference + RH, R2 in-sample",Rubidoux,0.5054,0.3598,0.6572,0.5054,0.3598,0.6572,149,149,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 in-sample",Look Rock,0.2353,0.135,0.3896,0.2353,0.135,0.3896,183,183,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 in-sample",South DeKalb,0.3064,0.186,0.475,0.3064,0.186,0.475,206,206,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 held-out weeks",Rubidoux,0.4703,0.2824,0.6157,0.4703,0.2824,0.6157,149,149,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 held-out weeks",Look Rock,0.1966,0.06607,0.336,0.1966,0.06607,0.336,183,183,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 held-out weeks",South DeKalb,0.2445,0.05263,0.3955,0.2445,0.05263,0.3955,206,206,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 held-out months",Rubidoux,0.4212,0.222,0.5724,0.4212,0.222,0.5724,149,149,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 held-out months",Look Rock,0.2021,0.0764,0.3365,0.2021,0.0764,0.3365,183,183,no,"",E_results.csv
+2 Models,"M1 reference + RH, R2 held-out months",South DeKalb,0.2308,0.0273,0.388,0.2308,0.0273,0.388,206,206,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 in-sample",Rubidoux,0.5074,0.3677,0.6593,0.5074,0.3677,0.6593,149,149,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 in-sample",Look Rock,0.3483,0.2225,0.5381,0.3483,0.2225,0.5381,183,183,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 in-sample",South DeKalb,0.3497,0.2331,0.5196,0.3497,0.2331,0.5196,206,206,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 held-out weeks",Rubidoux,0.4655,0.2796,0.6084,0.4655,0.2796,0.6084,149,149,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 held-out weeks",Look Rock,0.313,0.1601,0.4756,0.313,0.1601,0.4756,183,183,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 held-out weeks",South DeKalb,0.28,0.1034,0.4279,0.28,0.1034,0.4279,206,206,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 held-out months",Rubidoux,0.4144,0.2175,0.565,0.4144,0.2175,0.565,149,149,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 held-out months",Look Rock,0.3157,0.1622,0.4799,0.3157,0.1622,0.4799,183,183,no,"",E_results.csv
+2 Models,"M2 + Sauter from 0.10 um, R2 held-out months",South DeKalb,0.2734,0.07521,0.4227,0.2734,0.07521,0.4227,206,206,no,"",E_results.csv
+2 Models,"M3 + V3, R2 in-sample",Rubidoux,0.5383,0.4087,0.6777,0.5383,0.4087,0.6777,149,149,no,"",E_results.csv
+2 Models,"M3 + V3, R2 in-sample",Look Rock,0.3571,0.2251,0.5468,0.3571,0.2251,0.5468,183,183,no,"",E_results.csv
+2 Models,"M3 + V3, R2 in-sample",South DeKalb,0.3936,0.2784,0.5548,0.3936,0.2784,0.5548,206,206,no,"",E_results.csv
+2 Models,"M3 + V3, R2 held-out weeks",Rubidoux,0.4987,0.3249,0.6344,0.4987,0.3249,0.6344,149,149,no,"",E_results.csv
+2 Models,"M3 + V3, R2 held-out weeks",Look Rock,0.3223,0.1631,0.4845,0.3223,0.1631,0.4845,183,183,no,"",E_results.csv
+2 Models,"M3 + V3, R2 held-out weeks",South DeKalb,0.3248,0.1377,0.4663,0.3248,0.1377,0.4663,206,206,no,"",E_results.csv
+2 Models,"M3 + V3, R2 held-out months",Rubidoux,0.4498,0.2651,0.5912,0.4498,0.2651,0.5912,149,149,no,"",E_results.csv
+2 Models,"M3 + V3, R2 held-out months",Look Rock,0.3247,0.1658,0.4873,0.3247,0.1658,0.4873,183,183,no,"",E_results.csv
+2 Models,"M3 + V3, R2 held-out months",South DeKalb,0.3224,0.1201,0.467,0.3224,0.1201,0.467,206,206,no,"",E_results.csv
+2 Models,"M4 + composition, R2 in-sample",Rubidoux,0.6345,0.5284,0.7558,0.6345,0.5284,0.7558,149,149,no,"",E_results.csv
+2 Models,"M4 + composition, R2 in-sample",Look Rock,0.3754,0.2628,0.561,0.3754,0.2628,0.561,183,183,no,"",E_results.csv
+2 Models,"M4 + composition, R2 in-sample",South DeKalb,0.3988,0.2747,0.5629,0.3988,0.2747,0.5629,206,206,no,"",E_results.csv
+2 Models,"M4 + composition, R2 held-out weeks",Rubidoux,0.5592,0.3867,0.6752,0.5592,0.3867,0.6752,149,149,no,"",E_results.csv
+2 Models,"M4 + composition, R2 held-out weeks",Look Rock,0.3149,0.1619,0.4746,0.3149,0.1619,0.4746,183,183,no,"",E_results.csv
+2 Models,"M4 + composition, R2 held-out weeks",South DeKalb,0.331,0.1612,0.4824,0.331,0.1612,0.4824,206,206,no,"",E_results.csv
+2 Models,"M4 + composition, R2 held-out months",Rubidoux,0.5103,0.3301,0.6318,0.5103,0.3301,0.6318,149,149,no,"",E_results.csv
+2 Models,"M4 + composition, R2 held-out months",Look Rock,0.2959,0.1431,0.4543,0.2959,0.1431,0.4543,183,183,no,"",E_results.csv
+2 Models,"M4 + composition, R2 held-out months",South DeKalb,0.3166,0.1443,0.4673,0.3166,0.1443,0.4673,206,206,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 in-sample",Rubidoux,0.639,0.5479,0.7656,0.639,0.5479,0.7656,149,149,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 in-sample",Look Rock,0.4362,0.314,0.626,0.4362,0.314,0.626,183,183,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 in-sample",South DeKalb,0.4643,0.3472,0.6145,0.4643,0.3472,0.6145,206,206,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 held-out weeks",Rubidoux,0.5451,0.3636,0.6665,0.5451,0.3636,0.6665,149,149,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 held-out weeks",Look Rock,0.3816,0.2192,0.5493,0.3816,0.2192,0.5493,183,183,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 held-out weeks",South DeKalb,0.3862,0.2082,0.5224,0.3862,0.2082,0.5224,206,206,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 held-out months",Rubidoux,0.4978,0.3091,0.6233,0.4978,0.3091,0.6233,149,149,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 held-out months",Look Rock,0.3607,0.206,0.5193,0.3607,0.206,0.5193,183,183,no,"",E_results.csv
+2 Models,"M5 + V3 + composition, R2 held-out months",South DeKalb,0.3724,0.1857,0.516,0.3724,0.1857,0.516,206,206,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 in-sample",Rubidoux,0.5771,0.4713,0.6973,0.5771,0.4713,0.6973,149,149,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 in-sample",Look Rock,0.4329,0.2747,0.6277,0.4329,0.2747,0.6277,183,183,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 in-sample",South DeKalb,0.4038,0.2938,0.5594,0.4038,0.2938,0.5594,206,206,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 held-out weeks",Rubidoux,0.5394,0.3937,0.6529,0.5394,0.3937,0.6529,149,149,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 held-out weeks",Look Rock,0.3997,0.216,0.5805,0.3997,0.216,0.5805,183,183,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 held-out weeks",South DeKalb,0.3378,0.1689,0.4784,0.3378,0.1689,0.4784,206,206,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 held-out months",Rubidoux,0.5023,0.3435,0.619,0.5023,0.3435,0.619,149,149,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 held-out months",Look Rock,0.3987,0.2166,0.5809,0.3987,0.2166,0.5809,183,183,no,"",E_results.csv
+2 Models,"M6 + humid V3, R2 held-out months",South DeKalb,0.3366,0.1584,0.4803,0.3366,0.1584,0.4803,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: V3 added to M1,Rubidoux,0.02837,-0.007014,0.07578,0.02837,-0.007014,0.07578,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: V3 added to M1,Look Rock,0.1257,0.04921,0.2204,0.1257,0.04921,0.2204,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: V3 added to M1,South DeKalb,0.08024,-0.004477,0.1441,0.08024,-0.004477,0.1441,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 against M2 (Sauter),Rubidoux,0.03322,0.004848,0.07372,0.03322,0.004848,0.07372,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 against M2 (Sauter),Look Rock,0.009343,-0.005953,0.03098,0.009343,-0.005953,0.03098,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 against M2 (Sauter),South DeKalb,0.04477,0.01289,0.06921,0.04477,0.01289,0.06921,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 against M2 (volume median),Rubidoux,0.03442,0.01143,0.06564,0.03442,0.01143,0.06564,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 against M2 (volume median),Look Rock,-0.01294,-0.028,-0.0001867,-0.01294,-0.028,-0.0001867,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 against M2 (volume median),South DeKalb,0.01271,-0.004534,0.03751,0.01271,-0.004534,0.03751,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 with V1 against M2 (Sauter),Rubidoux,0.05321,0.01566,0.1135,0.05321,0.01566,0.1135,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 with V1 against M2 (Sauter),Look Rock,0.04456,0.02013,0.08139,0.04456,0.02013,0.08139,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M3 with V1 against M2 (Sauter),South DeKalb,0.06671,0.02595,0.09775,0.06671,0.02595,0.09775,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: composition added to M1,Rubidoux,0.08883,-0.04044,0.2058,0.08883,-0.04044,0.2058,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: composition added to M1,Look Rock,0.1183,-0.0007714,0.2528,0.1183,-0.0007714,0.2528,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: composition added to M1,South DeKalb,0.0865,0.01178,0.1854,0.0865,0.01178,0.1854,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: composition added to M3,Rubidoux,0.04641,-0.06779,0.1491,0.04641,-0.06779,0.1491,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: composition added to M3,Look Rock,0.05931,-0.02649,0.1382,0.05931,-0.02649,0.1382,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: composition added to M3,South DeKalb,0.06141,-0.002106,0.1486,0.06141,-0.002106,0.1486,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: V3 added to M4,Rubidoux,-0.01405,-0.04948,0.01785,-0.01405,-0.04948,0.01785,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: V3 added to M4,Look Rock,0.06674,0.01309,0.1352,0.06674,0.01309,0.1352,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: V3 added to M4,South DeKalb,0.05515,-0.02169,0.1239,0.05515,-0.02169,0.1239,206,206,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M6 against M3,Rubidoux,0.0407,0.006656,0.07413,0.0407,0.006656,0.07413,149,149,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M6 against M3,Look Rock,0.07736,-0.01265,0.1743,0.07736,-0.01265,0.1743,183,183,no,"",E_results.csv
+2 Models,Held-out-week R2 difference: M6 against M3,South DeKalb,0.01301,-0.04429,0.07302,0.01301,-0.04429,0.07302,206,206,no,"",E_results.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V1",Rubidoux,4.276,,,2.899,,,324,311,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V1",Look Rock,2.491,,,2.491,,,218,218,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V1",South DeKalb,2.765,,,2.765,,,261,261,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V1",La Casa,2.099,,,2.099,,,112,112,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V1",First three pooled,3.757,,,3.115,,,803,790,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V2",Rubidoux,4.899,,,3.546,,,324,311,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V2",Look Rock,2.641,,,2.641,,,218,218,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V2",South DeKalb,3.064,,,3.064,,,261,261,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V2",La Casa,2.032,,,2.032,,,112,112,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V2",First three pooled,4.296,,,3.642,,,803,790,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V3",Rubidoux,4.945,,,3.606,,,324,311,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V3",Look Rock,2.656,,,2.656,,,218,218,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V3",South DeKalb,3.102,,,3.102,,,261,261,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V3",La Casa,2.079,,,2.079,,,112,112,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V3",First three pooled,4.349,,,3.701,,,803,790,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V4",Rubidoux,5.479,,,4.019,,,324,311,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V4",Look Rock,2.831,,,2.831,,,218,218,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V4",South DeKalb,3.424,,,3.424,,,261,261,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V4",La Casa,2.428,,,2.428,,,112,112,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: V4",First three pooled,4.823,,,4.112,,,803,790,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: flat",Rubidoux,4.401,,,2.725,,,324,311,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: flat",Look Rock,2.648,,,2.648,,,218,218,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: flat",South DeKalb,3.042,,,3.042,,,261,261,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: flat",La Casa,3.053,,,3.053,,,112,112,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: flat",First three pooled,3.76,,,2.995,,,803,790,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak020",Rubidoux,5.766,,,5.838,,,324,311,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak020",Look Rock,3.066,,,3.066,,,218,218,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak020",South DeKalb,3.34,,,3.34,,,261,261,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak020",La Casa,3.57,,,3.57,,,112,112,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak020",First three pooled,4.462,,,4.475,,,803,790,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak065",Rubidoux,8.481,,,5.507,,,324,311,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak065",Look Rock,3.734,,,3.734,,,218,218,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak065",South DeKalb,4.59,,,4.59,,,261,261,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak065",La Casa,4.367,,,4.367,,,112,112,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,"PurpleAir held-out RMSE, ug/m3: peak065",First three pooled,6.949,,,5.417,,,803,790,no,"",B5_fixed_shapes.csv
+3 Fixed shapes,RMSE difference: best of V1 to V4 minus best other shape,Rubidoux,-0.1249,-0.4046,0.3711,0.1737,-0.2437,0.637,324,311,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: best of V1 to V4 minus best other shape,Look Rock,-0.1566,-0.2799,-0.01791,-0.1566,-0.2799,-0.01791,218,218,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: best of V1 to V4 minus best other shape,South DeKalb,-0.2767,-0.5363,-0.01032,-0.2767,-0.5363,-0.01032,261,261,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: best of V1 to V4 minus best other shape,La Casa,-1.021,-1.469,-0.6476,-1.021,-1.469,-0.6476,112,112,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: best of V1 to V4 minus best other shape,First three pooled,-0.003616,-0.1414,0.2378,0.1202,-0.05944,0.3096,803,790,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V3 minus flat (volume 0.10 to 0.81 um),Rubidoux,0.5442,0.05625,1.201,0.8809,0.1857,1.593,324,311,stronger,volume better than V3 by more,B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V3 minus flat (volume 0.10 to 0.81 um),Look Rock,0.008148,-0.2161,0.2784,0.008148,-0.2161,0.2784,218,218,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V3 minus flat (volume 0.10 to 0.81 um),South DeKalb,0.06046,-0.3476,0.4846,0.06046,-0.3476,0.4846,261,261,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V3 minus flat (volume 0.10 to 0.81 um),La Casa,-0.9748,-1.419,-0.4451,-0.9748,-1.419,-0.4451,112,112,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V3 minus flat (volume 0.10 to 0.81 um),First three pooled,0.5884,0.3434,0.9152,0.7065,0.3879,1.018,803,790,stronger,volume better than V3 by more,B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V1 minus flat (volume 0.10 to 0.81 um),Rubidoux,-0.1249,-0.4194,0.3043,0.1737,-0.2437,0.637,324,311,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V1 minus flat (volume 0.10 to 0.81 um),Look Rock,-0.1566,-0.2799,-0.01791,-0.1566,-0.2799,-0.01791,218,218,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V1 minus flat (volume 0.10 to 0.81 um),South DeKalb,-0.2767,-0.5363,-0.01032,-0.2767,-0.5363,-0.01032,261,261,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V1 minus flat (volume 0.10 to 0.81 um),La Casa,-0.9546,-1.275,-0.6472,-0.9546,-1.275,-0.6472,112,112,no,"",B5_fixed_shape_differences.csv
+3 Fixed shapes,RMSE difference: V1 minus flat (volume 0.10 to 0.81 um),First three pooled,-0.003616,-0.1688,0.2095,0.1202,-0.05944,0.3096,803,790,no,"",B5_fixed_shape_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal minus volume,Rubidoux,-0.02009,-0.04564,0.006267,-0.02027,-0.04669,0.004227,324,311,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal minus volume,Look Rock,0.007685,-0.0312,0.04545,0.007685,-0.0312,0.04545,218,218,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal minus volume,South DeKalb,0.02473,-0.03397,0.08198,0.02473,-0.03397,0.08198,261,261,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal minus volume,La Casa,0.1771,0.1062,0.2881,0.1771,0.1062,0.2881,112,112,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal added to reference + volume,Rubidoux,0.001736,-0.005665,0.0119,0.005753,-0.001081,0.01456,324,311,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal added to reference + volume,Look Rock,0.01951,-0.001056,0.04091,0.01951,-0.001056,0.04091,218,218,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal added to reference + volume,South DeKalb,0.01062,-0.005516,0.02831,0.01062,-0.005516,0.02831,261,261,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V3 signal added to reference + volume,La Casa,0.07269,0.02675,0.1172,0.07269,0.02675,0.1172,112,112,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal minus volume,Rubidoux,0.01223,-0.004849,0.0343,0.003152,-0.01054,0.02021,324,311,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal minus volume,Look Rock,0.02861,0.00762,0.05392,0.02861,0.00762,0.05392,218,218,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal minus volume,South DeKalb,0.06213,0.02719,0.09871,0.06213,0.02719,0.09871,261,261,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal minus volume,La Casa,0.1741,0.123,0.2652,0.1741,0.123,0.2652,112,112,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal added to reference + volume,Rubidoux,0.007163,-0.003486,0.02139,0.007718,0.0003488,0.01741,324,311,certainty changed: now leaves out zero,set by rule: the 95% interval crossed zero,D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal added to reference + volume,Look Rock,0.02481,0.003113,0.04801,0.02481,0.003113,0.04801,218,218,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal added to reference + volume,South DeKalb,0.02158,-0.001976,0.05409,0.02158,-0.001976,0.05409,261,261,no,"",D2_differences.csv
+3 Volume against response,Held-out R2 for PurpleAir: V1 signal added to reference + volume,La Casa,0.08247,0.04427,0.1257,0.08247,0.04427,0.1257,112,112,no,"",D2_differences.csv
+3 Volume against response,Median PurpleAir/reference,La Casa,1.247,1.016,1.429,1.247,1.016,1.429,112,112,no,"",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V1, PurpleAir RMSE, ug/m3 (above 0: the response is better)",La Casa,1.522,1.054,2.078,1.522,1.054,2.078,112,112,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V3, PurpleAir RMSE, ug/m3 (above 0: the response is better)",La Casa,1.558,0.9126,2.195,1.558,0.9126,2.195,112,112,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+3 Volume against response,Median PurpleAir/reference,Look Rock,1.062,0.9345,1.178,1.062,0.9345,1.178,218,218,no,"",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V1, PurpleAir RMSE, ug/m3 (above 0: the response is better)",Look Rock,0.2218,0.06209,0.3643,0.2218,0.06209,0.3643,218,218,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V3, PurpleAir RMSE, ug/m3 (above 0: the response is better)",Look Rock,0.05775,-0.2128,0.3012,0.05775,-0.2128,0.3012,218,218,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+3 Volume against response,Median PurpleAir/reference,Rubidoux,1.326,1.189,1.468,1.37,1.215,1.493,324,311,no,"",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V1, PurpleAir RMSE, ug/m3 (above 0: the response is better)",Rubidoux,0.2664,-0.07855,0.5753,0.106,-0.3397,0.569,324,311,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V3, PurpleAir RMSE, ug/m3 (above 0: the response is better)",Rubidoux,-0.4067,-0.9987,0.1142,-0.6077,-1.295,0.1466,324,311,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+3 Volume against response,Median PurpleAir/reference,South DeKalb,1.527,1.502,1.563,1.527,1.502,1.563,261,261,no,"",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V1, PurpleAir RMSE, ug/m3 (above 0: the response is better)",South DeKalb,0.5348,0.1916,0.822,0.5348,0.1916,0.822,261,261,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+3 Volume against response,"Volume minus V3, PurpleAir RMSE, ug/m3 (above 0: the response is better)",South DeKalb,0.2018,-0.2671,0.6299,0.2018,-0.2671,0.6299,261,261,no,"volume here is all measured sizes, 0.013 to 0.81 um",N_checks_by_day_set.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, exact curve picked",Rubidoux,0.26,,,0.41,,,,,stronger,the exact curve can be told apart more often,B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, exact curve picked",Look Rock,0.3,,,0.3233,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, exact curve picked",South DeKalb,0.2233,,,0.2233,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, exact curve picked",La Casa,0.1467,,,0.1467,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, exact curve picked",All four pooled,0.3667,,,0.69,,,,,stronger,the exact curve can be told apart more often,B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, any of V1 to V4 picked",Rubidoux,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, any of V1 to V4 picked",Look Rock,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, any of V1 to V4 picked",South DeKalb,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, any of V1 to V4 picked",La Casa,0.9933,,,0.9933,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, any of V1 to V4 picked",All four pooled,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, V family beats flat",Rubidoux,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, V family beats flat",Look Rock,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, V family beats flat",South DeKalb,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, V family beats flat",La Casa,0.97,,,0.97,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V3, V family beats flat",All four pooled,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, exact curve picked",Rubidoux,0.7867,,,0.9367,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, exact curve picked",Look Rock,0.89,,,0.9033,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, exact curve picked",South DeKalb,0.8867,,,0.87,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, exact curve picked",La Casa,0.5267,,,0.54,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, exact curve picked",All four pooled,0.9467,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, any of V1 to V4 picked",Rubidoux,0.9767,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, any of V1 to V4 picked",Look Rock,0.9867,,,0.99,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, any of V1 to V4 picked",South DeKalb,0.9933,,,0.99,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, any of V1 to V4 picked",La Casa,0.8933,,,0.8933,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, any of V1 to V4 picked",All four pooled,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, V family beats flat",Rubidoux,0.9767,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, V family beats flat",Look Rock,0.9867,,,0.99,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, V family beats flat",South DeKalb,0.9933,,,0.99,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, V family beats flat",La Casa,0.8933,,,0.8933,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth V1, V family beats flat",All four pooled,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, exact curve picked",Rubidoux,0.9967,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, exact curve picked",Look Rock,0.9433,,,0.9433,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, exact curve picked",South DeKalb,0.9867,,,0.9867,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, exact curve picked",La Casa,0.69,,,0.69,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, exact curve picked",All four pooled,1,,,1,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, any of V1 to V4 picked",Rubidoux,0.003333,,,0,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, any of V1 to V4 picked",Look Rock,0.05333,,,0.05333,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, any of V1 to V4 picked",South DeKalb,0.006667,,,0.006667,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, any of V1 to V4 picked",La Casa,0.1367,,,0.1367,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, any of V1 to V4 picked",All four pooled,0,,,0,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, V family beats flat",Rubidoux,0,,,0,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, V family beats flat",Look Rock,0,,,0,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, V family beats flat",South DeKalb,0,,,0,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, V family beats flat",La Casa,0.04,,,0.04,,,,,no,"",B4_shape_choice.csv
+4 Curve recovery,"Simulation 1, share of 300 runs: truth flat, V family beats flat",All four pooled,0,,,0,,,,,no,"",B4_shape_choice.csv
+4 Station models,"Reference x V3 interaction, as published",Rubidoux,0.234,0.06283,0.4216,0.2657,0.1064,0.4501,324,311,no,"",D_interaction.csv
+4 Station models,"Reference x V3 interaction, as published",Look Rock,0.6172,0.4691,0.7803,0.6172,0.4385,0.7887,218,218,no,"",D_interaction.csv
+4 Station models,"Reference x V3 interaction, as published",South DeKalb,0.00139,-0.3482,0.3296,0.00139,-0.3223,0.3387,261,261,no,"",D_interaction.csv
+4 Station models,"Reference x V3 interaction, as published",La Casa,0.5228,0.2593,0.9291,0.5228,0.2691,0.8959,112,112,no,"",D_interaction.csv
+4 Station models,"Reference x V3 interaction, centred with own term",Rubidoux,0.02146,-0.2473,0.3316,-0.01454,-0.2689,0.3055,324,311,no,"",D_interaction.csv
+4 Station models,"Reference x V3 interaction, centred with own term",Look Rock,0.5332,0.02185,0.951,0.5332,0.01871,0.9615,218,218,no,"",D_interaction.csv
+4 Station models,"Reference x V3 interaction, centred with own term",South DeKalb,-0.7113,-1.778,0.3357,-0.7113,-1.697,0.3531,261,261,no,"",D_interaction.csv
+4 Station models,"Reference x V3 interaction, centred with own term",La Casa,-0.04201,-0.5323,0.5587,-0.04201,-0.591,0.5426,112,112,no,"",D_interaction.csv
+4 Station models,Slope of ratio on V3 in the station model,Rubidoux,0.6585,0.5144,0.7731,0.7126,0.6038,0.8163,324,311,no,"",I_site_models.csv
+4 Station models,Slope of ratio on V3 in the station model,Look Rock,0.827,0.6413,1.017,0.827,0.6439,1.003,218,218,no,"",I_site_models.csv
+4 Station models,Slope of ratio on V3 in the station model,South DeKalb,0.4126,0.2307,0.6279,0.4126,0.217,0.6126,261,261,no,"",I_site_models.csv
+4 Station models,"Held-out ratio RMSE, model A (one line)",First three pooled,0.4685,,,0.4621,,,803,790,no,"",I_site_models.csv
+4 Station models,"Held-out ratio RMSE, model B (station baselines, one slope)",First three pooled,0.4439,,,0.4392,,,803,790,no,"",I_site_models.csv
+4 Station models,"Held-out ratio RMSE, model C (station slopes)",First three pooled,0.4416,,,0.4366,,,803,790,no,"",I_site_models.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on one other, ratio RMSE",Composition analysis days,0.05946,0.04555,0.07152,0.05946,0.04555,0.07152,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on one other, ug/m3 MAE",Composition analysis days,0.17,0.06703,0.2709,0.17,0.06703,0.2709,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on both others, ratio RMSE",Composition analysis days,0.01591,-0.007981,0.03476,0.01591,-0.007981,0.03476,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on both others, ug/m3 MAE",Composition analysis days,-0.1,-0.2552,0.05759,-0.1,-0.2552,0.05759,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on one other, ratio RMSE",Composition analysis days,0.01559,0.008831,0.02178,0.01559,0.008831,0.02178,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on one other, ug/m3 MAE",Composition analysis days,0.007615,-0.02299,0.03648,0.007615,-0.02299,0.03648,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on both others, ratio RMSE",Composition analysis days,0.0002538,-0.009348,0.009381,0.0002538,-0.009348,0.009381,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on both others, ug/m3 MAE",Composition analysis days,-0.07093,-0.1354,-0.005764,-0.07093,-0.1354,-0.005764,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on one other, ratio RMSE",Composition analysis days,0.002052,-0.001639,0.00622,0.002052,-0.001639,0.00622,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on one other, ug/m3 MAE",Composition analysis days,-0.006975,-0.02413,0.00984,-0.006975,-0.02413,0.00984,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on both others, ratio RMSE",Composition analysis days,-0.01164,-0.01736,-0.005179,-0.01164,-0.01736,-0.005179,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on both others, ug/m3 MAE",Composition analysis days,-0.04926,-0.0857,-0.01213,-0.04926,-0.0857,-0.01213,533,533,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on one other, ratio RMSE",Size analysis days,0.05675,0.04258,0.06971,0.06383,0.05022,0.07778,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on one other, ug/m3 MAE",Size analysis days,0.2156,0.1333,0.3009,0.2433,0.1616,0.3313,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on both others, ratio RMSE",Size analysis days,0.01897,0.00171,0.03508,0.02445,0.008895,0.04042,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from reference PM2.5, trained on both others, ug/m3 MAE",Size analysis days,-0.03939,-0.157,0.07478,-0.01245,-0.1278,0.1137,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on one other, ratio RMSE",Size analysis days,0.01354,0.007119,0.02027,0.01595,0.008185,0.02345,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on one other, ug/m3 MAE",Size analysis days,0.01447,-0.01416,0.04389,0.0194,-0.01272,0.05021,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on both others, ratio RMSE",Size analysis days,-4.906e-05,-0.00715,0.007196,0.0003488,-0.007198,0.008117,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: ratio from PurpleAir PM2.5, trained on both others, ug/m3 MAE",Size analysis days,-0.05855,-0.1076,-0.01133,-0.04821,-0.09381,-0.004068,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on one other, ratio RMSE",Size analysis days,0.004011,0.001137,0.007199,0.006101,0.002306,0.01027,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on one other, ug/m3 MAE",Size analysis days,0.01715,0.004381,0.02818,0.0282,0.01495,0.04167,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on both others, ratio RMSE",Size analysis days,-0.002994,-0.006858,0.00154,-0.002618,-0.006939,0.002171,,,no,"",F_transfer.csv
+4 Transfer,"Cut in left-out-station error from adding V3: calibration, log, trained on both others, ug/m3 MAE",Size analysis days,-0.01852,-0.04158,0.005176,-0.009169,-0.03311,0.01683,,,no,"",F_transfer.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, ratio from reference PM2.5, ratio RMSE",Rubidoux,0.02584,0.004035,0.04914,0.0351,0.01265,0.05928,,,no,"",F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, ratio from reference PM2.5, ratio RMSE",Look Rock,0.03869,0.01199,0.07706,0.03869,0.01208,0.07741,,,no,"",F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, ratio from reference PM2.5, ratio RMSE",South DeKalb,0.006715,-0.004578,0.01784,0.006715,-0.004537,0.01765,,,no,"",F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, ratio from PurpleAir PM2.5, ratio RMSE",Rubidoux,0.01022,-0.003748,0.02297,0.01618,0.002306,0.03197,,,certainty changed: now leaves out zero,set by rule: the 95% interval crossed zero,F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, ratio from PurpleAir PM2.5, ratio RMSE",Look Rock,-0.005159,-0.01165,0.0007617,-0.005159,-0.01179,0.0008567,,,no,"",F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, ratio from PurpleAir PM2.5, ratio RMSE",South DeKalb,0.001783,-0.007834,0.009945,0.001783,-0.008289,0.009888,,,no,"",F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, calibration, log, ug/m3 MAE",Rubidoux,0.01185,-0.01006,0.03214,0.02575,-0.005075,0.05267,,,no,"",F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, calibration, log, ug/m3 MAE",Look Rock,-0.0104,-0.0158,-0.005362,-0.0104,-0.0158,-0.005362,,,no,"",F_within_site.csv
+4 Transfer,"Within station, held-out weeks: cut in error from adding V3, calibration, log, ug/m3 MAE",South DeKalb,0.01541,-0.008967,0.0398,0.01541,-0.009097,0.04008,,,no,"",F_within_site.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 0 ug/m3",Rubidoux,0.01972,,,0.02703,,,324,311,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 0 ug/m3",Look Rock,0.02809,,,0.02809,,,218,218,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 0 ug/m3",South DeKalb,0.01679,,,0.01679,,,261,261,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 0 ug/m3",La Casa,0.04272,,,0.04272,,,112,112,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 1 ug/m3",Rubidoux,0.02017,,,0.01702,,,324,311,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 1 ug/m3",Look Rock,0.02641,,,0.02641,,,218,218,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 1 ug/m3",South DeKalb,0.0248,,,0.0248,,,261,261,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 1 ug/m3",La Casa,0.05866,,,0.05866,,,112,112,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 2 ug/m3",Rubidoux,0.01812,,,0.01941,,,324,311,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 2 ug/m3",Look Rock,0.05412,,,0.05412,,,218,218,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 2 ug/m3",South DeKalb,0.02648,,,0.02648,,,261,261,no,"",F2_shared_error.csv
+4 Transfer,"Upper 95% limit of the transfer gain with no size effect, reference error 2 ug/m3",La Casa,0.1149,,,0.1149,,,112,112,no,"",F2_shared_error.csv
+4 Transfer,"Observed transfer gain, ratio given reference",Rubidoux,0.0756,,,0.102,,,324,311,no,"",F2_shared_error.csv
+4 Transfer,"Observed transfer gain, ratio given reference",Look Rock,0.109,,,0.109,,,218,218,no,"",F2_shared_error.csv
+4 Transfer,"Observed transfer gain, ratio given reference",South DeKalb,0.04198,,,0.04198,,,261,261,no,"",F2_shared_error.csv
+4 Transfer,"Observed transfer gain, ratio given reference",La Casa,0.095,,,0.095,,,112,112,no,"",F2_shared_error.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist one week",Rubidoux,0.0002499,0,0.0009218,0.0002499,0,0.0009218,324,311,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist one week",Look Rock,0.0018,0.001219,0.002433,0.0018,0.001219,0.002433,218,218,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist one week",South DeKalb,0.0002499,0,0.0009218,0.0002499,0,0.0009218,261,261,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist one week",La Casa,0.006998,0.004453,0.009806,0.006998,0.004453,0.009806,112,112,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist one week",First three pooled,0.0002499,0,0.0009218,0.0002499,0,0.0009218,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist one week",Rubidoux,0.00255,0.001856,0.003295,0.0031,0.002334,0.003916,324,311,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist one week",Look Rock,0.5854,0.5698,0.6006,0.5854,0.5698,0.6006,218,218,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist one week",South DeKalb,0.0145,0.01081,0.01842,0.0145,0.01081,0.01842,261,261,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist one week",La Casa,0.02374,0.01903,0.02868,0.02374,0.01903,0.02868,112,112,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist one week",First three pooled,0.0002499,0,0.0009218,0.0002499,0,0.0009218,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist one week",Rubidoux,0.02824,0.02311,0.03359,0.0002499,0,0.0009218,324,311,stronger,volume rejected more firmly,J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist one week",Look Rock,0.00025,5.45e-05,0.000512,0.00025,5.45e-05,0.000512,218,218,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist one week",South DeKalb,0.0002499,0,0.0009218,0.0002499,0,0.0009218,261,261,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist one week",La Casa,0.0002499,0,0.0009218,0.0002499,0,0.0009218,112,112,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist one week",First three pooled,0.0018,0.001219,0.002433,0.0002499,0,0.0009218,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist three weeks",Rubidoux,0.00105,0.0006109,0.001544,7e-04,0.0003461,0.001111,324,311,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist three weeks",Look Rock,0.08023,0.07178,0.08884,0.08023,0.07178,0.08884,218,218,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist three weeks",South DeKalb,0.00485,0.00389,0.005859,0.00485,0.00389,0.005859,261,261,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist three weeks",La Casa,0.1537,0.1425,0.165,0.1537,0.1425,0.165,112,112,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V3 were true, errors persist three weeks",First three pooled,0.0002499,0,0.0009218,0.0002499,0,0.0009218,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist three weeks",Rubidoux,0.007998,0.005272,0.01098,0.05699,0.04978,0.06437,324,311,yes,crossed 0.05 crossed 0.05: V1 can no longer be ruled out here if errors last three weeks; still rejected with one-week errors,J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist three weeks",Look Rock,0.6468,0.6317,0.6616,0.6468,0.6317,0.6616,218,218,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist three weeks",South DeKalb,0.191,0.1787,0.2033,0.191,0.1787,0.2033,261,261,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist three weeks",La Casa,0.1085,0.09879,0.1183,0.1085,0.09879,0.1183,112,112,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if V1 were true, errors persist three weeks",First three pooled,0.0002499,0,0.0009218,0.00035,0.0001101,0.0006529,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist three weeks",Rubidoux,0.03624,0.03044,0.04225,0.00065,0.0003101,0.001048,324,311,stronger,volume rejected more firmly,J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist three weeks",Look Rock,0.008248,0.005478,0.01127,0.008248,0.005478,0.01127,218,218,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist three weeks",South DeKalb,0.0013,0.0008091,0.001845,0.0013,0.0008091,0.001845,261,261,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist three weeks",La Casa,0.00445,0.00353,0.005418,0.00445,0.00353,0.005418,112,112,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability of the real result if Volume were true, errors persist three weeks",First three pooled,0.005,0.004025,0.006023,0.0002499,0,0.0009218,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability, own sensitivity per station, if V3 were true",First three pooled,0.0002499,0,0.0009218,0.0002499,0,0.0009218,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability, own sensitivity per station, if V1 were true",First three pooled,9e-04,0.0004952,0.001361,0.00455,0.00362,0.005528,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Joint probability, own sensitivity per station, if Volume were true",First three pooled,4e-04,0.0001407,0.000721,0.0002499,0,0.0009218,803,790,no,"",J_probabilities_checked.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume",Rubidoux,0.7326,,,1.068,,,324,311,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume",Look Rock,0.4857,,,0.4857,,,218,218,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume",South DeKalb,0.6036,,,0.6036,,,261,261,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume",La Casa,0.7512,,,0.7512,,,112,112,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume",First three pooled,0.5701,,,0.7082,,,803,790,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume,Rubidoux,0.976,,,0.983,,,324,311,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume,Look Rock,0.9995,,,0.9995,,,218,218,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume,South DeKalb,0.9952,,,0.9952,,,261,261,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume,La Casa,0.999,,,0.999,,,112,112,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume,First three pooled,0.9992,,,0.9995,,,803,790,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume + smd10",Rubidoux,0.4027,,,0.3293,,,324,311,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume + smd10",Look Rock,0.2073,,,0.2073,,,218,218,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume + smd10",South DeKalb,0.1333,,,0.1333,,,261,261,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume + smd10",La Casa,0.2161,,,0.2161,,,112,112,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume + smd10",First three pooled,0.2947,,,0.2994,,,803,790,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume + smd10,Rubidoux,0.7518,,,0.9028,,,324,311,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume + smd10,Look Rock,0.9722,,,0.9722,,,218,218,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume + smd10,South DeKalb,0.8885,,,0.8885,,,261,261,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume + smd10,La Casa,0.9282,,,0.9282,,,112,112,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume + smd10,First three pooled,0.8705,,,0.9765,,,803,790,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume x smd10",Rubidoux,0.3285,,,0.1764,,,324,311,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume x smd10",Look Rock,0.0497,,,0.0497,,,218,218,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume x smd10",South DeKalb,0.08093,,,0.08093,,,261,261,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume x smd10",La Casa,0.1153,,,0.1153,,,112,112,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: Volume x smd10",First three pooled,0.1849,,,0.09871,,,803,790,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume x smd10,Rubidoux,0.7445,,,0.849,,,324,311,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume x smd10,Look Rock,0.855,,,0.855,,,218,218,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume x smd10,South DeKalb,0.8668,,,0.8668,,,261,261,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume x smd10,La Casa,0.8522,,,0.8522,,,112,112,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: Volume x smd10,First three pooled,0.7262,,,0.8818,,,803,790,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: V1",Rubidoux,0.1219,,,0.1753,,,324,311,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: V1",Look Rock,0.09724,,,0.09724,,,218,218,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: V1",South DeKalb,0.1092,,,0.1092,,,261,261,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: V1",La Casa,0.1119,,,0.1119,,,112,112,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE against a true V3, ug/m3: V1",First three pooled,0.108,,,0.1249,,,803,790,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: V1,Rubidoux,0.712,,,0.7618,,,324,311,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: V1,Look Rock,0.869,,,0.869,,,218,218,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: V1,South DeKalb,0.7975,,,0.7975,,,261,261,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: V1,La Casa,0.724,,,0.724,,,112,112,no,"",J_models.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against: V1,First three pooled,0.8048,,,0.853,,,803,790,no,"",J_models.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 100% of real size correlation kept",Rubidoux,0.3285,,,0.1764,,,324,311,no,"",J_decorrelated.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 100% of real size correlation kept",Look Rock,0.04994,,,0.04994,,,218,218,no,"",J_decorrelated.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 100% of real size correlation kept",South DeKalb,0.0804,,,0.0804,,,261,261,no,"",J_decorrelated.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 100% of real size correlation kept",La Casa,0.116,,,0.116,,,112,112,no,"",J_decorrelated.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 0% of real size correlation kept",Rubidoux,0.3932,,,0.6696,,,324,311,no,"",J_decorrelated.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 0% of real size correlation kept",Look Rock,0.1845,,,0.1845,,,218,218,no,"",J_decorrelated.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 0% of real size correlation kept",South DeKalb,0.233,,,0.233,,,261,261,no,"",J_decorrelated.csv
+5 Simulated comparison,"Extra RMSE of volume x Sauter against a true V3, 0% of real size correlation kept",La Casa,0.3149,,,0.3149,,,112,112,no,"",J_decorrelated.csv
+5 Simulated comparison,Share of runs in which volume beats a true V3 with particles up to 2.5 um added,Rubidoux,0.021,,,0.02,,,324,311,no,"",J_coarse.csv
+5 Simulated comparison,Share of runs in which volume beats a true V3 with particles up to 2.5 um added,Look Rock,0.001,,,0.001,,,218,218,no,"",J_coarse.csv
+5 Simulated comparison,Share of runs in which volume beats a true V3 with particles up to 2.5 um added,South DeKalb,0.007,,,0.007,,,261,261,no,"",J_coarse.csv
+5 Simulated comparison,Share of runs in which volume beats a true V3 with particles up to 2.5 um added,La Casa,0,,,0,,,112,112,no,"",J_coarse.csv
+5 Simulated comparison,Share of runs in which volume beats a true V3 with particles up to 2.5 um added,First three pooled,0,,,0.002,,,803,790,no,"",J_coarse.csv
+5 Simulated comparison,"Sensor-only noise, share of mean",Rubidoux,0.06549,,,0.0655,,,324,311,no,"",J_sensor_noise.csv
+5 Simulated comparison,"Sensor-only noise, share of mean",Look Rock,0.08077,,,0.08077,,,218,218,no,"",J_sensor_noise.csv
+5 Simulated comparison,"Sensor-only noise, share of mean",South DeKalb,0.0373,,,0.0373,,,261,261,no,"",J_sensor_noise.csv
+5 Simulated comparison,"Sensor-only noise, share of mean",La Casa,0.07408,,,0.07408,,,112,112,no,"",J_sensor_noise.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against volume 0.10 to 0.81 um,La Casa,0.999,,,0.999,,,112,112,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,"Share of runs in which a true V3 wins against volume, all measured sizes",La Casa,1,,,1,,,112,112,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against volume 0.10 to 0.81 um,Look Rock,0.9995,,,0.9995,,,218,218,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,"Share of runs in which a true V3 wins against volume, all measured sizes",Look Rock,1,,,1,,,218,218,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against volume 0.10 to 0.81 um,First three pooled,0.9992,,,0.9995,,,803,790,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,"Share of runs in which a true V3 wins against volume, all measured sizes",First three pooled,1,,,1,,,803,790,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against volume 0.10 to 0.81 um,Rubidoux,0.976,,,0.983,,,324,311,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,"Share of runs in which a true V3 wins against volume, all measured sizes",Rubidoux,0.9948,,,0.998,,,324,311,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,Share of runs in which a true V3 wins against volume 0.10 to 0.81 um,South DeKalb,0.9952,,,0.9952,,,261,261,no,"",J_wins_by_volume_range.csv
+5 Simulated comparison,"Share of runs in which a true V3 wins against volume, all measured sizes",South DeKalb,0.999,,,0.999,,,261,261,no,"",J_wins_by_volume_range.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.1",Rubidoux,0.2396,,,0.3138,,,324,311,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.1",Look Rock,0.2089,,,0.2089,,,218,218,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.1",South DeKalb,0.1361,,,0.1361,,,261,261,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.1",La Casa,0.2071,,,0.2071,,,112,112,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.2",Rubidoux,0.1921,,,0.2797,,,324,311,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.2",Look Rock,0.1777,,,0.1777,,,218,218,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.2",South DeKalb,0.1036,,,0.1036,,,261,261,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, shape factor 1.2",La Casa,0.176,,,0.176,,,112,112,no,"",K2_shape_factor.csv
+6 Sensitivity,"Ratio R2 with V3, density by size: constant",Rubidoux,0.2999,,,0.3532,,,324,311,no,"",J7b_density.csv
+6 Sensitivity,"Ratio R2 with V3, density by size: Riverside",Rubidoux,0.3038,,,0.3583,,,324,311,no,"",J7b_density.csv
+6 Sensitivity,"Ratio R2 with V3, density by size: Riverside, trend continued",Rubidoux,0.2654,,,0.3367,,,324,311,no,"",J7b_density.csv
+6 Sensitivity,"Ratio R2 with V3, density by size: Los Angeles",Rubidoux,0.2744,,,0.3398,,,324,311,no,"",J7b_density.csv
+6 Sensitivity,"Ratio R2 with V3, density by size: Los Angeles, trend continued",Rubidoux,0.2343,,,0.3178,,,324,311,no,"",J7b_density.csv
+6 Sensitivity,"Change in the fig5 minus none gap with humid growth, purpleair RMSE",Rubidoux,0.176,0.0596,0.3068,0.176,0.0596,0.3068,149,149,no,"",K1_humidity_check.csv
+6 Sensitivity,"Change in the fig5 minus none gap with humid growth, purpleair RMSE",Look Rock,0.1309,0.0133,0.2308,0.1309,0.0133,0.2308,183,183,no,"",K1_humidity_check.csv
+6 Sensitivity,"Change in the fig5 minus none gap with humid growth, purpleair RMSE",South DeKalb,0.01543,-0.1022,0.1603,0.01543,-0.1022,0.1603,206,206,no,"",K1_humidity_check.csv
+6 Sensitivity,"Change in the fig5 minus none gap with humid growth, ratio RMSE",Rubidoux,0.008945,0.003985,0.01339,0.008945,0.003985,0.01339,149,149,no,"",K1_humidity_check.csv
+6 Sensitivity,"Change in the fig5 minus none gap with humid growth, ratio RMSE",Look Rock,-0.0209,-0.03554,-0.008666,-0.0209,-0.03554,-0.008666,183,183,no,"",K1_humidity_check.csv
+6 Sensitivity,"Change in the fig5 minus none gap with humid growth, ratio RMSE",South DeKalb,-0.005591,-0.008846,-0.00158,-0.005591,-0.008846,-0.00158,206,206,no,"",K1_humidity_check.csv
+6 Sensitivity,"Extended sizes, ratio R2: constant",Rubidoux,0.3025,,,0.3562,,,324,311,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: constant",Look Rock,0.2413,,,0.2413,,,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: constant",South DeKalb,0.1751,,,0.1751,,,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: constant",La Casa,0.2335,,,0.2335,,,112,112,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: constant",Rubidoux,0.002592,0.0003134,0.004698,0.002931,0.0004425,0.005174,324,311,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: constant",Look Rock,0.0008798,-0.0007512,0.001958,0.0008798,-0.0007512,0.001958,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: constant",South DeKalb,0.001983,0.0005735,0.003902,0.001983,0.0005989,0.003911,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: constant",La Casa,0.0004896,-0.001938,0.00286,0.0004896,-0.001896,0.00279,112,112,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: B2",Rubidoux,0.4866,,,0.4873,,,324,311,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: B2",Look Rock,0.269,,,0.269,,,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: B2",South DeKalb,0.2266,,,0.2266,,,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: B2",La Casa,0.314,,,0.314,,,112,112,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: B2",Rubidoux,0.1868,0.1091,0.2772,0.1341,0.08389,0.1902,324,311,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: B2",Look Rock,0.02863,0.01421,0.04891,0.02863,0.01421,0.04891,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: B2",South DeKalb,0.05347,0.02129,0.0852,0.05347,0.02018,0.08428,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: B2",La Casa,0.08095,0.02749,0.124,0.08095,0.02482,0.1252,112,112,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: B2",Rubidoux,43.21,,,44.37,,,324,311,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: B2",Look Rock,50,,,50,,,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: B2",South DeKalb,46.74,,,46.74,,,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: B2",La Casa,68.75,,,68.75,,,112,112,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: C",Rubidoux,0.4006,,,0.3887,,,324,311,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: C",Look Rock,0.2419,,,0.2419,,,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: C",South DeKalb,0.1912,,,0.1912,,,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, ratio R2: C",La Casa,0.2397,,,0.2397,,,112,112,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: C",Rubidoux,0.1007,0.03433,0.1948,0.0355,0.01652,0.05438,324,311,weaker,gain is still clear but about a third as large,K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: C",Look Rock,0.001498,-0.001586,0.004072,0.001498,-0.001586,0.004072,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: C",South DeKalb,0.01813,0.004722,0.03058,0.01813,0.004788,0.03027,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, R2 change from measured sizes: C",La Casa,0.006667,0.0007774,0.0155,0.006667,0.0004034,0.01484,112,112,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: C",Rubidoux,54.01,,,52.09,,,324,311,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: C",Look Rock,2.752,,,2.752,,,218,218,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: C",South DeKalb,13.03,,,13.03,,,261,261,no,"",K3_results.csv
+6 Sensitivity,"Extended sizes, fits failed, %: C",La Casa,41.07,,,41.07,,,112,112,no,"",K3_results.csv
+7 L8 robustness,Ratio R2 with V3: a as is,Rubidoux,0.2999,0.1792,0.453,0.3532,0.2457,0.4781,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: a as is,Look Rock,0.2404,0.113,0.4345,0.2404,0.113,0.4345,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: a as is,South DeKalb,0.1731,0.05405,0.3101,0.1731,0.05405,0.3101,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: a as is,La Casa,0.233,0.09092,0.4001,0.233,0.09092,0.4001,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: a as is",Rubidoux,-6.217,-11.92,-0.5619,-8.3,-14.45,-2.398,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: a as is",Look Rock,-7.134,-14.84,-2.192,-7.134,-14.84,-2.192,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: a as is",South DeKalb,-2.794,-7.471,1.483,-2.794,-7.471,1.483,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: a as is",La Casa,-8.357,-14.57,2.188,-8.357,-14.57,2.188,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: a as is",Rubidoux,-6.522,-10.48,-2.9,-6.067,-9.335,-3.007,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: a as is",Look Rock,-0.5151,-3.271,0.9875,-0.5151,-3.271,0.9875,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: a as is",South DeKalb,-4.574,-6.281,-2.121,-4.574,-6.281,-2.121,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: a as is",La Casa,-5.062,-8.285,-0.06305,-5.062,-8.285,-0.06305,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: a as is",Rubidoux,8.96,-2.113,29.02,20.27,-4.932,49.53,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: a as is",Look Rock,-2.128,-10.54,8.696,-2.128,-10.54,8.696,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: a as is",South DeKalb,-6.107,-18.38,8.599,-6.107,-18.38,8.599,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: a as is",La Casa,-42.85,-53.02,-29.22,-42.85,-53.02,-29.22,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c1 diameters / station factor,Rubidoux,0.1915,0.07758,0.3372,0.2812,0.1725,0.408,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c1 diameters / station factor,Look Rock,0.2727,0.1381,0.4774,0.2727,0.1381,0.4774,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c1 diameters / station factor,South DeKalb,0.1161,0.02471,0.2489,0.1161,0.02471,0.2489,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c1 diameters / station factor,La Casa,0.2071,0.07362,0.3594,0.2071,0.07362,0.3594,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c1 diameters / station factor",Rubidoux,-2.497,-6.934,1.962,-5.492,-10.47,-0.4637,,,certainty changed: now leaves out zero,set by rule: the 95% interval crossed zero,L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c1 diameters / station factor",Look Rock,-8.733,-17.42,-3.67,-8.733,-17.42,-3.67,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c1 diameters / station factor",South DeKalb,-0.5617,-4.793,3.631,-0.5617,-4.793,3.631,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c1 diameters / station factor",La Casa,-8.438,-15.17,2.435,-8.438,-15.17,2.435,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c1 diameters / station factor",Rubidoux,-3.184,-6.014,-0.5239,-3.871,-6.3,-1.538,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c1 diameters / station factor",Look Rock,-1.752,-5.528,0.1019,-1.752,-5.528,0.1019,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c1 diameters / station factor",South DeKalb,-2.798,-4.106,-1.266,-2.798,-4.106,-1.266,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c1 diameters / station factor",La Casa,-4.61,-8.102,0.11,-4.61,-8.102,0.11,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c1 diameters / station factor",Rubidoux,28.64,14.21,51.11,38.08,8.523,74.48,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c1 diameters / station factor",Look Rock,-5.212,-11.91,4.239,-5.212,-11.91,4.239,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c1 diameters / station factor",South DeKalb,3.461,-10.65,20.15,3.461,-10.65,20.15,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c1 diameters / station factor",La Casa,-36.58,-49.19,-22.16,-36.58,-49.19,-22.16,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c2 diameters / common factor,Rubidoux,0.2253,0.09899,0.3747,0.3051,0.1876,0.4234,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c2 diameters / common factor,Look Rock,0.1957,0.09082,0.3791,0.1984,0.09283,0.3816,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c2 diameters / common factor,South DeKalb,0.1245,0.02476,0.2664,0.1271,0.02629,0.2694,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c2 diameters / common factor,La Casa,0.1966,0.05978,0.3317,0.1991,0.06086,0.3348,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c2 diameters / common factor",Rubidoux,-3.56,-8.469,1.788,-6.369,-11.68,-0.9208,,,certainty changed: now leaves out zero,set by rule: the 95% interval crossed zero,L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c2 diameters / common factor",Look Rock,-5.171,-12.41,-1.226,-5.28,-12.58,-1.292,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c2 diameters / common factor",South DeKalb,-0.867,-5.064,3.513,-0.9665,-5.194,3.411,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c2 diameters / common factor",La Casa,-8.339,-15.36,2.741,-8.367,-15.36,2.685,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c2 diameters / common factor",Rubidoux,-4.146,-7.225,-1.25,-4.566,-7.313,-2.205,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c2 diameters / common factor",Look Rock,0.7458,-1.335,2.054,0.6299,-1.52,1.917,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c2 diameters / common factor",South DeKalb,-3.03,-4.41,-1.099,-3.127,-4.558,-1.15,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c2 diameters / common factor",La Casa,-4.374,-7.796,0.1848,-4.403,-7.779,0.07524,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c2 diameters / common factor",Rubidoux,22.28,8.798,42.46,32.27,5.721,65.91,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c2 diameters / common factor",Look Rock,2.719,-7.499,17.43,2.411,-7.615,16.87,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c2 diameters / common factor",South DeKalb,1.981,-11.71,17.28,1.513,-12.16,16.73,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c2 diameters / common factor",La Casa,-34.31,-46.29,-17.12,-34.85,-46.72,-17.64,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c3 diameters / factor to 77%,Rubidoux,0.1246,0.02776,0.2868,0.2261,0.1299,0.346,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c3 diameters / factor to 77%,Look Rock,0.236,0.1088,0.4246,0.236,0.1088,0.4246,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c3 diameters / factor to 77%,South DeKalb,0.06882,0.002643,0.1905,0.06882,0.002643,0.1905,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: c3 diameters / factor to 77%,La Casa,0.1551,0.04124,0.3021,0.1551,0.04124,0.3021,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c3 diameters / factor to 77%",Rubidoux,-0.6702,-4.192,3.461,-3.602,-7.754,0.2964,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c3 diameters / factor to 77%",Look Rock,-6.927,-15.04,-2.09,-6.927,-15.04,-2.09,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c3 diameters / factor to 77%",South DeKalb,1.024,-2.287,4.952,1.024,-2.287,4.952,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: c3 diameters / factor to 77%",La Casa,-7.616,-14.35,4.154,-7.616,-14.35,4.154,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c3 diameters / factor to 77%",Rubidoux,-1.544,-3.821,0.5505,-2.466,-4.267,-0.7704,,,certainty changed: now leaves out zero,set by rule: the 95% interval crossed zero,L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c3 diameters / factor to 77%",Look Rock,-0.437,-2.853,1.046,-0.437,-2.853,1.046,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c3 diameters / factor to 77%",South DeKalb,-1.559,-2.282,-0.6322,-1.559,-2.282,-0.6322,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: c3 diameters / factor to 77%",La Casa,-3.116,-6.446,1.171,-3.116,-6.446,1.171,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c3 diameters / factor to 77%",Rubidoux,42.18,27.03,66.16,50.32,15.11,90.23,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c3 diameters / factor to 77%",Look Rock,-1.681,-10.1,10.2,-1.681,-10.1,10.2,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c3 diameters / factor to 77%",South DeKalb,12.39,-1.785,30.89,12.39,-1.785,30.89,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: c3 diameters / factor to 77%",La Casa,-26.15,-38.98,-9.632,-26.15,-38.98,-9.632,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e1 surplus <= 1.5,Rubidoux,0.4042,0.2756,0.5297,0.4042,0.2756,0.5297,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e1 surplus <= 1.5,Look Rock,0.2404,0.1098,0.43,0.2404,0.1098,0.43,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e1 surplus <= 1.5,South DeKalb,0.1656,0.04876,0.3274,0.1656,0.04876,0.3274,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e1 surplus <= 1.5,La Casa,0.2657,0.1155,0.4315,0.2657,0.1155,0.4315,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e1 surplus <= 1.5",Rubidoux,-9.905,-15.56,-1.608,-9.905,-15.56,-1.608,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e1 surplus <= 1.5",Look Rock,-7.134,-15.01,-2.353,-7.134,-15.01,-2.353,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e1 surplus <= 1.5",South DeKalb,-2.583,-8.117,1.2,-2.583,-8.117,1.2,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e1 surplus <= 1.5",La Casa,-13.09,-22.28,1.145,-13.09,-22.28,1.145,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e1 surplus <= 1.5",Rubidoux,-9.211,-13.15,-3.825,-9.211,-13.15,-3.825,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e1 surplus <= 1.5",Look Rock,-0.5151,-3.048,0.9603,-0.5151,-3.048,0.9603,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e1 surplus <= 1.5",South DeKalb,-5.489,-7.658,-2.781,-5.489,-7.658,-2.781,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e1 surplus <= 1.5",La Casa,-7.835,-12.59,-1.946,-7.835,-12.59,-1.946,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e1 surplus <= 1.5",Rubidoux,-17.05,-27.6,-9.444,-17.05,-27.6,-9.444,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e1 surplus <= 1.5",Look Rock,-2.128,-10.02,9.13,-2.128,-10.02,9.13,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e1 surplus <= 1.5",South DeKalb,20.48,-0.6981,43.93,20.48,-0.6981,43.93,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e1 surplus <= 1.5",La Casa,-32.19,-48.72,-11.63,-32.19,-48.72,-11.63,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e2 surplus <= 2,Rubidoux,0.4034,0.2859,0.5075,0.4076,0.2991,0.5084,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e2 surplus <= 2,Look Rock,0.2404,0.1164,0.4326,0.2404,0.1164,0.4326,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e2 surplus <= 2,South DeKalb,0.1736,0.06234,0.3127,0.1736,0.06234,0.3127,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: e2 surplus <= 2,La Casa,0.233,0.102,0.3933,0.233,0.102,0.3933,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e2 surplus <= 2",Rubidoux,-10.36,-16.14,-3.505,-10.51,-16.36,-3.225,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e2 surplus <= 2",Look Rock,-7.134,-15.03,-2.33,-7.134,-15.03,-2.33,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e2 surplus <= 2",South DeKalb,-2.84,-7.474,1.311,-2.84,-7.474,1.311,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: e2 surplus <= 2",La Casa,-8.357,-14.88,1.594,-8.357,-14.88,1.594,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e2 surplus <= 2",Rubidoux,-7.647,-10.65,-4.08,-7.605,-10.6,-3.836,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e2 surplus <= 2",Look Rock,-0.5151,-3.465,0.9529,-0.5151,-3.465,0.9529,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e2 surplus <= 2",South DeKalb,-4.662,-6.516,-2.169,-4.662,-6.516,-2.169,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: e2 surplus <= 2",La Casa,-5.062,-8.396,-0.3915,-5.062,-8.396,-0.3915,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e2 surplus <= 2",Rubidoux,21.83,-3.238,50.87,21.94,-4.141,53.05,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e2 surplus <= 2",Look Rock,-2.128,-9.904,8.733,-2.128,-9.904,8.733,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e2 surplus <= 2",South DeKalb,-2.625,-15.91,10.53,-2.625,-15.91,10.53,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: e2 surplus <= 2",La Casa,-42.85,-53.66,-29.78,-42.85,-53.66,-29.78,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: f surplus 0.7 to 1.3,Rubidoux,0.3594,0.1621,0.4934,0.3594,0.1621,0.4934,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: f surplus 0.7 to 1.3,Look Rock,0.1798,0.05366,0.3967,0.1798,0.05366,0.3967,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: f surplus 0.7 to 1.3,South DeKalb,0.2287,0.08179,0.3867,0.2287,0.08179,0.3867,,,no,"",L8_robustness.csv
+7 L8 robustness,Ratio R2 with V3: f surplus 0.7 to 1.3,La Casa,0.2808,0.1506,0.5695,0.2808,0.1506,0.5695,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: f surplus 0.7 to 1.3",Rubidoux,-7.305,-12.27,-0.03848,-7.305,-12.27,-0.03848,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: f surplus 0.7 to 1.3",Look Rock,-2.642,-10.13,1.845,-2.642,-10.13,1.845,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: f surplus 0.7 to 1.3",South DeKalb,-5.465,-13.14,1.525,-5.465,-13.14,1.525,,,no,"",L8_robustness.csv
+7 L8 robustness,"Held-out ratio error, V3 added to RH + reference, % change: f surplus 0.7 to 1.3",La Casa,-15,-27.05,3.769,-15,-27.05,3.769,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: f surplus 0.7 to 1.3",Rubidoux,-8.219,-10.53,-1.081,-8.219,-10.53,-1.081,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: f surplus 0.7 to 1.3",Look Rock,0.9003,0.09818,1.835,0.9003,0.09818,1.835,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: f surplus 0.7 to 1.3",South DeKalb,-4.424,-6.918,-2.647,-4.424,-6.918,-2.647,,,no,"",L8_robustness.csv
+7 L8 robustness,"V3 against Sauter, % change in ratio error: f surplus 0.7 to 1.3",La Casa,-7.796,-13.56,-0.8412,-7.796,-13.56,-0.8412,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: f surplus 0.7 to 1.3",Rubidoux,-6.66,-27.63,29.84,-6.66,-27.63,29.84,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: f surplus 0.7 to 1.3",Look Rock,0.4594,-10.28,13.66,0.4594,-10.28,13.66,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: f surplus 0.7 to 1.3",South DeKalb,36.23,7.859,72.85,36.23,7.859,72.85,,,no,"",L8_robustness.csv
+7 L8 robustness,"PurpleAir error, V3 against volume, % change: f surplus 0.7 to 1.3",La Casa,-17.37,-36.49,6.433,-17.37,-36.49,6.433,,,no,"",L8_robustness.csv
+7 Mass surplus,"Size mass at 1.65 g/cm3 / reference, ratio of means",Rubidoux,1.482,,,1.449,,,324,311,no,"",L1_ratio_summary.csv
+7 Mass surplus,"Size mass at 1.65 g/cm3 / reference, ratio of means",Look Rock,0.7923,,,0.7923,,,218,218,no,"",L1_ratio_summary.csv
+7 Mass surplus,"Size mass at 1.65 g/cm3 / reference, ratio of means",South DeKalb,1.361,,,1.361,,,261,261,no,"",L1_ratio_summary.csv
+7 Mass surplus,"Size mass at 1.65 g/cm3 / reference, ratio of means",La Casa,1.222,,,1.222,,,112,112,no,"",L1_ratio_summary.csv
+7 Mass surplus,"Days with size mass above 1.5 times reference, %",Rubidoux,43.52,,,41.16,,,324,311,no,"",L1_ratio_summary.csv
+7 Mass surplus,"Days with size mass above 1.5 times reference, %",Look Rock,0,,,0,,,218,218,no,"",L1_ratio_summary.csv
+7 Mass surplus,"Days with size mass above 1.5 times reference, %",South DeKalb,28.35,,,28.35,,,261,261,no,"",L1_ratio_summary.csv
+7 Mass surplus,"Days with size mass above 1.5 times reference, %",La Casa,21.43,,,21.43,,,112,112,no,"",L1_ratio_summary.csv
+7 Mass surplus,(ACSM + black carbon) / reference,La Casa,1.64,1.59,1.67,1.64,1.59,1.67,3,3,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / (ACSM + black carbon),La Casa,0.74,0.67,0.83,0.74,0.67,0.83,3,3,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / reference,La Casa,1.21,1.11,1.33,1.21,1.11,1.33,3,3,no,"",L2_L3_mass_density.csv
+7 Mass surplus,(ACSM + black carbon) / reference,Look Rock,0.73,0.69,0.77,0.73,0.69,0.77,182,182,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / (ACSM + black carbon),Look Rock,0.99,0.97,1.01,0.99,0.97,1.01,182,182,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / reference,Look Rock,0.72,0.67,0.76,0.72,0.67,0.76,182,182,no,"",L2_L3_mass_density.csv
+7 Mass surplus,(ACSM + black carbon) / reference,Rubidoux,1.21,1.13,1.3,1.21,1.13,1.3,149,149,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / (ACSM + black carbon),Rubidoux,1.17,1.11,1.23,1.17,1.11,1.23,149,149,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / reference,Rubidoux,1.42,1.33,1.48,1.42,1.33,1.48,149,149,no,"",L2_L3_mass_density.csv
+7 Mass surplus,(ACSM + black carbon) / reference,South DeKalb,0.93,0.89,0.97,0.93,0.89,0.97,206,206,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / (ACSM + black carbon),South DeKalb,1.35,1.29,1.4,1.35,1.29,1.4,206,206,no,"",L2_L3_mass_density.csv
+7 Mass surplus,Size mass (composition density) / reference,South DeKalb,1.25,1.21,1.3,1.25,1.21,1.3,206,206,no,"",L2_L3_mass_density.csv
+7 Mass surplus,"Diameters too large by, % (to full reference)",Rubidoux,11.94,,,11.11,,,149,149,no,"",L4_L6_needed.csv
+7 Mass surplus,"Diameters too large by, % (to full reference)",Look Rock,-10.79,,,-10.79,,,183,183,no,"",L4_L6_needed.csv
+7 Mass surplus,"Diameters too large by, % (to full reference)",South DeKalb,7.011,,,7.011,,,206,206,no,"",L4_L6_needed.csv
+7 Mass surplus,"Diameters too large by, % (to full reference)",La Casa,4.997,,,4.997,,,3,3,no,"",L4_L6_needed.csv
+7 Mass surplus,"Diameters too large by, % (to 77% of reference)",Rubidoux,22.13,,,21.22,,,149,149,no,"",L4_L6_needed.csv
+7 Mass surplus,"Diameters too large by, % (to 77% of reference)",Look Rock,-2.665,,,-2.665,,,183,183,no,"",L4_L6_needed.csv
+7 Mass surplus,"Diameters too large by, % (to 77% of reference)",South DeKalb,16.75,,,16.75,,,206,206,no,"",L4_L6_needed.csv
+7 Mass surplus,"Diameters too large by, % (to 77% of reference)",La Casa,14.56,,,14.56,,,3,3,no,"",L4_L6_needed.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected",La Casa,2.21,1.868,2.681,2.21,1.868,2.681,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected",La Casa,2.383,1.891,3.041,2.383,1.891,3.041,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected",La Casa,2.945,2.225,3.727,2.945,2.225,3.727,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected",La Casa,2.259,1.895,2.752,2.259,1.895,2.752,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected",La Casa,3.701,3.02,4.447,3.701,3.02,4.447,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected",La Casa,-0.1237,-0.4474,0.118,-0.1237,-0.4474,0.118,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected",La Casa,1.491,1.025,2.023,1.491,1.025,2.023,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected",La Casa,1.318,0.5994,1.928,1.318,0.5994,1.928,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected",La Casa,0.1401,0.0294,0.2969,0.1401,0.0294,0.2969,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected",La Casa,0.2614,0.1151,0.4428,0.2614,0.1151,0.4428,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected",La Casa,0.2198,0.09101,0.3948,0.2198,0.09101,0.3948,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected",La Casa,0.1967,0.07018,0.353,0.1967,0.07018,0.353,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected",La Casa,0.05665,0.01923,0.09227,0.05665,0.01923,0.09227,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected",La Casa,-0.0227,-0.08549,0.02015,-0.0227,-0.08549,0.02015,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected",La Casa,0.1283,0.02487,0.2827,0.1283,0.02487,0.2827,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected",La Casa,0.2137,0.08556,0.3817,0.2137,0.08556,0.3817,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected",La Casa,0.017,-0.01622,0.06916,0.017,-0.01622,0.06916,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected",La Casa,0.2194,0.08735,0.3929,0.2194,0.08735,0.3929,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected",La Casa,0.5225,0.4211,0.6369,0.5225,0.4211,0.6369,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected",La Casa,0.5404,0.4269,0.6665,0.5404,0.4269,0.6665,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected",La Casa,0.5207,0.421,0.635,0.5207,0.421,0.635,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected",La Casa,1.261,1.207,1.376,1.261,1.207,1.376,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected",La Casa,1.913,1.756,1.968,1.913,1.756,1.968,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected",La Casa,0.1606,0.1284,0.189,0.1606,0.1284,0.189,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected",La Casa,1.483,1.432,1.589,1.483,1.432,1.589,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected",La Casa,0.9397,0.8531,1.036,0.9397,0.8531,1.036,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected minus uncorrected",La Casa,0.09504,0.04311,0.1537,0.09504,0.04311,0.1537,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected minus uncorrected",La Casa,0.3046,0.1707,0.4358,0.3046,0.1707,0.4358,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected minus uncorrected",La Casa,0.4877,0.3013,0.6823,0.4877,0.3013,0.6823,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected minus uncorrected",La Casa,0.1211,0.06498,0.18,0.1211,0.06498,0.18,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected minus uncorrected",La Casa,0.06416,0.04559,0.08784,0.06416,0.04559,0.08784,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected minus uncorrected",La Casa,-0.1835,-0.2551,-0.1021,-0.1835,-0.2551,-0.1021,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected minus uncorrected",La Casa,-0.03087,-0.08181,0.0134,-0.03087,-0.08181,0.0134,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected minus uncorrected",La Casa,-0.2404,-0.3609,-0.118,-0.2404,-0.3609,-0.118,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected minus uncorrected",La Casa,0.0004536,-0.009653,0.008058,0.0004536,-0.009653,0.008058,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected minus uncorrected",La Casa,0.05742,0.02157,0.1038,0.05742,0.02157,0.1038,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected minus uncorrected",La Casa,-0.01384,-0.03733,0.002779,-0.01384,-0.03733,0.002779,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected minus uncorrected",La Casa,-0.0363,-0.08127,-0.007527,-0.0363,-0.08127,-0.007527,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected minus uncorrected",La Casa,-0.03675,-0.07529,-0.01295,-0.03675,-0.07529,-0.01295,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected minus uncorrected",La Casa,-0.04172,-0.09483,-0.008109,-0.04172,-0.09483,-0.008109,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected minus uncorrected",La Casa,-0.07229,-0.1269,-0.03139,-0.07229,-0.1269,-0.03139,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected minus uncorrected",La Casa,-0.01995,-0.04635,-0.001657,-0.01995,-0.04635,-0.001657,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected minus uncorrected",La Casa,0.01635,0.004338,0.03589,0.01635,0.004338,0.03589,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected minus uncorrected",La Casa,0.00542,-0.0002686,0.01388,0.00542,-0.0002686,0.01388,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected minus uncorrected",La Casa,0.008104,-0.00714,0.02197,0.008104,-0.00714,0.02197,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected minus uncorrected",La Casa,0.01971,-0.0006995,0.03764,0.01971,-0.0006995,0.03764,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected minus uncorrected",La Casa,0.004054,-0.004983,0.01206,0.004054,-0.004983,0.01206,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected minus uncorrected",La Casa,-0.2036,-0.2209,-0.1604,-0.2036,-0.2209,-0.1604,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected minus uncorrected",La Casa,-0.2889,-0.3401,-0.2213,-0.2889,-0.3401,-0.2213,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected minus uncorrected",La Casa,-0.00314,-0.01163,0.00656,-0.00314,-0.01163,0.00656,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected minus uncorrected",La Casa,-0.1757,-0.254,-0.1461,-0.1757,-0.254,-0.1461,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected minus uncorrected",La Casa,-0.2821,-0.3084,-0.2579,-0.2821,-0.3084,-0.2579,112,112,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M1 R2, held out, corrected",Look Rock,0.1982,0.06808,0.3267,0.1982,0.06808,0.3267,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M2 (Sauter) R2, held out, corrected",Look Rock,0.308,0.15,0.4633,0.308,0.15,0.4633,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V1) R2, held out, corrected",Look Rock,0.3353,0.1689,0.5007,0.3353,0.1689,0.5007,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) R2, held out, corrected",Look Rock,0.2871,0.1306,0.4439,0.2871,0.1306,0.4439,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M1, corrected",Look Rock,0.08891,0.01527,0.1647,0.08891,0.01527,0.1647,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M2, corrected",Look Rock,-0.02093,-0.03629,-0.002301,-0.02093,-0.03629,-0.002301,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected",Look Rock,2.511,1.88,3.076,2.511,1.88,3.076,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected",Look Rock,2.784,2.209,3.373,2.784,2.209,3.373,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected",Look Rock,3.062,2.477,3.66,3.062,2.477,3.66,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected",Look Rock,2.521,1.899,3.091,2.521,1.899,3.091,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected",Look Rock,2.734,2.082,3.353,2.734,2.082,3.353,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected",Look Rock,-0.2636,-0.4446,-0.0948,-0.2636,-0.4446,-0.0948,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected",Look Rock,0.2232,0.04405,0.3888,0.2232,0.04405,0.3888,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected",Look Rock,-0.05031,-0.3663,0.2418,-0.05031,-0.3663,0.2418,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected",Look Rock,0.2221,0.118,0.4017,0.2221,0.118,0.4017,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected",Look Rock,0.2277,0.1312,0.3684,0.2277,0.1312,0.3684,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected",Look Rock,0.2581,0.1349,0.4681,0.2581,0.1349,0.4681,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected",Look Rock,0.1979,0.09299,0.3887,0.1979,0.09299,0.3887,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected",Look Rock,-0.02423,-0.04762,0.01134,-0.02423,-0.04762,0.01134,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected",Look Rock,-0.07002,-0.1114,-0.04154,-0.07002,-0.1114,-0.04154,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected",Look Rock,0.1298,0.04986,0.2793,0.1298,0.04986,0.2793,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected",Look Rock,0.2491,0.1259,0.4557,0.2491,0.1259,0.4557,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected",Look Rock,0.05121,0.02541,0.08959,0.05121,0.02541,0.08959,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected",Look Rock,0.2679,0.1421,0.4766,0.2679,0.1421,0.4766,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected",Look Rock,0.5929,0.4464,0.7439,0.5929,0.4464,0.7439,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected",Look Rock,0.6179,0.4786,0.7625,0.6179,0.4786,0.7625,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected",Look Rock,0.5732,0.4176,0.7289,0.5732,0.4176,0.7289,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected",Look Rock,0.9047,0.8659,0.9705,0.9047,0.8659,0.9705,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected",Look Rock,1.791,1.713,1.881,1.791,1.713,1.881,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected",Look Rock,0.2569,0.2292,0.282,0.2569,0.2292,0.282,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected",Look Rock,1.319,1.204,1.408,1.319,1.204,1.408,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected",Look Rock,0.6099,0.5735,0.6461,0.6099,0.5735,0.6461,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / (ACSM + black carbon), corrected",Look Rock,0.7602,0.7449,0.7756,0.7602,0.7449,0.7756,182,182,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / reference, corrected",Look Rock,0.5528,0.5204,0.5854,0.5528,0.5204,0.5854,182,182,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M1 R2, held out, corrected minus uncorrected",Look Rock,0,0,0,0,0,0,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M2 (Sauter) R2, held out, corrected minus uncorrected",Look Rock,-0.003429,-0.008615,0.00104,-0.003429,-0.008615,0.00104,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V1) R2, held out, corrected minus uncorrected",Look Rock,-0.01992,-0.03245,-0.01012,-0.01992,-0.03245,-0.01012,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) R2, held out, corrected minus uncorrected",Look Rock,-0.03387,-0.05341,-0.01804,-0.03387,-0.05341,-0.01804,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M1, corrected minus uncorrected",Look Rock,-0.03387,-0.05341,-0.01804,-0.03387,-0.05341,-0.01804,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M2, corrected minus uncorrected",Look Rock,-0.03044,-0.04693,-0.01737,-0.03044,-0.04693,-0.01737,183,183,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected minus uncorrected",Look Rock,0.01895,-0.01089,0.05341,0.01895,-0.01089,0.05341,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected minus uncorrected",Look Rock,0.1284,0.04364,0.2289,0.1284,0.04364,0.2289,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected minus uncorrected",Look Rock,0.2048,0.07477,0.364,0.2048,0.07477,0.364,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected minus uncorrected",Look Rock,0.02125,-0.009979,0.05815,0.02125,-0.009979,0.05815,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected minus uncorrected",Look Rock,0.02029,0.01197,0.03006,0.02029,0.01197,0.03006,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected minus uncorrected",Look Rock,-0.1071,-0.1813,-0.04898,-0.1071,-0.1813,-0.04898,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected minus uncorrected",Look Rock,0.001346,-0.03884,0.03791,0.001346,-0.03884,0.03791,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected minus uncorrected",Look Rock,-0.1081,-0.2059,-0.02095,-0.1081,-0.2059,-0.02095,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected minus uncorrected",Look Rock,-0.008375,-0.01611,-0.002835,-0.008375,-0.01611,-0.002835,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected minus uncorrected",Look Rock,0.05769,0.033,0.08964,0.05769,0.033,0.08964,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected minus uncorrected",Look Rock,-0.02119,-0.03685,-0.01022,-0.02119,-0.03685,-0.01022,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected minus uncorrected",Look Rock,-0.04248,-0.0708,-0.02334,-0.04248,-0.0708,-0.02334,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected minus uncorrected",Look Rock,-0.03411,-0.0584,-0.01841,-0.03411,-0.0584,-0.01841,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected minus uncorrected",Look Rock,-0.05101,-0.08352,-0.02864,-0.05101,-0.08352,-0.02864,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected minus uncorrected",Look Rock,-0.05769,-0.09924,-0.03128,-0.05769,-0.09924,-0.03128,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected minus uncorrected",Look Rock,-0.02384,-0.04036,-0.01202,-0.02384,-0.04036,-0.01202,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected minus uncorrected",Look Rock,0.01864,0.009643,0.03305,0.01864,0.009643,0.03305,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected minus uncorrected",Look Rock,0.008528,0.004827,0.01424,0.008528,0.004827,0.01424,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected minus uncorrected",Look Rock,0.01629,0.01032,0.02566,0.01629,0.01032,0.02566,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected minus uncorrected",Look Rock,0.02111,0.01242,0.03347,0.02111,0.01242,0.03347,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected minus uncorrected",Look Rock,0.009484,0.005766,0.01505,0.009484,0.005766,0.01505,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected minus uncorrected",Look Rock,-0.2191,-0.2496,-0.185,-0.2191,-0.2496,-0.185,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected minus uncorrected",Look Rock,-0.3276,-0.3764,-0.2894,-0.3276,-0.3764,-0.2894,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected minus uncorrected",Look Rock,0.01555,0.008306,0.0222,0.01555,0.008306,0.0222,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected minus uncorrected",Look Rock,-0.2655,-0.3255,-0.2374,-0.2655,-0.3255,-0.2374,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected minus uncorrected",Look Rock,-0.1823,-0.1937,-0.1712,-0.1823,-0.1937,-0.1712,218,218,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / (ACSM + black carbon), corrected minus uncorrected",Look Rock,-0.227,-0.232,-0.2219,-0.227,-0.232,-0.2219,182,182,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / reference, corrected minus uncorrected",Look Rock,-0.165,-0.1753,-0.155,-0.165,-0.1753,-0.155,182,182,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M1 R2, held out, corrected",Rubidoux,0.4711,0.304,0.6162,0.4711,0.304,0.6162,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M2 (Sauter) R2, held out, corrected",Rubidoux,0.4656,0.302,0.6051,0.4656,0.302,0.6051,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V1) R2, held out, corrected",Rubidoux,0.5004,0.346,0.6343,0.5004,0.346,0.6343,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) R2, held out, corrected",Rubidoux,0.4829,0.3272,0.6135,0.4829,0.3272,0.6135,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M1, corrected",Rubidoux,0.01177,-0.02306,0.04706,0.01177,-0.02306,0.04706,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M2, corrected",Rubidoux,0.0173,-0.007999,0.04598,0.0173,-0.007999,0.04598,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected",Rubidoux,4.65,2.965,6.191,3.115,2.186,3.974,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected",Rubidoux,5.546,3.715,7.202,3.98,2.908,4.965,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected",Rubidoux,6.16,4.226,7.957,4.462,3.32,5.542,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected",Rubidoux,4.791,3.06,6.387,3.206,2.254,4.092,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected",Rubidoux,4.51,3.026,5.976,3.066,2.383,3.839,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected",Rubidoux,-0.755,-0.9555,-0.5412,-0.7745,-1.023,-0.4617,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected",Rubidoux,-0.1399,-0.5254,0.2777,-0.04912,-0.6367,0.5272,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected",Rubidoux,-1.036,-1.616,-0.3905,-0.9144,-1.773,-0.01734,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected",Rubidoux,0.08884,0.008876,0.2401,0.2039,0.1059,0.3276,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected",Rubidoux,0.1784,0.1175,0.2576,0.1974,0.0998,0.308,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected",Rubidoux,0.296,0.1723,0.4348,0.3562,0.2373,0.4929,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected",Rubidoux,0.2216,0.09909,0.3637,0.3012,0.187,0.4354,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected",Rubidoux,0.1328,0.08297,0.1668,0.09736,0.07361,0.1211,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected",Rubidoux,0.1399,0.04005,0.1875,0.04575,0.01974,0.07287,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected",Rubidoux,0.1572,0.04963,0.3021,0.2472,0.1419,0.3777,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected",Rubidoux,0.275,0.1492,0.4171,0.3421,0.2241,0.4792,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected",Rubidoux,0.05338,0.03642,0.06853,0.04084,0.02727,0.05394,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected",Rubidoux,0.08168,0.004129,0.2848,0.2555,0.1484,0.3849,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected",Rubidoux,0.4446,0.3825,0.5063,0.4203,0.3611,0.4801,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected",Rubidoux,0.4639,0.4013,0.5248,0.4362,0.374,0.4962,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected",Rubidoux,0.4284,0.3657,0.489,0.408,0.3489,0.4685,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected",Rubidoux,1.372,1.33,1.441,1.363,1.325,1.43,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected",Rubidoux,2.496,2.379,2.622,2.489,2.313,2.645,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected",Rubidoux,0.2264,0.206,0.2472,0.2251,0.2003,0.2462,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected",Rubidoux,1.839,1.752,1.921,1.802,1.706,1.893,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected",Rubidoux,1.129,1.08,1.175,1.105,1.064,1.142,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / (ACSM + black carbon), corrected",Rubidoux,0.8921,0.8537,0.9387,0.8921,0.8537,0.9387,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / reference, corrected",Rubidoux,1.081,1.02,1.133,1.081,1.02,1.133,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M1 R2, held out, corrected minus uncorrected",Rubidoux,0,0,0,0,0,0,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M2 (Sauter) R2, held out, corrected minus uncorrected",Rubidoux,-0.0004969,-0.002785,0.001382,-0.0004969,-0.002785,0.001382,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V1) R2, held out, corrected minus uncorrected",Rubidoux,-0.01963,-0.03476,-0.008092,-0.01963,-0.03476,-0.008092,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) R2, held out, corrected minus uncorrected",Rubidoux,-0.01725,-0.03199,-0.006092,-0.01725,-0.03199,-0.006092,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M1, corrected minus uncorrected",Rubidoux,-0.01725,-0.03199,-0.006092,-0.01725,-0.03199,-0.006092,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M2, corrected minus uncorrected",Rubidoux,-0.01676,-0.02953,-0.006506,-0.01676,-0.02953,-0.006506,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected minus uncorrected",Rubidoux,0.3778,0.2218,0.5211,0.2224,0.1073,0.3174,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected minus uncorrected",Rubidoux,0.6006,0.3948,0.8041,0.374,0.2396,0.4857,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected minus uncorrected",Rubidoux,0.6943,0.4619,0.9352,0.4096,0.2941,0.513,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected minus uncorrected",Rubidoux,0.4525,0.2571,0.6382,0.2389,0.1242,0.334,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected minus uncorrected",Rubidoux,-0.02847,-0.09698,0.0572,0.06731,0.03936,0.09748,324,311,certainty changed: now leaves out zero,sensitivity only set by rule: the 95% interval crossed zero,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected minus uncorrected",Rubidoux,-0.148,-0.1763,-0.1225,-0.1352,-0.1591,-0.1095,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected minus uncorrected",Rubidoux,-0.4063,-0.615,-0.1737,-0.1551,-0.2593,-0.0312,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected minus uncorrected",Rubidoux,-0.629,-0.8993,-0.3488,-0.3067,-0.4286,-0.1697,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected minus uncorrected",Rubidoux,-0.008463,-0.01229,-0.003025,-0.007229,-0.01097,-0.003715,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected minus uncorrected",Rubidoux,0.06508,0.04524,0.1037,0.09943,0.06786,0.1273,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected minus uncorrected",Rubidoux,-0.07116,-0.1058,-0.04251,-0.04403,-0.0581,-0.03044,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected minus uncorrected",Rubidoux,-0.07826,-0.1051,-0.04947,-0.052,-0.06762,-0.03637,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected minus uncorrected",Rubidoux,-0.06979,-0.09787,-0.04165,-0.04477,-0.06138,-0.02842,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected minus uncorrected",Rubidoux,-0.08914,-0.1134,-0.06371,-0.06772,-0.08707,-0.04846,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected minus uncorrected",Rubidoux,-0.08542,-0.1088,-0.05921,-0.06355,-0.07921,-0.04731,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected minus uncorrected",Rubidoux,-0.08166,-0.1185,-0.04911,-0.05032,-0.06523,-0.03609,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected minus uncorrected",Rubidoux,-0.003399,-0.01771,0.003435,0.001685,-0.001927,0.005085,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected minus uncorrected",Rubidoux,0.01089,0.002061,0.01857,0.01572,0.01109,0.02044,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected minus uncorrected",Rubidoux,0.02418,0.01544,0.0349,0.01576,0.01019,0.02188,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected minus uncorrected",Rubidoux,0.02606,0.01803,0.03573,0.01881,0.01312,0.02483,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected minus uncorrected",Rubidoux,0.02564,0.01539,0.03915,0.01566,0.01018,0.02156,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected minus uncorrected",Rubidoux,-0.1758,-0.1912,-0.145,-0.1833,-0.1923,-0.1453,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected minus uncorrected",Rubidoux,-0.1318,-0.1854,-0.06,-0.1457,-0.2076,-0.1283,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected minus uncorrected",Rubidoux,0.02625,0.02052,0.03196,0.02231,0.01796,0.02612,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected minus uncorrected",Rubidoux,-0.1783,-0.214,-0.1577,-0.1909,-0.208,-0.1526,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected minus uncorrected",Rubidoux,-0.3527,-0.3698,-0.3355,-0.3437,-0.3554,-0.3302,324,311,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / (ACSM + black carbon), corrected minus uncorrected",Rubidoux,-0.2768,-0.2916,-0.2648,-0.2768,-0.2916,-0.2648,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / reference, corrected minus uncorrected",Rubidoux,-0.3354,-0.352,-0.3155,-0.3354,-0.352,-0.3155,149,149,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M1 R2, held out, corrected",South DeKalb,0.2432,0.06485,0.3836,0.2432,0.06485,0.3836,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M2 (Sauter) R2, held out, corrected",South DeKalb,0.2772,0.1023,0.411,0.2772,0.1023,0.411,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V1) R2, held out, corrected",South DeKalb,0.3326,0.1433,0.4694,0.3326,0.1433,0.4694,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) R2, held out, corrected",South DeKalb,0.3042,0.1198,0.4381,0.3042,0.1198,0.4381,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M1, corrected",South DeKalb,0.06099,-0.02966,0.1214,0.06099,-0.02966,0.1214,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M2, corrected",South DeKalb,0.02694,-0.004972,0.04801,0.02694,-0.004972,0.04801,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected",South DeKalb,2.86,2.459,3.282,2.86,2.459,3.282,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected",South DeKalb,3.364,2.829,3.873,3.364,2.829,3.873,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected",South DeKalb,3.778,3.173,4.384,3.778,3.173,4.384,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected",South DeKalb,2.901,2.492,3.336,2.901,2.492,3.336,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected",South DeKalb,3.336,2.843,3.867,3.336,2.843,3.867,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected",South DeKalb,-0.4631,-0.6358,-0.2809,-0.4631,-0.6358,-0.2809,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected",South DeKalb,0.4761,0.1125,0.7885,0.4761,0.1125,0.7885,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected",South DeKalb,-0.02779,-0.5555,0.4341,-0.02779,-0.5555,0.4341,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected",South DeKalb,0.05383,0.0003022,0.1868,0.05383,0.0003022,0.1868,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected",South DeKalb,0.2494,0.1452,0.3676,0.2494,0.1452,0.3676,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected",South DeKalb,0.1951,0.07478,0.3503,0.1951,0.07478,0.3503,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected",South DeKalb,0.124,0.02978,0.2725,0.124,0.02978,0.2725,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected",South DeKalb,0.0702,0.02974,0.1014,0.0702,0.02974,0.1014,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected",South DeKalb,0.004426,-0.07124,0.03904,0.004426,-0.07124,0.03904,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected",South DeKalb,0.06755,0.004335,0.198,0.06755,0.004335,0.198,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected",South DeKalb,0.1824,0.06456,0.3385,0.1824,0.06456,0.3385,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected",South DeKalb,0.05834,0.03147,0.08539,0.05834,0.03147,0.08539,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected",South DeKalb,0.1196,0.008216,0.3247,0.1196,0.008216,0.3247,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected",South DeKalb,0.284,0.2428,0.3272,0.284,0.2428,0.3272,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected",South DeKalb,0.2931,0.2485,0.3369,0.2931,0.2485,0.3369,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected",South DeKalb,0.2742,0.2362,0.3148,0.2742,0.2362,0.3148,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected",South DeKalb,1.171,1.111,1.229,1.171,1.111,1.229,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected",South DeKalb,1.856,1.756,1.991,1.856,1.756,1.991,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected",South DeKalb,0.1878,0.1649,0.2058,0.1878,0.1649,0.2058,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected",South DeKalb,1.45,1.399,1.509,1.45,1.399,1.509,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected",South DeKalb,1.047,1.003,1.092,1.047,1.003,1.092,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / (ACSM + black carbon), corrected",South DeKalb,1.036,0.9913,1.08,1.036,0.9913,1.08,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / reference, corrected",South DeKalb,0.964,0.9257,1.003,0.964,0.9257,1.003,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M1 R2, held out, corrected minus uncorrected",South DeKalb,0,0,0,0,0,0,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M2 (Sauter) R2, held out, corrected minus uncorrected",South DeKalb,-0.002029,-0.004627,0.001365,-0.002029,-0.004627,0.001365,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V1) R2, held out, corrected minus uncorrected",South DeKalb,-0.01412,-0.02626,-0.002005,-0.01412,-0.02626,-0.002005,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) R2, held out, corrected minus uncorrected",South DeKalb,-0.02028,-0.03292,-0.005466,-0.02028,-0.03292,-0.005466,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M1, corrected minus uncorrected",South DeKalb,-0.02028,-0.03292,-0.005466,-0.02028,-0.03292,-0.005466,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"M3 (V3) minus M2, corrected minus uncorrected",South DeKalb,-0.01825,-0.02995,-0.005223,-0.01825,-0.02995,-0.005223,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V1, corrected minus uncorrected",South DeKalb,0.09087,0.04539,0.1372,0.09087,0.04539,0.1372,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, V3 (fig5), corrected minus uncorrected",South DeKalb,0.2618,0.1781,0.3385,0.2618,0.1781,0.3385,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, fig7, corrected minus uncorrected",South DeKalb,0.3174,0.2233,0.4112,0.3174,0.2233,0.4112,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, none, corrected minus uncorrected",South DeKalb,0.09884,0.05255,0.1441,0.09884,0.05255,0.1441,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, held out, volume, corrected minus uncorrected",South DeKalb,0.03224,0.01956,0.04324,0.03224,0.01956,0.04324,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, none minus V3, corrected minus uncorrected",South DeKalb,-0.163,-0.201,-0.1233,-0.163,-0.201,-0.1233,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V1, corrected minus uncorrected",South DeKalb,-0.05863,-0.1125,-0.009039,-0.05863,-0.1125,-0.009039,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"PurpleAir RMSE, volume minus V3, corrected minus uncorrected",South DeKalb,-0.2296,-0.3099,-0.142,-0.2296,-0.3099,-0.142,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.10 um, corrected minus uncorrected",South DeKalb,-0.006152,-0.01165,-0.0005612,-0.006152,-0.01165,-0.0005612,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, Sauter from 0.25 um, corrected minus uncorrected",South DeKalb,0.07491,0.05287,0.09659,0.07491,0.05287,0.09659,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V1, corrected minus uncorrected",South DeKalb,-0.03688,-0.05254,-0.01864,-0.03688,-0.05254,-0.01864,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 (fig5), corrected minus uncorrected",South DeKalb,-0.04908,-0.0656,-0.03105,-0.04908,-0.0656,-0.03105,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus Sauter from 0.10 um, corrected minus uncorrected",South DeKalb,-0.04293,-0.05806,-0.02588,-0.04293,-0.05806,-0.02588,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, V3 minus volume median diameter, corrected minus uncorrected",South DeKalb,-0.05724,-0.07639,-0.03413,-0.05724,-0.07639,-0.03413,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, fig7, corrected minus uncorrected",South DeKalb,-0.05452,-0.07777,-0.0255,-0.05452,-0.07777,-0.0255,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none, corrected minus uncorrected",South DeKalb,-0.04112,-0.05716,-0.02301,-0.04112,-0.05716,-0.02301,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, none minus V3, corrected minus uncorrected",South DeKalb,0.007959,-0.00555,0.01992,0.007959,-0.00555,0.01992,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio R2, volume median diameter, corrected minus uncorrected",South DeKalb,0.008162,0.002342,0.01143,0.008162,0.002342,0.01143,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, V3 (fig5), corrected minus uncorrected",South DeKalb,0.00859,0.004506,0.01274,0.00859,0.004506,0.01274,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, fig7, corrected minus uncorrected",South DeKalb,0.009044,0.004417,0.01377,0.009044,0.004417,0.01377,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Ratio RMSE, held out, none, corrected minus uncorrected",South DeKalb,0.007551,0.003751,0.01195,0.007551,0.003751,0.01195,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 10th percentile, corrected minus uncorrected",South DeKalb,-0.197,-0.2413,-0.1862,-0.197,-0.2413,-0.1862,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, 90th percentile, corrected minus uncorrected",South DeKalb,-0.2911,-0.332,-0.2402,-0.2911,-0.332,-0.2402,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, coefficient of variation, corrected minus uncorrected",South DeKalb,0.01544,0.008562,0.02085,0.01544,0.008562,0.02085,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Response, median, corrected minus uncorrected",South DeKalb,-0.267,-0.2835,-0.2405,-0.267,-0.2835,-0.2405,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass at 1.65 g/cm3 / reference, corrected minus uncorrected",South DeKalb,-0.3143,-0.3274,-0.3017,-0.3143,-0.3274,-0.3017,261,261,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / (ACSM + black carbon), corrected minus uncorrected",South DeKalb,-0.3107,-0.3238,-0.2972,-0.3107,-0.3238,-0.2972,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Size mass, composition density / reference, corrected minus uncorrected",South DeKalb,-0.2892,-0.301,-0.2776,-0.2892,-0.301,-0.2776,206,206,no,sensitivity only,P_scan_correction.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist one week, corrected sizes",La Casa,0.007998,0.005272,0.01098,0.007998,0.005272,0.01098,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist three weeks, corrected sizes",La Casa,0.101,0.09159,0.1105,0.101,0.09159,0.1105,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist one week, corrected sizes",La Casa,0.0014,0.0008898,0.001964,0.0014,0.0008898,0.001964,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist three weeks, corrected sizes",La Casa,0.06523,0.05756,0.07309,0.06523,0.05756,0.07309,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist one week, corrected sizes",La Casa,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist three weeks, corrected sizes",La Casa,0.00445,0.00353,0.005418,0.00445,0.00353,0.005418,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist one week, corrected sizes",Look Rock,0.3237,0.309,0.3382,0.3237,0.309,0.3382,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist three weeks, corrected sizes",Look Rock,0.4424,0.4268,0.4578,0.4424,0.4268,0.4578,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist one week, corrected sizes",Look Rock,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist three weeks, corrected sizes",Look Rock,0.0125,0.009076,0.01616,0.0125,0.009076,0.01616,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist one week, corrected sizes",Look Rock,0.00015,1.211e-05,0.0003612,0.00015,1.211e-05,0.0003612,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist three weeks, corrected sizes",Look Rock,0.00445,0.00353,0.005418,0.00445,0.00353,0.005418,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist one week, corrected sizes",First three pooled,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist three weeks, corrected sizes",First three pooled,0.0002499,0,0.0009218,0.00015,1.211e-05,0.0003612,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist one week, corrected sizes",First three pooled,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist three weeks, corrected sizes",First three pooled,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist one week, corrected sizes",First three pooled,0.00055,0.0002398,0.0009193,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist three weeks, corrected sizes",First three pooled,0.00145,0.0009305,0.002023,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist one week, corrected sizes",Rubidoux,0.0002499,0,0.0009218,2e-04,3.093e-05,0.0004383,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist three weeks, corrected sizes",Rubidoux,0.00215,0.001514,0.002838,0.0058,0.004749,0.006898,,,yes,sensitivity only crossed 0.05: V1 can no longer be ruled out here if errors last three weeks; still rejected with one-week errors,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist one week, corrected sizes",Rubidoux,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist three weeks, corrected sizes",Rubidoux,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist one week, corrected sizes",Rubidoux,0.018,0.01389,0.02234,0.0002499,0,0.0009218,,,stronger,sensitivity only volume rejected more firmly,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist three weeks, corrected sizes",Rubidoux,0.02399,0.01926,0.02896,0.00145,0.0009305,0.002023,,,stronger,sensitivity only volume rejected more firmly,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist one week, corrected sizes",South DeKalb,0.005499,0.003253,0.008014,0.005499,0.003253,0.008014,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V1 were true, errors persist three weeks, corrected sizes",South DeKalb,0.1125,0.1026,0.1224,0.1125,0.1026,0.1224,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist one week, corrected sizes",South DeKalb,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if V3 were true, errors persist three weeks, corrected sizes",South DeKalb,0.0002499,0,0.0009218,0.0002499,0,0.0009218,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist one week, corrected sizes",South DeKalb,2e-04,3.093e-05,0.0004383,2e-04,3.093e-05,0.0004383,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv
+8 Corrected diameters,"Joint probability of the real result if Volume were true, errors persist three weeks, corrected sizes",South DeKalb,0.0021,0.001472,0.00278,0.0021,0.001472,0.00278,,,no,sensitivity only,P_corrected_work/J_probabilities_checked.csv

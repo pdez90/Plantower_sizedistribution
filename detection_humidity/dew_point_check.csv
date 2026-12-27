@@ -1,0 +1,4 @@
+site,hours,without_outdoor,housing_minus_outdoor_temp,housing_minus_outdoor_rh_points,dew_point_difference_mean,dew_point_difference_sd,dew_point_correlation
+LookRock,3718,0,2.327,-8.704,0.04,0.393,0.999
+Rubidoux,3795,0,4.556,-12.568,0.86,1.636,0.976
+SouthDeKalb,5050,0,4.194,-23.218,-1.599,1.282,0.991

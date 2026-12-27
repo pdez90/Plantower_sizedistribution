@@ -1,0 +1,5 @@
+"Model","Rubidoux","Look Rock","South DeKalb","Mean"
+"M1: baseline","0.51","0.21","0.27","0.33"
+"M2: modeled optical response","0.53","0.33","0.36","0.41"
+"M3: sulfate and nitrate fractions","0.56","0.30","0.41","0.42"
+"M4: both","0.56","0.36","0.46","0.46"

@@ -1,0 +1,5 @@
+station,site,first,failing_months,months
+M109,LookRock,2023-05,17,23
+M121,Rubidoux,2023-05,1,1
+M093,Rubidoux,2023-05,3,3
+M053,Rubidoux,2022-12,23,25

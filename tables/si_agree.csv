@@ -1,0 +1,5 @@
+"Station","Pairs","Distance (m)","Median shared days","Correlation of daily means","Ratio of daily means"
+"Rubidoux","41","0 to 330","295","0.99 (0.14 to 1.00)","1.09 (1.00 to 9.82)"
+"Look Rock","1","9","255","0.98","1.16"
+"South DeKalb","1","0","308","0.99","1.03"
+"La Casa","1","13","21","0.98","1.09"
