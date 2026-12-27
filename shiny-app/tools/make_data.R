@@ -18,6 +18,10 @@ SRC <- list(                                                  # the path in the 
   midpoint   = c("small_particle_response/results/pooled_midpoint.csv", "small-particle-response/results/pooled_midpoint.csv"),
   by_place   = c("small_particle_response/results/midpoint_ranges.csv", "small-particle-response/results/midpoint_ranges.csv"),
   recovery   = c("small_particle_response/results/recovery_test_all_places.csv", "small-particle-response/results/recovery_test_all_places.csv"),
+  dry        = c("small_particle_response/results/dry_gain_by_category.csv", "small-particle-response/results/dry_gain_by_category.csv"),
+  errors_all = c("small_particle_response/results/recovery_combined_errors.csv", "small-particle-response/results/recovery_combined_errors.csv"),
+  errors_one = c("small_particle_response/results/recovery_combined_errors_by_site.csv", "small-particle-response/results/recovery_combined_errors_by_site.csv"),
+  optics     = c("optical_response_to_calibration/results/local_results.csv", "optical-response-to-calibration/results/local_results.csv"),
   uk_models  = c("london/london_composition_models.csv", "european-sites/london/london_composition_models.csv"),
   uk_swap    = c("london/london_transfer.csv", "european-sites/london/london_transfer.csv"),
   us_to_uk   = c("london/ascent_to_uk.csv", "european-sites/london/ascent_to_uk.csv"),
@@ -59,7 +63,7 @@ if (nzchar(GEO)) {
   out(rbind(uk[, c("group", "lon", "lat", "country")], do.call(rbind, us)), "outlines") }
 
 ## Response of the sensor by particle diameter: Mie scattering (refractive index 1.52 + 0.002i, 0.657 um), the sizing efficiency of
-## Ouimette et al. (2024, Table 1) and the loss of small particles as read from Figure 5 of that paper
+## Ouimette et al. (2024, Table 1) and the additional attenuation of small particles, reconstructed from Figure 5 of that paper
 qsca <- function(D, m = complex(real = 1.52, imaginary = .002), lam = .657) vapply(D, function(d) {
   x <- pi*d/lam; mx <- m*x; N <- as.integer(x+4*x^(1/3)+2); nd <- as.integer(max(N, Mod(mx))+16)
   L <- complex(nd+1); for (n in nd:1) L[n] <- n/mx-1/(L[n+1]+n/mx)
@@ -92,6 +96,17 @@ out(data.frame(growth = q$growth, midpoint_um = q$D50, relative_error = q$relati
 z <- src("by_place"); z <- z[z$version == "main" & z$model == 1 & z$growth, ]                                              # midpoint at each place, with particle growth
 out(data.frame(site = nm(z$site), days = z$days, best = z$best, lowest = z$lowest, highest = z$highest), "small_particles_by_place")
 q <- src("recovery"); names(q) <- gsub("[.]", "_", names(q)); out(q[q$true_midpoint == .25, ], "small_particles_simulation")
+
+q <- src("dry"); q <- q[q$version == "hours, PurpleAir at least 0.5" & q$kappa == "all" & q$site == "All (6 places)", ]     # error reduction without the attenuation, by humidity at the laser
+out(data.frame(laser_humidity = q$laser_RH, hours = q$hours, error_reduction = q$gain, lo = q$lo, hi = q$hi, expected_from_growth = q[["expected: Figure 5 + growth"]]), "small_particles_by_humidity")
+one <- function(k, group) { x <- src(k); x <- x[x$case == "Final: instrument-specific size errors" & x$true_midpoint == "0.25", ]
+  data.frame(site = if (group) "Combined" else nm(x$site), median_estimate = x$median, lo = x$lo, hi = x$hi, at_or_below_0_20 = x[["at_or_below_0.20"]]) }
+out(rbind(one("errors_all", TRUE), one("errors_one", FALSE)), "small_particles_supported_errors")                          # simulations with diameter errors supported for each instrument
+
+## Better optical models: prediction of PurpleAir readings and local calibration, as changes from the physical model
+q <- src("optics"); q <- q[q$place %in% c("ASCENT, mean of three stations", "Manchester", "London") & q$measure %in% c("R2, ln PurpleAir", "MAE, local calibration") & grepl("^(B|C|D|E|E0):", q$row), ]
+out(data.frame(site = ifelse(grepl("ASCENT", q$place), "Three US stations", q$place), measure = ifelse(grepl("^R2", q$measure), "readings_explained", "calibration_error"), model = sub("^[A-Z0-9]+: ", "", q$row),
+  value = q$value, change = q$change_from_A, lo = q$A_lo, hi = q$A_hi), "optical_models_and_calibration")
 
 ## Explaining the bias and correcting it
 ADD <- c(M2 = "Particle size", M3 = "Composition", M4 = "Size and composition"); u <- src("uk_models"); w <- src("us_models")
@@ -138,6 +153,9 @@ out(rbind(
   st("model_transfer", "Physical model moved between stations", "current", c("transfer", "pairs"), "Exploratory"),
   st("small_particles", "Response to small particles", "current", c("midpoint", "recovery"), "Exploratory"),
   st("small_particles_by_place", "Response to small particles at each location", "current", "by_place", "Exploratory"),
+  st("small_particles_by_humidity", "Response to small particles in dry and humid air", "current", "dry", "Exploratory"),
+  st("small_particles_supported_errors", "Simulations with diameter errors supported for each instrument", "current", c("errors_all", "errors_one"), "Exploratory"),
+  st("optical_models_and_calibration", "Better optical models and calibration error", "current", "optics", "Exploratory"),
   st("explain_and_correct", "Explaining the error and correcting it", "current", c("uk_models", "us_models", "us_intervals"), "UK comparisons exploratory"),
   st("manchester_all_days", "Correcting the error at Manchester on all its days", "current", "man_all", "Exploratory"),
   st("corrections_elsewhere", "Corrections used at other places", "current", c("us_sites", "uk_swap", "us_to_uk"), "UK comparisons exploratory"),

@@ -1,0 +1,31 @@
+"site","measure","model","value","change","lo","hi"
+"London","readings_explained","no additional attenuation",0.94157,0.010987,0.0065982,0.016877
+"London","readings_explained","growth",0.93856,0.007979,0.0052791,0.012036
+"London","readings_explained","growth, no additional attenuation",0.94475,0.01417,0.0087099,0.021558
+"London","readings_explained","estimated attenuation, with growth",0.94481,0.014223,0.00899,0.02142
+"London","readings_explained","estimated attenuation, sizes as reported",0.94157,0.010987,0.0063748,0.016837
+"London","calibration_error","no additional attenuation",1.6134,0.00039241,-0.0080112,0.0071743
+"London","calibration_error","growth",1.6137,0.0006804,-0.022894,0.011891
+"London","calibration_error","growth, no additional attenuation",1.6148,0.0018353,-0.021612,0.014203
+"London","calibration_error","estimated attenuation, with growth",1.6147,0.0016932,-0.022992,0.014288
+"London","calibration_error","estimated attenuation, sizes as reported",1.6134,0.00039241,-0.0085137,0.007172
+"Manchester","readings_explained","no additional attenuation",0.54536,0.012892,0.00063389,0.027891
+"Manchester","readings_explained","growth",0.54604,0.01357,0.0072519,0.02128
+"Manchester","readings_explained","growth, no additional attenuation",0.55045,0.017983,0.0024753,0.036599
+"Manchester","readings_explained","estimated attenuation, with growth",0.54844,0.015972,0.0047209,0.035241
+"Manchester","readings_explained","estimated attenuation, sizes as reported",0.54278,0.010314,0.0013021,0.027072
+"Manchester","calibration_error","no additional attenuation",1.484,0.010828,-0.010596,0.042617
+"Manchester","calibration_error","growth",1.484,0.010822,-0.012754,0.040522
+"Manchester","calibration_error","growth, no additional attenuation",1.4858,0.012652,-0.025605,0.063059
+"Manchester","calibration_error","estimated attenuation, with growth",1.487,0.013866,-0.02538,0.062612
+"Manchester","calibration_error","estimated attenuation, sizes as reported",1.4846,0.011431,-0.011657,0.044264
+"Three US stations","readings_explained","no additional attenuation",0.88647,0.01868,0.0091659,0.032429
+"Three US stations","readings_explained","growth",0.88172,0.013934,0.0092321,0.022104
+"Three US stations","readings_explained","growth, no additional attenuation",0.89076,0.02297,0.01111,0.039496
+"Three US stations","readings_explained","estimated attenuation, with growth",0.89118,0.023392,0.012221,0.038621
+"Three US stations","readings_explained","estimated attenuation, sizes as reported",0.88674,0.018951,0.0091909,0.03146
+"Three US stations","calibration_error","no additional attenuation",1.229,0.0049662,-0.0080569,0.014735
+"Three US stations","calibration_error","growth",1.2194,-0.0045739,-0.020529,0.0043474
+"Three US stations","calibration_error","growth, no additional attenuation",1.2236,-0.00036314,-0.025042,0.013476
+"Three US stations","calibration_error","estimated attenuation, with growth",1.2241,5.2735e-05,-0.025366,0.013719
+"Three US stations","calibration_error","estimated attenuation, sizes as reported",1.2287,0.0047373,-0.008903,0.014233
