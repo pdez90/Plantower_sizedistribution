@@ -1,0 +1,19 @@
+"site","days","added","question","without","with","change","lo","hi"
+"Three US stations",533,"Particle size","explain",0.33042,0.40854,0.078114,0.022593,0.14232
+"Three US stations",533,"Composition","explain",0.33042,0.42442,0.093994,0.012394,0.17174
+"Three US stations",533,"Size and composition","explain",0.33042,0.45819,0.12776,0.032746,0.21187
+"Manchester",441,"Particle size","explain",0.26762,0.25773,-0.0098921,-0.035104,0.005671
+"Manchester",441,"Composition","explain",0.26762,0.47934,0.21172,0.13476,0.30495
+"Manchester",441,"Size and composition","explain",0.26762,0.48744,0.21982,0.12668,0.31661
+"London",417,"Particle size","explain",0.31014,0.37199,0.061851,-0.006515,0.13687
+"London",417,"Composition","explain",0.31014,0.36846,0.058315,-0.043297,0.14732
+"London",417,"Size and composition","explain",0.31014,0.39695,0.086808,-0.022184,0.1782
+"Three US stations",533,"Particle size","correct",1.2279,1.2343,0.0064413,-0.033087,0.067864
+"Three US stations",533,"Composition","correct",1.2279,1.2383,0.010378,-0.039483,0.099991
+"Three US stations",533,"Size and composition","correct",1.2279,1.2679,0.040055,-0.028293,0.16475
+"Manchester",441,"Particle size","correct",1.4691,1.4732,0.0040385,-0.074038,0.063438
+"Manchester",441,"Composition","correct",1.4691,1.415,-0.054167,-0.13989,0.023839
+"Manchester",441,"Size and composition","correct",1.4691,1.3483,-0.12078,-0.23406,-0.009657
+"London",417,"Particle size","correct",1.5973,1.613,0.015726,-0.017552,0.070665
+"London",417,"Composition","correct",1.5973,1.6373,0.04003,-0.05949,0.18087
+"London",417,"Size and composition","correct",1.5973,1.6601,0.062784,-0.039163,0.23417

@@ -1,0 +1,9 @@
+"site","days","change_made","error_before","error_after","change","lo","hi"
+"London",416,"US EPA correction, faulty humidity removed",1.982,1.6509,-0.33105,-0.49724,-0.18077
+"London",416,"Local correction, faulty humidity removed",1.6431,1.5972,-0.045867,-0.12696,0.022173
+"London, June to December 2021",156,"US EPA correction, faulty humidity removed",2.4365,1.51,-0.92644,-1.2271,-0.60115
+"London, June to December 2021",156,"Local correction, faulty humidity removed",1.3208,1.2741,-0.046723,-0.20516,0.06876
+"Manchester",441,"US EPA correction, faulty humidity removed",1.7475,1.7529,0.0054053,-0.0026542,0.014492
+"Manchester",441,"Local correction, faulty humidity removed",1.4739,1.4691,-0.0047364,-0.01315,0.0034171
+"London",417,"Local correction, particle data added",1.5973,1.6601,0.062784,-0.039163,0.23417
+"Manchester",441,"Local correction, particle data added",1.4691,1.3483,-0.12078,-0.23406,-0.009657

@@ -1,0 +1,11 @@
+"site_left_out","pairs","first","second","difference","lo","hi","pairs_lower"
+"none",30,"fig5_weather","fig5",0.063517,0.045242,0.1027,9
+"none",30,"growth","fig5_weather",-0.095713,-0.13315,-0.078659,27
+"none",30,"growth","fig5",-0.032197,-0.04247,-0.023502,29
+"none",30,"volume_weather","volume",0.048657,0.00912,0.1201,12
+"none",30,"growth_weather","growth",0.077693,0.060354,0.11178,5
+"London",20,"fig5_weather","fig5",0.018083,-0.00082564,0.067322,7
+"London",20,"growth","fig5_weather",-0.055165,-0.10243,-0.038748,18
+"London",20,"growth","fig5",-0.037082,-0.049359,-0.026572,20
+"London",20,"volume_weather","volume",0.034489,-0.011205,0.11752,11
+"London",20,"growth_weather","growth",0.040819,0.023329,0.083727,4
