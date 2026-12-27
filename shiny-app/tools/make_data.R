@@ -16,6 +16,7 @@ SRC <- list(                                                  # the path in the 
   transfer   = c("common_model/common_transfer.csv", "manuscript/common_model_evaluation/common_transfer.csv"),
   pairs      = c("common_model/common_transfer_pairs.csv", "manuscript/common_model_evaluation/common_transfer_pairs.csv"),
   midpoint   = c("small_particle_response/results/pooled_midpoint.csv", "small-particle-response/results/pooled_midpoint.csv"),
+  by_place   = c("small_particle_response/results/midpoint_ranges.csv", "small-particle-response/results/midpoint_ranges.csv"),
   recovery   = c("small_particle_response/results/recovery_test_all_places.csv", "small-particle-response/results/recovery_test_all_places.csv"),
   uk_models  = c("london/london_composition_models.csv", "european-sites/london/london_composition_models.csv"),
   uk_swap    = c("london/london_transfer.csv", "european-sites/london/london_transfer.csv"),
@@ -23,10 +24,11 @@ SRC <- list(                                                  # the path in the 
   humidity   = c("london/humidity_quality.csv", "european-sites/london/humidity_quality.csv"),
   us_intervals = c("aim1_composition/output/nested_refitted_intervals.csv", "manuscript/humidity_correction/nested_refitted_intervals.csv"),
   us_models  = "aim1_composition/output/fu_C_paired_intervals.csv",
+  man_all    = c("manchester/manchester_calibration_refitted.csv", "manuscript/restructured_draft_v5_3_1/source/manchester_calibration_refitted.csv"),
   us_sites   = "aim1_composition/output/transfer_scores.csv")
 find_file <- function(k) { f <- as.vector(t(outer(ROOTS, SRC[[k]], file.path))); f <- f[file.exists(f)]; if (!length(f)) stop("No result file for ", k, ": ", paste(SRC[[k]], collapse = " or ")); f[1] }
 src <- function(k) read.csv(find_file(k), check.names = FALSE)
-out <- function(d, name) { num <- vapply(d, is.numeric, TRUE); d[num] <- lapply(d[num], signif, 5); write.csv(d, file.path("data", paste0(name, ".csv")), row.names = FALSE); invisible(d) }
+out <- function(d, name) { num <- vapply(d, is.numeric, TRUE); d[num] <- lapply(d[num], signif, 10); write.csv(d, file.path("data", paste0(name, ".csv")), row.names = FALSE); invisible(d) }
 
 NAMES <- c(Rubidoux = "Rubidoux", LookRock = "Look Rock", SouthDeKalb = "South DeKalb", QueensCollege = "Queens College", Lawrenceville = "Lawrenceville",
            LaCasa = "Denver La Casa", TableMountain = "Table Mountain", Manchester = "Manchester", London = "London")
@@ -35,10 +37,17 @@ PLACE <- c(Rubidoux = "Riverside area, California", LookRock = "Great Smoky Moun
 USED <- c(Rubidoux = "sizes composition reference", LookRock = "sizes composition reference", SouthDeKalb = "sizes composition reference", QueensCollege = "composition reference", Lawrenceville = "composition reference",
           LaCasa = "sizes reference", TableMountain = "sizes", Manchester = "sizes composition reference", London = "sizes composition reference")
 
+ROLE <- c(US3 = "This is one of the three US stations where we compared explaining and correcting the PurpleAir error. We also used its particle sizes to test the physical model.",
+          US2 = "We used this station to test how well calibration equations work in new places. We did not use particle sizes from it.",
+          LaCasa = "We used the particle sizes measured here to test the physical model. We did not use composition data from this station.",
+          TableMountain = "We used published particle sizes from this station as an additional check of the physical model. There was no reference monitor.",
+          UK = "We used this station to test the physical model, to compare explaining and correcting the PurpleAir error, and to test calibration equations from other places.")
+role_of <- function(k) ROLE[ifelse(k %in% c("Rubidoux", "LookRock", "SouthDeKalb"), "US3", ifelse(k %in% c("QueensCollege", "Lawrenceville"), "US2", ifelse(k %in% names(ROLE), k, "UK")))]
+
 ## Where we measured
 s <- src("sites"); s <- s[s$site %in% names(NAMES), ]
 r <- src("ratio"); m <- src("mix"); i <- match(s$site, r$site); j <- match(s$site, m$site)
-out(data.frame(site = NAMES[s$site], place = PLACE[s$site], country = s$country, lon = round(s$lon, 2), lat = round(s$lat, 2), used = USED[s$site], days = r$n[i], ratio_q05 = r$q05[i], ratio_q25 = r$q25[i],
+out(data.frame(site = NAMES[s$site], place = PLACE[s$site], country = s$country, lon = round(s$lon, 2), lat = round(s$lat, 2), used = USED[s$site], role = role_of(s$site), days = r$n[i], ratio_q05 = r$q05[i], ratio_q25 = r$q25[i],
   ratio_median = r$q50[i], ratio_q75 = r$q75[i], ratio_q95 = r$q95[i], share_of_days_reading_low = r$low[i], organics = m$Organics[j], sulfate = m$Sulfate[j], nitrate = m$Nitrate[j]), "sites")
 z <- src("sizes"); out(data.frame(site = NAMES[z$site], diameter_um = z$d, volume_share = z$med, q25 = z$lo, q75 = z$hi, days = z$n), "typical_sizes")
 uk <- src("uk_outline"); uk$country <- "UK"
@@ -68,8 +77,8 @@ out(data.frame(diameter_um = D, light_per_volume = per_volume, with_loss = per_v
 ## Testing the model at six sites
 SITE6 <- c("Manchester, to Aug 2020" = "Manchester, 2019-20", "Manchester, Sep 2020 to 23 Aug 2021" = "Manchester, 2020-21", "Manchester, from 24 Aug 2021" = "Manchester, 2021-22")
 nm <- function(x) ifelse(x %in% names(SITE6), SITE6[x], x)
-MOD <- c("Weather only" = "Weather only", "Total volume" = "Amount of particles", "Figure 5 model" = "Sensor model", "No attenuation" = "Model without small-particle loss",
-         "No attenuation, water at laser RH" = "No small-particle loss, with water uptake", "Figure 5 with water at laser RH" = "Sensor model, with water uptake")
+MOD <- c("Weather only" = "Weather only", "Total volume" = "Total particle volume", "Figure 5 model" = "Physical model", "No attenuation" = "Physical model without additional attenuation",
+         "No attenuation, water at laser RH" = "Physical model with particle growth and no additional attenuation", "Figure 5 with water at laser RH" = "Physical model with particle growth")
 l <- src("local"); l <- l[l$model %in% names(MOD), ]
 out(data.frame(site = nm(l$site), days = l$days, months = l$months, predictor = MOD[l$model], explained = l$R2, error = l$RMSE, error_vs_amount = l$vs_volume, lo = l$vv_lo, hi = l$vv_hi, error_vs_model = l$vs_figure5, model_lo = l$vf_lo, model_hi = l$vf_hi), "model_local")
 t6 <- src("transfer"); later <- names(SITE6)[2:3]
@@ -77,9 +86,11 @@ t6 <- t6[t6$model %in% names(MOD) & t6$train != "All other sites" & !t6$train %i
 t6$train <- nm(t6$train); t6$test <- nm(t6$test); t6$train[grepl("Manchester", t6$train)] <- "Manchester"; t6$test[grepl("Manchester", t6$test)] <- "Manchester"
 out(data.frame(fitted_at = t6$train, used_at = t6$test, weather_terms = as.logical(t6$weather), predictor = MOD[t6$model], error_unchanged = t6$RMSE, error_offset_removed = t6$RMSE_shape,
   error_fitted_locally = t6$RMSE_local, vs_amount = t6$shape_vs_volume, vs_lo = t6$sv_lo, vs_hi = t6$sv_hi), "model_transfer")
-p <- src("pairs"); out(p[p$site_left_out %in% c("none", "London"), c("site_left_out", "pairs", "first", "second", "difference", "lo", "hi", "pairs_lower")], "model_transfer_differences")
+p <- src("pairs"); out(p[p$site_left_out %in% names(NAMES) | p$site_left_out == "none" | grepl("Manchester|Casa|Rock|DeKalb", p$site_left_out), c("site_left_out", "pairs", "first", "second", "difference", "lo", "hi", "pairs_lower")], "model_transfer_differences")
 q <- src("midpoint"); q <- q[q$version == "main" & q$model == 1, ]
 out(data.frame(growth = q$growth, midpoint_um = q$D50, relative_error = q$relative_RMSE, lo = q$lo, hi = q$hi, best = q$best, lowest = q$lowest, highest = q$highest), "small_particles")
+z <- src("by_place"); z <- z[z$version == "main" & z$model == 1 & z$growth, ]                                              # midpoint at each place, with particle growth
+out(data.frame(site = nm(z$site), days = z$days, best = z$best, lowest = z$lowest, highest = z$highest), "small_particles_by_place")
 q <- src("recovery"); names(q) <- gsub("[.]", "_", names(q)); out(q[q$true_midpoint == .25, ], "small_particles_simulation")
 
 ## Explaining the bias and correcting it
@@ -97,10 +108,13 @@ e <- data.frame(site = iv$site, days = iv$days, added = ADD[iv$model], question 
 if (any(abs(e$with - e$without - e$change) > 5e-4)) stop("The interval table does not match the result files. Rerun the script that makes it.")
 out(e[order(e$question != "explain", match(e$site, c("Three US stations", "Manchester", "London"))), ], "explain_and_correct")
 
+q <- src("man_all"); q <- q[grepl("(main)", q$version, fixed = TRUE) & q$measure == "MAE_calibration", ]; z <- q[q$model == "M4", ]                     # Manchester on all its days, with outdoor weather
+out(data.frame(days = z$days, without = q$value[q$model == "M1"], with = z$value, change = z$change_from_M1, lo = z$change_lo, hi = z$change_hi), "manchester_all_days")
+
 ## Corrections used at other places
-f <- src("us_sites"); f <- f[f$set == "Main", ]; lab <- c("Uncorrected" = "No correction", "EPA correction" = "US EPA correction", "+ humidity, temp." = "Correction from other places", "+ core composition" = "Same, with composition")
+f <- src("us_sites"); f <- f[f$set == "Main", ]; lab <- c("Uncorrected" = "No correction", "EPA correction" = "US EPA correction", "+ humidity, temp." = "Calibration from other stations", "+ core composition" = "Same, with composition")
 f <- f[f$model %in% names(lab), ]
-one <- function(d, case, to, from) { x <- d[d$case == case, ]; g <- x[x$model == "M1", ]; data.frame(used_at = to, fitted_at = from, days = g$test_days, method = c(lab[["Uncorrected"]], if (!is.null(g$MAE_EPA)) lab[["EPA correction"]], lab[["+ humidity, temp."]], lab[["+ core composition"]], "Correction fitted locally"),
+one <- function(d, case, to, from) { x <- d[d$case == case, ]; g <- x[x$model == "M1", ]; data.frame(used_at = to, fitted_at = from, days = g$test_days, method = c(lab[["Uncorrected"]], if (!is.null(g$MAE_EPA)) lab[["EPA correction"]], lab[["+ humidity, temp."]], lab[["+ core composition"]], "Calibration fitted locally"),
   error = c(g$MAE_uncorrected, g$MAE_EPA, g$MAE, x$MAE[x$model == "M3"], g$MAE_local_M1)) }
 v <- src("us_to_uk"); y <- src("uk_swap"); US3 <- "Three US stations"
 cr <- rbind(data.frame(used_at = NAMES[f$site], fitted_at = "The other four US stations", days = f$n, method = lab[f$model], error = f$MAE),
@@ -109,23 +123,24 @@ cr <- rbind(data.frame(used_at = NAMES[f$site], fitted_at = "The other four US s
   one(v, "ASCENT without Rubidoux to Manchester", "Manchester", "US stations without Rubidoux"), one(v, "ASCENT without LookRock to Manchester", "Manchester", "US stations without Look Rock"))
 out(cr, "corrections_elsewhere")
 h <- src("humidity"); h <- h[(h$with == "EPA_checked" & h$against == "EPA_original") | (h$with == "M1_checked" & h$against == "M1_original"), ]
-h <- data.frame(site = h$site, days = h$days, change_made = c(EPA_checked = "US EPA correction, faulty humidity removed", M1_checked = "Local correction, faulty humidity removed")[h$with],
+h <- data.frame(site = h$site, days = h$days, change_made = c(EPA_checked = "US EPA correction", M1_checked = "Calibration fitted locally")[h$with],
   error_before = h$MAE_against, error_after = h$MAE_with, change = h$change, lo = h$lo, hi = h$hi)
-b <- e[e$question == "correct" & e$added == "Size and composition" & e$site != "Three US stations", ]                      # for comparison: the gain from particle data
-out(rbind(h, data.frame(site = b$site, days = b$days, change_made = "Local correction, particle data added", error_before = b$without, error_after = b$with, change = b$change, lo = b$lo, hi = b$hi)), "humidity_sensors")
+out(h, "humidity_sensors")
 
-## State of each table, shown on the site. "may change" puts a mark beside every figure that uses it.
+## State of each table, shown on the site: "current", or "preliminary" for results under review, with the reason as the note. "preliminary" puts a mark beside every figure that uses the table.
 now <- function(k) format(as.Date(max(file.mtime(vapply(k, find_file, "")))), "%Y-%m-%d")
 st <- function(table, about, state, k, note = "") data.frame(table, about, state, results_from = if (is.null(k)) "" else now(k), note)
 out(rbind(
   st("sites", "Measuring stations, daily PurpleAir/reference ratio and composition", "current", c("ratio", "mix")),
   st("typical_sizes", "Typical particle sizes at five stations", "current", "sizes"),
   st("response_curve", "Modeled response of the sensor to particles of one size", "current", NULL, "Calculated from published values"),
-  st("model_local", "Test of the sensor model at six sites", "current", "local", "Exploratory"),
-  st("model_transfer", "Sensor model moved between sites", "current", c("transfer", "pairs"), "Exploratory"),
-  st("small_particles", "Response to small particles", "may change", c("midpoint", "recovery"), "Exploratory; under review"),
-  st("explain_and_correct", "Explaining the error and correcting it", "may change", c("uk_models", "us_models", "us_intervals"), "The recalculated US tables are still being checked"),
-  st("corrections_elsewhere", "Corrections used at other places", "may change", c("us_sites", "uk_swap", "us_to_uk"), "The recalculated US tables are still being checked"),
+  st("model_local", "Test of the physical model at six stations", "current", "local", "Exploratory"),
+  st("model_transfer", "Physical model moved between stations", "current", c("transfer", "pairs"), "Exploratory"),
+  st("small_particles", "Response to small particles", "current", c("midpoint", "recovery"), "Exploratory"),
+  st("small_particles_by_place", "Response to small particles at each location", "current", "by_place", "Exploratory"),
+  st("explain_and_correct", "Explaining the error and correcting it", "current", c("uk_models", "us_models", "us_intervals"), "UK comparisons exploratory"),
+  st("manchester_all_days", "Correcting the error at Manchester on all its days", "current", "man_all", "Exploratory"),
+  st("corrections_elsewhere", "Corrections used at other places", "current", c("us_sites", "uk_swap", "us_to_uk"), "UK comparisons exploratory"),
   st("humidity_sensors", "Effect of faulty humidity sensors", "current", "humidity", "Severe fault at one site")), "status")
 for (f in list.files("data", "csv$", full.names = TRUE)) { d <- read.csv(f, check.names = FALSE); bad <- grep("^(day|date|time|hour|month|sensor|monitor)$", names(d), value = TRUE)
   if (length(bad)) stop(f, " has a column that may hold daily or monitor data: ", bad); if (nrow(d) > 1000 && basename(f) != "outlines.csv") stop(f, " is longer than a summary table") }

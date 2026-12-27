@@ -1,9 +1,7 @@
 "site","days","change_made","error_before","error_after","change","lo","hi"
-"London",416,"US EPA correction, faulty humidity removed",1.982,1.6509,-0.33105,-0.49724,-0.18077
-"London",416,"Local correction, faulty humidity removed",1.6431,1.5972,-0.045867,-0.12696,0.022173
-"London, June to December 2021",156,"US EPA correction, faulty humidity removed",2.4365,1.51,-0.92644,-1.2271,-0.60115
-"London, June to December 2021",156,"Local correction, faulty humidity removed",1.3208,1.2741,-0.046723,-0.20516,0.06876
-"Manchester",441,"US EPA correction, faulty humidity removed",1.7475,1.7529,0.0054053,-0.0026542,0.014492
-"Manchester",441,"Local correction, faulty humidity removed",1.4739,1.4691,-0.0047364,-0.01315,0.0034171
-"London",417,"Local correction, particle data added",1.5973,1.6601,0.062784,-0.039163,0.23417
-"Manchester",441,"Local correction, particle data added",1.4691,1.3483,-0.12078,-0.23406,-0.009657
+"London",416,"US EPA correction",1.981973333,1.650918445,-0.3310548875,-0.4972375461,-0.180767811
+"London",416,"Calibration fitted locally",1.64309548,1.597228793,-0.04586668667,-0.1269586843,0.02217320112
+"London, June to December 2021",156,"US EPA correction",2.436454527,1.510010716,-0.9264438108,-1.227134775,-0.6011491796
+"London, June to December 2021",156,"Calibration fitted locally",1.320843804,1.274121219,-0.04672258491,-0.2051562617,0.0687600242
+"Manchester",441,"US EPA correction",1.747469191,1.752874527,0.00540533545,-0.002654211464,0.01449187305
+"Manchester",441,"Calibration fitted locally",1.473861182,1.469124751,-0.004736430711,-0.0131501429,0.003417128241

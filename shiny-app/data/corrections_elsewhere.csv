@@ -1,59 +1,59 @@
 "used_at","fitted_at","days","method","error"
-"Lawrenceville","The other four US stations",274,"No correction",5.8698
-"Look Rock","The other four US stations",231,"No correction",3.2461
-"Queens College","The other four US stations",111,"No correction",4.076
-"Rubidoux","The other four US stations",217,"No correction",7.5367
-"South DeKalb","The other four US stations",343,"No correction",5.3961
-"Lawrenceville","The other four US stations",274,"US EPA correction",0.92242
-"Look Rock","The other four US stations",231,"US EPA correction",2.6141
-"Queens College","The other four US stations",111,"US EPA correction",1.142
-"Rubidoux","The other four US stations",217,"US EPA correction",2.0837
-"South DeKalb","The other four US stations",343,"US EPA correction",0.96152
-"Lawrenceville","The other four US stations",274,"Correction from other places",1.7045
-"Look Rock","The other four US stations",231,"Correction from other places",1.8153
-"Queens College","The other four US stations",111,"Correction from other places",1.0672
-"Rubidoux","The other four US stations",217,"Correction from other places",3.5735
-"South DeKalb","The other four US stations",343,"Correction from other places",1.1257
-"Lawrenceville","The other four US stations",274,"Same, with composition",1.7195
-"Look Rock","The other four US stations",231,"Same, with composition",1.8255
-"Queens College","The other four US stations",111,"Same, with composition",1.1846
-"Rubidoux","The other four US stations",217,"Same, with composition",4.7578
-"South DeKalb","The other four US stations",343,"Same, with composition",1.2312
-"London","Manchester",417,"No correction",6.2411
-"London","Manchester",417,"Correction from other places",1.6861
-"London","Manchester",417,"Same, with composition",1.8181
-"London","Manchester",417,"Correction fitted locally",1.5973
-"Manchester","London",441,"No correction",4.9948
-"Manchester","London",441,"Correction from other places",1.3906
-"Manchester","London",441,"Same, with composition",1.399
-"Manchester","London",441,"Correction fitted locally",1.4691
-"London","Three US stations",417,"No correction",6.2411
-"London","Three US stations",417,"US EPA correction",1.653
-"London","Three US stations",417,"Correction from other places",1.7295
-"London","Three US stations",417,"Same, with composition",1.7299
-"London","Three US stations",417,"Correction fitted locally",1.5973
-"Manchester","Three US stations",441,"No correction",4.9948
-"Manchester","Three US stations",441,"US EPA correction",1.7529
-"Manchester","Three US stations",441,"Correction from other places",1.5574
-"Manchester","Three US stations",441,"Same, with composition",1.5522
-"Manchester","Three US stations",441,"Correction fitted locally",1.4691
-"London","US stations without Rubidoux",417,"No correction",6.2411
-"London","US stations without Rubidoux",417,"US EPA correction",1.653
-"London","US stations without Rubidoux",417,"Correction from other places",2.2202
-"London","US stations without Rubidoux",417,"Same, with composition",2.6243
-"London","US stations without Rubidoux",417,"Correction fitted locally",1.5973
-"London","US stations without Look Rock",417,"No correction",6.2411
-"London","US stations without Look Rock",417,"US EPA correction",1.653
-"London","US stations without Look Rock",417,"Correction from other places",1.338
-"London","US stations without Look Rock",417,"Same, with composition",1.3399
-"London","US stations without Look Rock",417,"Correction fitted locally",1.5973
-"Manchester","US stations without Rubidoux",441,"No correction",4.9948
-"Manchester","US stations without Rubidoux",441,"US EPA correction",1.7529
-"Manchester","US stations without Rubidoux",441,"Correction from other places",1.9684
-"Manchester","US stations without Rubidoux",441,"Same, with composition",2.246
-"Manchester","US stations without Rubidoux",441,"Correction fitted locally",1.4691
-"Manchester","US stations without Look Rock",441,"No correction",4.9948
-"Manchester","US stations without Look Rock",441,"US EPA correction",1.7529
-"Manchester","US stations without Look Rock",441,"Correction from other places",1.4232
-"Manchester","US stations without Look Rock",441,"Same, with composition",1.4216
-"Manchester","US stations without Look Rock",441,"Correction fitted locally",1.4691
+"Lawrenceville","The other four US stations",274,"No correction",5.869831063
+"Look Rock","The other four US stations",231,"No correction",3.2461104
+"Queens College","The other four US stations",111,"No correction",4.076014515
+"Rubidoux","The other four US stations",217,"No correction",7.536693415
+"South DeKalb","The other four US stations",343,"No correction",5.396091378
+"Lawrenceville","The other four US stations",274,"US EPA correction",0.9224151557
+"Look Rock","The other four US stations",231,"US EPA correction",2.614059292
+"Queens College","The other four US stations",111,"US EPA correction",1.142017658
+"Rubidoux","The other four US stations",217,"US EPA correction",2.083650096
+"South DeKalb","The other four US stations",343,"US EPA correction",0.9615225745
+"Lawrenceville","The other four US stations",274,"Calibration from other stations",1.704483467
+"Look Rock","The other four US stations",231,"Calibration from other stations",1.815300135
+"Queens College","The other four US stations",111,"Calibration from other stations",1.067215616
+"Rubidoux","The other four US stations",217,"Calibration from other stations",3.573524548
+"South DeKalb","The other four US stations",343,"Calibration from other stations",1.125703754
+"Lawrenceville","The other four US stations",274,"Same, with composition",1.719518039
+"Look Rock","The other four US stations",231,"Same, with composition",1.825457853
+"Queens College","The other four US stations",111,"Same, with composition",1.184556611
+"Rubidoux","The other four US stations",217,"Same, with composition",4.757788372
+"South DeKalb","The other four US stations",343,"Same, with composition",1.231227111
+"London","Manchester",417,"No correction",6.241110766
+"London","Manchester",417,"Calibration from other stations",1.686144726
+"London","Manchester",417,"Same, with composition",1.8180576
+"London","Manchester",417,"Calibration fitted locally",1.597273287
+"Manchester","London",441,"No correction",4.994775805
+"Manchester","London",441,"Calibration from other stations",1.390563936
+"Manchester","London",441,"Same, with composition",1.399047324
+"Manchester","London",441,"Calibration fitted locally",1.469124751
+"London","Three US stations",417,"No correction",6.241110766
+"London","Three US stations",417,"US EPA correction",1.652993954
+"London","Three US stations",417,"Calibration from other stations",1.7295393
+"London","Three US stations",417,"Same, with composition",1.729906415
+"London","Three US stations",417,"Calibration fitted locally",1.597273287
+"Manchester","Three US stations",441,"No correction",4.994775805
+"Manchester","Three US stations",441,"US EPA correction",1.752874527
+"Manchester","Three US stations",441,"Calibration from other stations",1.557409958
+"Manchester","Three US stations",441,"Same, with composition",1.552244291
+"Manchester","Three US stations",441,"Calibration fitted locally",1.469124751
+"London","US stations without Rubidoux",417,"No correction",6.241110766
+"London","US stations without Rubidoux",417,"US EPA correction",1.652993954
+"London","US stations without Rubidoux",417,"Calibration from other stations",2.220169991
+"London","US stations without Rubidoux",417,"Same, with composition",2.624291985
+"London","US stations without Rubidoux",417,"Calibration fitted locally",1.597273287
+"London","US stations without Look Rock",417,"No correction",6.241110766
+"London","US stations without Look Rock",417,"US EPA correction",1.652993954
+"London","US stations without Look Rock",417,"Calibration from other stations",1.338021934
+"London","US stations without Look Rock",417,"Same, with composition",1.33992721
+"London","US stations without Look Rock",417,"Calibration fitted locally",1.597273287
+"Manchester","US stations without Rubidoux",441,"No correction",4.994775805
+"Manchester","US stations without Rubidoux",441,"US EPA correction",1.752874527
+"Manchester","US stations without Rubidoux",441,"Calibration from other stations",1.96841967
+"Manchester","US stations without Rubidoux",441,"Same, with composition",2.245950496
+"Manchester","US stations without Rubidoux",441,"Calibration fitted locally",1.469124751
+"Manchester","US stations without Look Rock",441,"No correction",4.994775805
+"Manchester","US stations without Look Rock",441,"US EPA correction",1.752874527
+"Manchester","US stations without Look Rock",441,"Calibration from other stations",1.423225821
+"Manchester","US stations without Look Rock",441,"Same, with composition",1.421561678
+"Manchester","US stations without Look Rock",441,"Calibration fitted locally",1.469124751

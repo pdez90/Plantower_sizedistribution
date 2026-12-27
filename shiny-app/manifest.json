@@ -1213,58 +1213,64 @@
   },
   "files": {
     "R/charts.R": {
-      "checksum": "dfa8c6369bc5e75b5f6b2ef58dd37674"
+      "checksum": "6a096b65bc7a80ae8dbd1241acd84300"
     },
     "R/helpers.R": {
-      "checksum": "7ed121e681edb26a4ded0e3018ddda8e"
+      "checksum": "a176c312925d371c61381dd4db7e1a0c"
     },
     "R/values.R": {
-      "checksum": "14d91731eb1ff97262636c5e8fd016a2"
+      "checksum": "0ba3092dddcb1faa4120dae239b1b01f"
     },
     "app.R": {
-      "checksum": "ee65df79bfbea2b305397097af627761"
+      "checksum": "604b03db624cde8cbdfa883afc6ae04d"
     },
     "data/corrections_elsewhere.csv": {
-      "checksum": "ba230b74993c8774689e7a9cdcae9e4e"
+      "checksum": "96bd9d0861380f456a47095d8b50f896"
     },
     "data/explain_and_correct.csv": {
-      "checksum": "8371387a3c571b0e8d2a054b2a0996de"
+      "checksum": "53dd6d680ffc229de1f6d0d05182f519"
     },
     "data/humidity_sensors.csv": {
-      "checksum": "f6a6c6bead07a4eb7ab1448296e1d1e1"
+      "checksum": "c86df9f582ce356d6d410c92b1fe091c"
+    },
+    "data/manchester_all_days.csv": {
+      "checksum": "a8c1fcfd60f49e914fc9bf381c44c979"
     },
     "data/model_local.csv": {
-      "checksum": "e788436c1fc5d2023572cf78cc2a9f2b"
+      "checksum": "50baba7c805c2d89897f96014d2cc55e"
     },
     "data/model_transfer.csv": {
-      "checksum": "7d513752fed169ef3c9671320076db2a"
+      "checksum": "8a6225c4aca7bb2b843775a52adf811c"
     },
     "data/model_transfer_differences.csv": {
-      "checksum": "9218b6cdf738af135d79271df1511f97"
+      "checksum": "7c1aec16c91639ff0d68bcaff83e5ca4"
     },
     "data/outlines.csv": {
       "checksum": "83b5477c28247f5245e13f80fc5de875"
     },
     "data/response_curve.csv": {
-      "checksum": "02c7bda2397bd028eda5456759971ee0"
+      "checksum": "96fb71ef9718ece0d1a7de9547e34f67"
     },
     "data/sites.csv": {
-      "checksum": "625af27170845637aced5cd0aea9f5fa"
+      "checksum": "43e99af678dd4ebee0c89426c0215e7e"
     },
     "data/small_particles.csv": {
-      "checksum": "43c22388ae4875105d317bf3b4b1a903"
+      "checksum": "2ce44a396d112c385a0281112be634bf"
+    },
+    "data/small_particles_by_place.csv": {
+      "checksum": "f6327423e553113a00985bce7a361c10"
     },
     "data/small_particles_simulation.csv": {
-      "checksum": "e6f0a66bde9657909b567b971f6d84fd"
+      "checksum": "0510134d8de3d69cf3ee60c658b58b66"
     },
     "data/status.csv": {
-      "checksum": "fa400d400d5ea4f8bb348633f6c3f1de"
+      "checksum": "199885fd6ce817400dcaa79adf865a88"
     },
     "data/typical_sizes.csv": {
-      "checksum": "daec0f2006190841567d41968441f427"
+      "checksum": "3fac7a90615ecc71319f0498e8b5e15d"
     },
     "www/style.css": {
-      "checksum": "bc9b92ef361a412614bedba94518f1e5"
+      "checksum": "6dad796eb61282cf47caef27df58729a"
     }
   },
   "users": null

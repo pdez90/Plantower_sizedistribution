@@ -4,7 +4,7 @@ An R Shiny app that explains how particle size and composition affect PurpleAir 
 
 Author: Dr Priyanka deSouza
 
-The results have not been peer reviewed, and some may still change. The code of the analyses is not here yet. It will be added to this repository.
+The results have not been peer reviewed, and several analyses are exploratory. The code of the analyses is not here yet. It will be added to this repository.
 
 ## Run it on your computer
 
@@ -36,7 +36,7 @@ Rscript tools/make_manifest.R
 
 The numbers in the text and charts follow the tables. Read the sentences around them again, because a changed result may need different words.
 
-`data/status.csv` lists each table as `current` or `may change`. Every chart that uses a table marked `may change` shows a badge. When a result is final, change its state in the last part of `tools/make_data.R` and run it again.
+`data/status.csv` lists each table as `current` or `preliminary`. Every chart that uses a table marked `preliminary` shows a "Preliminary results" badge, and the note in the same table says what is under review. The states are set in the last part of `tools/make_data.R`.
 
 The name and contact address under the title are `AUTHORS` and `CONTACT`, near the top of `app.R`.
 
@@ -51,4 +51,4 @@ The name and contact address under the title are `AUTHORS` and `CONTACT`, near t
 
 ## Licenses
 
-The code is under the MIT License of this repository. The data keep the terms of their providers, listed on the page "Data and methods" of the site.
+The code is under the MIT License of this repository. The data keep the terms of their providers, listed on the page "Methods, data and limitations" of the site.

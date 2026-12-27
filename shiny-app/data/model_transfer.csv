@@ -1,331 +1,331 @@
 "fitted_at","used_at","weather_terms","predictor","error_unchanged","error_offset_removed","error_fitted_locally","vs_amount","vs_lo","vs_hi"
-"London","Manchester",TRUE,"Weather only",0.8843,0.83945,0.89032,0.47834,0.38108,0.59367
-"London","Manchester",TRUE,"Amount of particles",0.62657,0.36111,0.29577,0,0,0
-"London","Manchester",TRUE,"Sensor model",0.72149,0.42199,0.25826,0.06088,0.016833,0.10703
-"London","Manchester",TRUE,"Model without small-particle loss",0.68726,0.38827,0.24687,0.027159,-0.0039076,0.060693
-"London","Manchester",TRUE,"Sensor model, with water uptake",0.71262,0.40223,0.23977,0.041125,-0.00010228,0.083724
-"London","Manchester",TRUE,"No small-particle loss, with water uptake",0.68116,0.37926,0.24207,0.018151,-0.01016,0.048862
-"Rubidoux","Manchester",TRUE,"Weather only",1.0217,0.91064,0.89032,0.62121,0.50208,0.73797
-"Rubidoux","Manchester",TRUE,"Amount of particles",1.3041,0.28942,0.29577,0,0,0
-"Rubidoux","Manchester",TRUE,"Sensor model",1.4214,0.26844,0.25826,-0.020984,-0.059071,0.023302
-"Rubidoux","Manchester",TRUE,"Model without small-particle loss",1.3705,0.25182,0.24687,-0.037603,-0.063852,-0.0077278
-"Rubidoux","Manchester",TRUE,"Sensor model, with water uptake",1.3994,0.24531,0.23977,-0.044113,-0.077529,-0.0084746
-"Rubidoux","Manchester",TRUE,"No small-particle loss, with water uptake",1.3625,0.24365,0.24207,-0.045776,-0.069259,-0.022948
-"Look Rock","Manchester",TRUE,"Weather only",0.8939,0.884,0.89032,0.469,0.32061,0.59856
-"Look Rock","Manchester",TRUE,"Amount of particles",1.3761,0.415,0.29577,0,0,0
-"Look Rock","Manchester",TRUE,"Sensor model",1.2116,0.33965,0.25826,-0.075356,-0.13855,-0.0066133
-"Look Rock","Manchester",TRUE,"Model without small-particle loss",1.3122,0.34316,0.24687,-0.071844,-0.11879,-0.027577
-"Look Rock","Manchester",TRUE,"Sensor model, with water uptake",1.282,0.319,0.23977,-0.096002,-0.15656,-0.0377
-"Look Rock","Manchester",TRUE,"No small-particle loss, with water uptake",1.3578,0.33911,0.24207,-0.075899,-0.11816,-0.038338
-"South DeKalb","Manchester",TRUE,"Weather only",0.95957,0.87929,0.89032,0.58723,0.47918,0.68603
-"South DeKalb","Manchester",TRUE,"Amount of particles",1.2493,0.29205,0.29577,0,0,0
-"South DeKalb","Manchester",TRUE,"Sensor model",1.2352,0.28201,0.25826,-0.010046,-0.05558,0.037094
-"South DeKalb","Manchester",TRUE,"Model without small-particle loss",1.283,0.26173,0.24687,-0.030329,-0.062687,0.0028526
-"South DeKalb","Manchester",TRUE,"Sensor model, with water uptake",1.2675,0.26391,0.23977,-0.028141,-0.071249,0.013786
-"South DeKalb","Manchester",TRUE,"No small-particle loss, with water uptake",1.2924,0.25767,0.24207,-0.034386,-0.063196,-0.0043991
-"Denver La Casa","Manchester",TRUE,"Weather only",1.1068,0.92036,0.89032,0.24337,-0.098296,0.62857
-"Denver La Casa","Manchester",TRUE,"Amount of particles",0.97411,0.67698,0.29577,0,0,0
-"Denver La Casa","Manchester",TRUE,"Sensor model",1.3623,0.49637,0.25826,-0.18061,-0.52713,-0.0015384
-"Denver La Casa","Manchester",TRUE,"Model without small-particle loss",1.2518,0.51575,0.24687,-0.16123,-0.45674,-0.032666
-"Denver La Casa","Manchester",TRUE,"Sensor model, with water uptake",1.2925,0.49673,0.23977,-0.18026,-0.53149,-0.026963
-"Denver La Casa","Manchester",TRUE,"No small-particle loss, with water uptake",1.1985,0.5307,0.24207,-0.14629,-0.43184,-0.033835
-"Manchester","London",TRUE,"Weather only",0.96108,0.88028,0.89505,0.56064,0.45523,0.68181
-"Manchester","London",TRUE,"Amount of particles",0.72659,0.31965,0.23788,0,0,0
-"Manchester","London",TRUE,"Sensor model",0.96262,0.4288,0.22598,0.10915,0.049256,0.17371
-"Manchester","London",TRUE,"Model without small-particle loss",0.87459,0.37479,0.20616,0.05514,0.015896,0.095272
-"Manchester","London",TRUE,"Sensor model, with water uptake",0.92096,0.39951,0.21007,0.079866,0.03161,0.13044
-"Manchester","London",TRUE,"No small-particle loss, with water uptake",0.85135,0.36038,0.19943,0.040731,0.0075293,0.073324
-"Rubidoux","London",TRUE,"Weather only",0.96844,0.93693,0.89505,0.61389,0.51147,0.7491
-"Rubidoux","London",TRUE,"Amount of particles",0.75446,0.32304,0.23788,0,0,0
-"Rubidoux","London",TRUE,"Sensor model",0.79052,0.34572,0.22598,0.022676,-0.020604,0.071848
-"Rubidoux","London",TRUE,"Model without small-particle loss",0.76474,0.32228,0.20616,-0.00076229,-0.032469,0.034588
-"Rubidoux","London",TRUE,"Sensor model, with water uptake",0.77252,0.33343,0.21007,0.010392,-0.028489,0.051897
-"Rubidoux","London",TRUE,"No small-particle loss, with water uptake",0.7589,0.31825,0.19943,-0.0047894,-0.033179,0.02389
-"Look Rock","London",TRUE,"Weather only",0.95551,0.87683,0.89505,0.5043,0.39223,0.61219
-"Look Rock","London",TRUE,"Amount of particles",0.61878,0.37253,0.23788,0,0,0
-"Look Rock","London",TRUE,"Sensor model",0.48249,0.37848,0.22598,0.0059429,-0.045411,0.056009
-"Look Rock","London",TRUE,"Model without small-particle loss",0.54127,0.36558,0.20616,-0.0069554,-0.047582,0.028237
-"Look Rock","London",TRUE,"Sensor model, with water uptake",0.51198,0.35878,0.21007,-0.013755,-0.064708,0.030658
-"Look Rock","London",TRUE,"No small-particle loss, with water uptake",0.56679,0.35345,0.19943,-0.019087,-0.058113,0.01357
-"South DeKalb","London",TRUE,"Weather only",0.89612,0.8924,0.89505,0.61601,0.52858,0.69811
-"South DeKalb","London",TRUE,"Amount of particles",0.68051,0.27639,0.23788,0,0,0
-"South DeKalb","London",TRUE,"Sensor model",0.55276,0.31596,0.22598,0.039566,0.0030191,0.073964
-"South DeKalb","London",TRUE,"Model without small-particle loss",0.60643,0.28698,0.20616,0.010591,-0.019087,0.036515
-"South DeKalb","London",TRUE,"Sensor model, with water uptake",0.58101,0.29854,0.21007,0.022152,-0.010736,0.050418
-"South DeKalb","London",TRUE,"No small-particle loss, with water uptake",0.62441,0.27744,0.19943,0.0010499,-0.025123,0.022265
-"Denver La Casa","London",TRUE,"Weather only",0.96693,0.88291,0.89505,0.14668,-0.24873,0.64148
-"Denver La Casa","London",TRUE,"Amount of particles",0.78866,0.73623,0.23788,0,0,0
-"Denver La Casa","London",TRUE,"Sensor model",0.59178,0.57306,0.22598,-0.16317,-0.52073,0.0418
-"Denver La Casa","London",TRUE,"Model without small-particle loss",0.5852,0.58088,0.20616,-0.15535,-0.45531,-0.0044473
-"Denver La Casa","London",TRUE,"Sensor model, with water uptake",0.56711,0.55833,0.21007,-0.1779,-0.54154,-0.0023023
-"Denver La Casa","London",TRUE,"No small-particle loss, with water uptake",0.58603,0.58567,0.19943,-0.15056,-0.44634,-0.01865
-"Manchester","Rubidoux",TRUE,"Weather only",1.4352,1.4325,0.7979,1.1263,0.49381,2.027
-"Manchester","Rubidoux",TRUE,"Amount of particles",1.2416,0.30617,0.22141,0,0,0
-"Manchester","Rubidoux",TRUE,"Sensor model",1.6076,0.25916,0.19994,-0.047011,-0.18733,0.058558
-"Manchester","Rubidoux",TRUE,"Model without small-particle loss",1.4492,0.25386,0.18071,-0.052309,-0.14431,0.01754
-"Manchester","Rubidoux",TRUE,"Sensor model, with water uptake",1.5534,0.23468,0.18743,-0.071486,-0.20506,0.023889
-"Manchester","Rubidoux",TRUE,"No small-particle loss, with water uptake",1.4205,0.24614,0.1752,-0.060028,-0.14419,-0.00044937
-"London","Rubidoux",TRUE,"Weather only",1.1776,1.1776,0.7979,0.70792,0.41437,1.0757
-"London","Rubidoux",TRUE,"Amount of particles",0.9625,0.46972,0.22141,0,0,0
-"London","Rubidoux",TRUE,"Sensor model",1.2688,0.73977,0.19994,0.27005,0.13506,0.42093
-"London","Rubidoux",TRUE,"Model without small-particle loss",1.1515,0.63267,0.18071,0.16294,0.068939,0.27091
-"London","Rubidoux",TRUE,"Sensor model, with water uptake",1.2261,0.69673,0.18743,0.227,0.10111,0.36107
-"London","Rubidoux",TRUE,"No small-particle loss, with water uptake",1.1213,0.6033,0.1752,0.13358,0.047117,0.22633
-"Look Rock","Rubidoux",TRUE,"Weather only",1.1242,0.77183,0.7979,0.37495,0.21982,0.5101
-"Look Rock","Rubidoux",TRUE,"Amount of particles",0.55051,0.39687,0.22141,0,0,0
-"Look Rock","Rubidoux",TRUE,"Sensor model",0.54371,0.3287,0.19994,-0.068167,-0.12699,0.0075455
-"Look Rock","Rubidoux",TRUE,"Model without small-particle loss",0.50982,0.33842,0.18071,-0.05845,-0.10351,-0.0080745
-"Look Rock","Rubidoux",TRUE,"Sensor model, with water uptake",0.55452,0.338,0.18743,-0.058876,-0.11891,0.015129
-"Look Rock","Rubidoux",TRUE,"No small-particle loss, with water uptake",0.51603,0.34304,0.1752,-0.053833,-0.096068,-0.0042053
-"South DeKalb","Rubidoux",TRUE,"Weather only",0.85911,0.76137,0.7979,0.48232,0.35908,0.63447
-"South DeKalb","Rubidoux",TRUE,"Amount of particles",0.29138,0.27905,0.22141,0,0,0
-"South DeKalb","Rubidoux",TRUE,"Sensor model",0.32412,0.23287,0.19994,-0.046183,-0.098392,0.014049
-"South DeKalb","Rubidoux",TRUE,"Model without small-particle loss",0.28583,0.23187,0.18071,-0.047187,-0.087838,-0.0047197
-"South DeKalb","Rubidoux",TRUE,"Sensor model, with water uptake",0.31324,0.24156,0.18743,-0.037497,-0.080705,0.018875
-"South DeKalb","Rubidoux",TRUE,"No small-particle loss, with water uptake",0.28276,0.24217,0.1752,-0.036881,-0.07163,0.00082248
-"Denver La Casa","Rubidoux",TRUE,"Weather only",0.80992,0.77879,0.7979,0.3206,0.14048,0.52603
-"Denver La Casa","Rubidoux",TRUE,"Amount of particles",0.76127,0.45818,0.22141,0,0,0
-"Denver La Casa","Rubidoux",TRUE,"Sensor model",0.65941,0.39849,0.19994,-0.059695,-0.21846,0.032005
-"Denver La Casa","Rubidoux",TRUE,"Model without small-particle loss",0.65236,0.39875,0.18071,-0.059436,-0.19351,0.0054445
-"Denver La Casa","Rubidoux",TRUE,"Sensor model, with water uptake",0.65465,0.38628,0.18743,-0.071906,-0.23724,0.0069706
-"Denver La Casa","Rubidoux",TRUE,"No small-particle loss, with water uptake",0.661,0.39721,0.1752,-0.060969,-0.19418,-0.00050137
-"Manchester","Look Rock",TRUE,"Weather only",1.181,1.1258,0.9136,0.55962,0.27007,0.99355
-"Manchester","Look Rock",TRUE,"Amount of particles",1.1118,0.56615,0.43679,0,0,0
-"Manchester","Look Rock",TRUE,"Sensor model",1.1489,0.57848,0.45114,0.012332,-0.048151,0.084242
-"Manchester","Look Rock",TRUE,"Model without small-particle loss",1.1583,0.55336,0.42168,-0.012788,-0.055972,0.031883
-"Manchester","Look Rock",TRUE,"Sensor model, with water uptake",1.166,0.53518,0.42311,-0.030968,-0.083216,0.025775
-"Manchester","Look Rock",TRUE,"No small-particle loss, with water uptake",1.1709,0.53299,0.40997,-0.033154,-0.070038,0.003956
-"London","Look Rock",TRUE,"Weather only",1.1549,0.98078,0.9136,0.41025,0.22929,0.62745
-"London","Look Rock",TRUE,"Amount of particles",0.8001,0.57053,0.43679,0,0,0
-"London","Look Rock",TRUE,"Sensor model",0.88433,0.71491,0.45114,0.14438,0.072637,0.23083
-"London","Look Rock",TRUE,"Model without small-particle loss",0.87049,0.65844,0.42168,0.087912,0.038098,0.14787
-"London","Look Rock",TRUE,"Sensor model, with water uptake",0.88016,0.67212,0.42311,0.10159,0.035257,0.1794
-"London","Look Rock",TRUE,"No small-particle loss, with water uptake",0.86986,0.63051,0.40997,0.059981,0.013221,0.11324
-"Rubidoux","Look Rock",TRUE,"Weather only",1.0854,0.95822,0.9136,0.38944,0.2799,0.61053
-"Rubidoux","Look Rock",TRUE,"Amount of particles",0.66093,0.56878,0.43679,0,0,0
-"Rubidoux","Look Rock",TRUE,"Sensor model",0.77994,0.60782,0.45114,0.039034,-0.022929,0.14834
-"Rubidoux","Look Rock",TRUE,"Model without small-particle loss",0.70155,0.58041,0.42168,0.011628,-0.034859,0.085221
-"Rubidoux","Look Rock",TRUE,"Sensor model, with water uptake",0.69579,0.55597,0.42311,-0.012811,-0.066156,0.072591
-"Rubidoux","Look Rock",TRUE,"No small-particle loss, with water uptake",0.65437,0.54951,0.40997,-0.019274,-0.059257,0.035443
-"South DeKalb","Look Rock",TRUE,"Weather only",1.0134,0.91453,0.9136,0.4359,0.33063,0.5451
-"South DeKalb","Look Rock",TRUE,"Amount of particles",0.51701,0.47863,0.43679,0,0,0
-"South DeKalb","Look Rock",TRUE,"Sensor model",0.50376,0.47085,0.45114,-0.0077861,-0.049262,0.030166
-"South DeKalb","Look Rock",TRUE,"Model without small-particle loss",0.4788,0.44751,0.42168,-0.031125,-0.062548,-0.0038279
-"South DeKalb","Look Rock",TRUE,"Sensor model, with water uptake",0.45817,0.43154,0.42311,-0.047091,-0.083794,-0.013237
-"South DeKalb","Look Rock",TRUE,"No small-particle loss, with water uptake",0.45124,0.42566,0.40997,-0.052971,-0.081645,-0.028541
-"Denver La Casa","Look Rock",TRUE,"Weather only",1.2046,0.91651,0.9136,0.10836,-0.39737,0.82447
-"Denver La Casa","Look Rock",TRUE,"Amount of particles",1.0951,0.80815,0.43679,0,0,0
-"Denver La Casa","Look Rock",TRUE,"Sensor model",0.50464,0.49999,0.45114,-0.30815,-0.94655,-0.008759
-"Denver La Casa","Look Rock",TRUE,"Model without small-particle loss",0.57455,0.50286,0.42168,-0.30529,-0.86973,-0.058931
-"Denver La Casa","Look Rock",TRUE,"Sensor model, with water uptake",0.5418,0.5004,0.42311,-0.30775,-0.93992,-0.04378
-"Denver La Casa","Look Rock",TRUE,"No small-particle loss, with water uptake",0.65947,0.53409,0.40997,-0.27406,-0.79885,-0.06357
-"Manchester","South DeKalb",TRUE,"Weather only",0.92156,0.77783,0.57549,0.51092,0.25024,0.82317
-"Manchester","South DeKalb",TRUE,"Amount of particles",1.3669,0.26691,0.23716,0,0,0
-"Manchester","South DeKalb",TRUE,"Sensor model",1.4788,0.30715,0.20384,0.040236,-0.041157,0.1124
-"Manchester","South DeKalb",TRUE,"Model without small-particle loss",1.4384,0.2624,0.18128,-0.0045092,-0.05644,0.042698
-"Manchester","South DeKalb",TRUE,"Sensor model, with water uptake",1.4733,0.27912,0.19045,0.012212,-0.056777,0.068625
-"Manchester","South DeKalb",TRUE,"No small-particle loss, with water uptake",1.4447,0.2553,0.18259,-0.011612,-0.054943,0.026543
-"London","South DeKalb",TRUE,"Weather only",0.63881,0.6214,0.57549,0.22031,0.12068,0.36526
-"London","South DeKalb",TRUE,"Amount of particles",0.72326,0.4011,0.23716,0,0,0
-"London","South DeKalb",TRUE,"Sensor model",0.66054,0.51545,0.20384,0.11436,0.033193,0.20608
-"London","South DeKalb",TRUE,"Model without small-particle loss",0.67697,0.4669,0.18128,0.065806,0.0083596,0.1321
-"London","South DeKalb",TRUE,"Sensor model, with water uptake",0.67886,0.49756,0.19045,0.096464,0.025576,0.18066
-"London","South DeKalb",TRUE,"No small-particle loss, with water uptake",0.69602,0.45798,0.18259,0.056878,0.0065036,0.11603
-"Rubidoux","South DeKalb",TRUE,"Weather only",0.68345,0.60446,0.57549,0.3627,0.27869,0.50909
-"Rubidoux","South DeKalb",TRUE,"Amount of particles",0.24177,0.24176,0.23716,0,0,0
-"Rubidoux","South DeKalb",TRUE,"Sensor model",0.28231,0.21186,0.20384,-0.029905,-0.068795,0.017272
-"Rubidoux","South DeKalb",TRUE,"Model without small-particle loss",0.21995,0.19273,0.18128,-0.04903,-0.079605,-0.019127
-"Rubidoux","South DeKalb",TRUE,"Sensor model, with water uptake",0.24181,0.20011,0.19045,-0.041651,-0.073702,-0.007152
-"Rubidoux","South DeKalb",TRUE,"No small-particle loss, with water uptake",0.20819,0.19492,0.18259,-0.046838,-0.072718,-0.025452
-"Look Rock","South DeKalb",TRUE,"Weather only",0.75901,0.57714,0.57549,0.29142,0.19594,0.39566
-"Look Rock","South DeKalb",TRUE,"Amount of particles",0.36108,0.28572,0.23716,0,0,0
-"Look Rock","South DeKalb",TRUE,"Sensor model",0.25227,0.21111,0.20384,-0.074614,-0.12407,-0.016849
-"Look Rock","South DeKalb",TRUE,"Model without small-particle loss",0.24302,0.19574,0.18128,-0.089975,-0.12897,-0.044627
-"Look Rock","South DeKalb",TRUE,"Sensor model, with water uptake",0.25038,0.19513,0.19045,-0.090593,-0.13784,-0.039776
-"Look Rock","South DeKalb",TRUE,"No small-particle loss, with water uptake",0.25375,0.1952,0.18259,-0.090515,-0.12638,-0.052486
-"Denver La Casa","South DeKalb",TRUE,"Weather only",0.64559,0.6186,0.57549,0.071409,-0.19966,0.47097
-"Denver La Casa","South DeKalb",TRUE,"Amount of particles",0.96324,0.5472,0.23716,0,0,0
-"Denver La Casa","South DeKalb",TRUE,"Sensor model",0.4702,0.32337,0.20384,-0.22382,-0.52455,-0.073654
-"Denver La Casa","South DeKalb",TRUE,"Model without small-particle loss",0.57437,0.34198,0.18128,-0.20522,-0.43736,-0.096513
-"Denver La Casa","South DeKalb",TRUE,"Sensor model, with water uptake",0.53349,0.32565,0.19045,-0.22155,-0.51112,-0.088043
-"Denver La Casa","South DeKalb",TRUE,"No small-particle loss, with water uptake",0.63974,0.35809,0.18259,-0.18911,-0.41088,-0.092107
-"Manchester","Denver La Casa",TRUE,"Weather only",1.725,1.1368,1.0259,0.73751,0.37499,1.3598
-"Manchester","Denver La Casa",TRUE,"Amount of particles",0.81466,0.39924,0.31629,0,0,0
-"Manchester","Denver La Casa",TRUE,"Sensor model",1.1069,0.29767,0.20885,-0.10158,-0.20333,0.025536
-"Manchester","Denver La Casa",TRUE,"Model without small-particle loss",0.96378,0.29305,0.19769,-0.1062,-0.17452,-0.021794
-"Manchester","Denver La Casa",TRUE,"Sensor model, with water uptake",1.0752,0.28574,0.19827,-0.1135,-0.20739,0.0004977
-"Manchester","Denver La Casa",TRUE,"No small-particle loss, with water uptake",0.93862,0.29255,0.19392,-0.1067,-0.16892,-0.030572
-"London","Denver La Casa",TRUE,"Weather only",1.3769,1.0163,1.0259,0.55541,0.35639,0.83438
-"London","Denver La Casa",TRUE,"Amount of particles",1.173,0.4609,0.31629,0,0,0
-"London","Denver La Casa",TRUE,"Sensor model",1.7153,0.59552,0.20885,0.13462,0.032803,0.24532
-"London","Denver La Casa",TRUE,"Model without small-particle loss",1.5222,0.51536,0.19769,0.054459,-0.021682,0.13411
-"London","Denver La Casa",TRUE,"Sensor model, with water uptake",1.6318,0.55872,0.19827,0.097822,0.0044612,0.19869
-"London","Denver La Casa",TRUE,"No small-particle loss, with water uptake",1.46,0.49338,0.19392,0.032481,-0.034838,0.10329
-"Rubidoux","Denver La Casa",TRUE,"Weather only",0.83728,0.83098,1.0259,0.45745,0.34214,0.57407
-"Rubidoux","Denver La Casa",TRUE,"Amount of particles",0.47648,0.37353,0.31629,0,0,0
-"Rubidoux","Denver La Casa",TRUE,"Sensor model",0.38302,0.31512,0.20885,-0.058411,-0.093737,-0.016109
-"Rubidoux","Denver La Casa",TRUE,"Model without small-particle loss",0.38803,0.31048,0.19769,-0.063052,-0.08949,-0.032623
-"Rubidoux","Denver La Casa",TRUE,"Sensor model, with water uptake",0.38883,0.30505,0.19827,-0.068479,-0.099864,-0.031514
-"Rubidoux","Denver La Casa",TRUE,"No small-particle loss, with water uptake",0.39913,0.30719,0.19392,-0.066338,-0.090241,-0.038156
-"Look Rock","Denver La Casa",TRUE,"Weather only",0.97647,0.82149,1.0259,0.47565,0.31236,0.6469
-"Look Rock","Denver La Casa",TRUE,"Amount of particles",0.39744,0.34584,0.31629,0,0,0
-"Look Rock","Denver La Casa",TRUE,"Sensor model",0.42225,0.33157,0.20885,-0.014263,-0.076841,0.05591
-"Look Rock","Denver La Casa",TRUE,"Model without small-particle loss",0.36871,0.30767,0.19769,-0.038167,-0.095299,0.017748
-"Look Rock","Denver La Casa",TRUE,"Sensor model, with water uptake",0.42278,0.33319,0.19827,-0.012643,-0.07666,0.056151
-"Look Rock","Denver La Casa",TRUE,"No small-particle loss, with water uptake",0.36495,0.30779,0.19392,-0.03805,-0.094643,0.015685
-"South DeKalb","Denver La Casa",TRUE,"Weather only",0.86747,0.8575,1.0259,0.47718,0.31452,0.64045
-"South DeKalb","Denver La Casa",TRUE,"Amount of particles",0.38334,0.38032,0.31629,0,0,0
-"South DeKalb","Denver La Casa",TRUE,"Sensor model",0.30584,0.29969,0.20885,-0.080624,-0.12142,-0.03072
-"South DeKalb","Denver La Casa",TRUE,"Model without small-particle loss",0.29521,0.29501,0.19769,-0.085307,-0.11308,-0.049932
-"South DeKalb","Denver La Casa",TRUE,"Sensor model, with water uptake",0.30428,0.30088,0.19827,-0.079436,-0.11523,-0.031667
-"South DeKalb","Denver La Casa",TRUE,"No small-particle loss, with water uptake",0.30367,0.30366,0.19392,-0.076654,-0.10322,-0.042096
-"London","Manchester",FALSE,"Amount of particles",0.63848,0.30692,0.31363,0,0,0
-"London","Manchester",FALSE,"Sensor model",0.70439,0.27036,0.26862,-0.036555,-0.08036,0.012819
-"London","Manchester",FALSE,"Model without small-particle loss",0.68197,0.25447,0.25614,-0.052449,-0.078647,-0.019577
-"London","Manchester",FALSE,"Sensor model, with water uptake",0.70977,0.25941,0.25737,-0.047511,-0.096968,0.0066474
-"London","Manchester",FALSE,"No small-particle loss, with water uptake",0.68797,0.24707,0.24705,-0.059846,-0.09589,-0.018772
-"Rubidoux","Manchester",FALSE,"Amount of particles",1.6463,0.31746,0.31363,0,0,0
-"Rubidoux","Manchester",FALSE,"Sensor model",1.651,0.25721,0.26862,-0.06025,-0.10825,-0.006192
-"Rubidoux","Manchester",FALSE,"Model without small-particle loss",1.6264,0.25024,0.25614,-0.067223,-0.096595,-0.031803
-"Rubidoux","Manchester",FALSE,"Sensor model, with water uptake",1.4985,0.24598,0.25737,-0.071481,-0.13163,-0.012113
-"Rubidoux","Manchester",FALSE,"No small-particle loss, with water uptake",1.5046,0.24001,0.24705,-0.077449,-0.12017,-0.032613
-"Look Rock","Manchester",FALSE,"Amount of particles",0.99141,0.30903,0.31363,0,0,0
-"Look Rock","Manchester",FALSE,"Sensor model",0.98598,0.26497,0.26862,-0.044058,-0.090431,0.0016768
-"Look Rock","Manchester",FALSE,"Model without small-particle loss",1.0228,0.25301,0.25614,-0.056014,-0.083735,-0.02646
-"Look Rock","Manchester",FALSE,"Sensor model, with water uptake",1.1129,0.24604,0.25737,-0.062987,-0.11917,-0.003561
-"Look Rock","Manchester",FALSE,"No small-particle loss, with water uptake",1.1325,0.23994,0.24705,-0.069081,-0.11311,-0.018223
-"South DeKalb","Manchester",FALSE,"Amount of particles",1.2836,0.30689,0.31363,0,0,0
-"South DeKalb","Manchester",FALSE,"Sensor model",1.2618,0.25762,0.26862,-0.049267,-0.093167,0.0015846
-"South DeKalb","Manchester",FALSE,"Model without small-particle loss",1.311,0.24793,0.25614,-0.058964,-0.086653,-0.024222
-"South DeKalb","Manchester",FALSE,"Sensor model, with water uptake",1.235,0.24902,0.25737,-0.057875,-0.11217,-0.0018025
-"South DeKalb","Manchester",FALSE,"No small-particle loss, with water uptake",1.2814,0.24085,0.24705,-0.066044,-0.10478,-0.025799
-"Denver La Casa","Manchester",FALSE,"Amount of particles",1.8664,0.43934,0.31363,0,0,0
-"Denver La Casa","Manchester",FALSE,"Sensor model",1.8669,0.36784,0.26862,-0.071503,-0.149,0.0094531
-"Denver La Casa","Manchester",FALSE,"Model without small-particle loss",1.839,0.37291,0.25614,-0.06643,-0.12181,-0.0046315
-"Denver La Casa","Manchester",FALSE,"Sensor model, with water uptake",1.6069,0.34835,0.25737,-0.090988,-0.1649,-0.011687
-"Denver La Casa","Manchester",FALSE,"No small-particle loss, with water uptake",1.6274,0.35305,0.24705,-0.086296,-0.14432,-0.023992
-"Manchester","London",FALSE,"Amount of particles",0.64467,0.30853,0.32082,0,0,0
-"Manchester","London",FALSE,"Sensor model",0.83598,0.33917,0.3441,0.030643,-0.0085693,0.070184
-"Manchester","London",FALSE,"Model without small-particle loss",0.77038,0.311,0.32189,0.0024704,-0.026685,0.03029
-"Manchester","London",FALSE,"Sensor model, with water uptake",0.83723,0.3281,0.33327,0.019567,-0.020212,0.057282
-"Manchester","London",FALSE,"No small-particle loss, with water uptake",0.77915,0.30107,0.31049,-0.0074641,-0.038494,0.021954
-"Rubidoux","London",FALSE,"Amount of particles",1.0117,0.3211,0.32082,0,0,0
-"Rubidoux","London",FALSE,"Sensor model",0.90894,0.34591,0.3441,0.024804,-0.010648,0.055881
-"Rubidoux","London",FALSE,"Model without small-particle loss",0.91692,0.32039,0.32189,-0.00070889,-0.027481,0.02392
-"Rubidoux","London",FALSE,"Sensor model, with water uptake",0.77731,0.32895,0.33327,0.0078494,-0.028915,0.038638
-"Rubidoux","London",FALSE,"No small-particle loss, with water uptake",0.80728,0.30505,0.31049,-0.016053,-0.045388,0.0090067
-"Look Rock","London",FALSE,"Amount of particles",0.51913,0.3101,0.32082,0,0,0
-"Look Rock","London",FALSE,"Sensor model",0.42621,0.32638,0.3441,0.016281,-0.023609,0.048891
-"Look Rock","London",FALSE,"Model without small-particle loss",0.46404,0.30489,0.32189,-0.0052107,-0.03583,0.021534
-"Look Rock","London",FALSE,"Sensor model, with water uptake",0.4507,0.33005,0.33327,0.019946,-0.053998,0.064101
-"Look Rock","London",FALSE,"No small-particle loss, with water uptake",0.47953,0.30475,0.31049,-0.0053488,-0.069468,0.037779
-"South DeKalb","London",FALSE,"Amount of particles",0.75093,0.30848,0.32082,0,0,0
-"South DeKalb","London",FALSE,"Sensor model",0.60372,0.33261,0.3441,0.024131,-0.0089901,0.058182
-"South DeKalb","London",FALSE,"Model without small-particle loss",0.66678,0.30972,0.32189,0.0012343,-0.025513,0.028112
-"South DeKalb","London",FALSE,"Sensor model, with water uptake",0.58558,0.31892,0.33327,0.010435,-0.024843,0.04157
-"South DeKalb","London",FALSE,"No small-particle loss, with water uptake",0.64407,0.29637,0.31049,-0.012117,-0.040835,0.014094
-"Denver La Casa","London",FALSE,"Amount of particles",1.0063,0.45052,0.32082,0,0,0
-"Denver La Casa","London",FALSE,"Sensor model",0.87638,0.50507,0.3441,0.054551,-0.023896,0.12632
-"Denver La Casa","London",FALSE,"Model without small-particle loss",0.88411,0.47187,0.32189,0.021347,-0.035882,0.076364
-"Denver La Casa","London",FALSE,"Sensor model, with water uptake",0.67233,0.48033,0.33327,0.029806,-0.042587,0.097013
-"Denver La Casa","London",FALSE,"No small-particle loss, with water uptake",0.70661,0.45293,0.31049,0.0024065,-0.054448,0.056245
-"Manchester","Rubidoux",FALSE,"Amount of particles",1.441,0.30139,0.30455,0,0,0
-"Manchester","Rubidoux",FALSE,"Sensor model",1.5976,0.25127,0.26168,-0.050116,-0.075894,-0.025411
-"Manchester","Rubidoux",FALSE,"Model without small-particle loss",1.536,0.24006,0.2501,-0.061327,-0.083017,-0.041968
-"Manchester","Rubidoux",FALSE,"Sensor model, with water uptake",1.487,0.21668,0.22546,-0.084711,-0.11356,-0.05778
-"Manchester","Rubidoux",FALSE,"No small-particle loss, with water uptake",1.4622,0.20999,0.21988,-0.0914,-0.11873,-0.068655
-"London","Rubidoux",FALSE,"Amount of particles",0.88837,0.30292,0.30455,0,0,0
-"London","Rubidoux",FALSE,"Sensor model",0.74898,0.27429,0.26168,-0.028638,-0.060765,0.0074626
-"London","Rubidoux",FALSE,"Model without small-particle loss",0.77749,0.25613,0.2501,-0.046791,-0.068785,-0.020465
-"London","Rubidoux",FALSE,"Sensor model, with water uptake",0.64508,0.23576,0.22546,-0.067167,-0.093346,-0.035054
-"London","Rubidoux",FALSE,"No small-particle loss, with water uptake",0.69023,0.22465,0.21988,-0.078273,-0.096572,-0.055272
-"Look Rock","Rubidoux",FALSE,"Amount of particles",0.48822,0.31308,0.30455,0,0,0
-"Look Rock","Rubidoux",FALSE,"Sensor model",0.52197,0.2667,0.26168,-0.046385,-0.076127,-0.015888
-"Look Rock","Rubidoux",FALSE,"Model without small-particle loss",0.46812,0.25354,0.2501,-0.059539,-0.082058,-0.035573
-"Look Rock","Rubidoux",FALSE,"Sensor model, with water uptake",0.45627,0.21669,0.22546,-0.096392,-0.15663,-0.044976
-"Look Rock","Rubidoux",FALSE,"No small-particle loss, with water uptake",0.43026,0.20935,0.21988,-0.10373,-0.15871,-0.049286
-"South DeKalb","Rubidoux",FALSE,"Amount of particles",0.33889,0.30245,0.30455,0,0,0
-"South DeKalb","Rubidoux",FALSE,"Sensor model",0.37581,0.25479,0.26168,-0.047659,-0.073363,-0.018759
-"South DeKalb","Rubidoux",FALSE,"Model without small-particle loss",0.32188,0.24115,0.2501,-0.061302,-0.083409,-0.040511
-"South DeKalb","Rubidoux",FALSE,"Sensor model, with water uptake",0.27455,0.22137,0.22546,-0.081079,-0.1076,-0.053296
-"South DeKalb","Rubidoux",FALSE,"No small-particle loss, with water uptake",0.24769,0.21382,0.21988,-0.088637,-0.11265,-0.067034
-"Denver La Casa","Rubidoux",FALSE,"Amount of particles",0.5408,0.37158,0.30455,0,0,0
-"Denver La Casa","Rubidoux",FALSE,"Sensor model",0.58173,0.36033,0.26168,-0.011247,-0.077685,0.051266
-"Denver La Casa","Rubidoux",FALSE,"Model without small-particle loss",0.56328,0.3484,0.2501,-0.02318,-0.070292,0.024752
-"Denver La Casa","Rubidoux",FALSE,"Sensor model, with water uptake",0.63229,0.34318,0.22546,-0.028404,-0.08976,0.030239
-"Denver La Casa","Rubidoux",FALSE,"No small-particle loss, with water uptake",0.61052,0.33556,0.21988,-0.036025,-0.081463,0.011038
-"Manchester","Look Rock",FALSE,"Amount of particles",1.1297,0.56697,0.58425,0,0,0
-"Manchester","Look Rock",FALSE,"Sensor model",1.1397,0.51713,0.52787,-0.049842,-0.080237,-0.020054
-"Manchester","Look Rock",FALSE,"Model without small-particle loss",1.1639,0.51673,0.52901,-0.050247,-0.073389,-0.02707
-"Manchester","Look Rock",FALSE,"Sensor model, with water uptake",1.1637,0.43612,0.44884,-0.13085,-0.17062,-0.09061
-"Manchester","Look Rock",FALSE,"No small-particle loss, with water uptake",1.1809,0.45072,0.46353,-0.11625,-0.14537,-0.086785
-"London","Look Rock",FALSE,"Amount of particles",0.70052,0.56667,0.58425,0,0,0
-"London","Look Rock",FALSE,"Sensor model",0.58462,0.51292,0.52787,-0.053749,-0.082453,-0.020839
-"London","Look Rock",FALSE,"Model without small-particle loss",0.62283,0.51424,0.52901,-0.052427,-0.073326,-0.029211
-"London","Look Rock",FALSE,"Sensor model, with water uptake",0.55425,0.44484,0.44884,-0.12182,-0.1658,-0.069922
-"London","Look Rock",FALSE,"No small-particle loss, with water uptake",0.59658,0.45632,0.46353,-0.11035,-0.14201,-0.073487
-"Rubidoux","Look Rock",FALSE,"Amount of particles",0.80428,0.57714,0.58425,0,0,0
-"Rubidoux","Look Rock",FALSE,"Sensor model",0.79092,0.52023,0.52787,-0.056908,-0.085945,-0.022715
-"Rubidoux","Look Rock",FALSE,"Model without small-particle loss",0.74273,0.5213,0.52901,-0.055846,-0.080084,-0.028619
-"Rubidoux","Look Rock",FALSE,"Sensor model, with water uptake",0.58936,0.43609,0.44884,-0.14105,-0.18435,-0.089447
-"Rubidoux","Look Rock",FALSE,"No small-particle loss, with water uptake",0.58769,0.45051,0.46353,-0.12663,-0.16137,-0.088419
-"South DeKalb","Look Rock",FALSE,"Amount of particles",0.62909,0.56675,0.58425,0,0,0
-"South DeKalb","Look Rock",FALSE,"Sensor model",0.5693,0.51437,0.52787,-0.052379,-0.081337,-0.021703
-"South DeKalb","Look Rock",FALSE,"Model without small-particle loss",0.57391,0.51613,0.52901,-0.050621,-0.073921,-0.026975
-"South DeKalb","Look Rock",FALSE,"Sensor model, with water uptake",0.47095,0.43837,0.44884,-0.12839,-0.17,-0.083239
-"South DeKalb","Look Rock",FALSE,"No small-particle loss, with water uptake",0.49207,0.45213,0.46353,-0.11462,-0.14578,-0.081828
-"Denver La Casa","Look Rock",FALSE,"Amount of particles",0.84857,0.65911,0.58425,0,0,0
-"Denver La Casa","Look Rock",FALSE,"Sensor model",0.82809,0.61541,0.52787,-0.043707,-0.10013,0.016283
-"Denver La Casa","Look Rock",FALSE,"Model without small-particle loss",0.77378,0.61153,0.52901,-0.047582,-0.092955,-0.0036045
-"Denver La Casa","Look Rock",FALSE,"Sensor model, with water uptake",0.54674,0.497,0.44884,-0.16211,-0.2296,-0.095901
-"Denver La Casa","Look Rock",FALSE,"No small-particle loss, with water uptake",0.55418,0.50941,0.46353,-0.1497,-0.20297,-0.10069
-"Manchester","South DeKalb",FALSE,"Amount of particles",1.2772,0.23767,0.2465,0,0,0
-"Manchester","South DeKalb",FALSE,"Sensor model",1.3047,0.20114,0.21152,-0.036536,-0.058953,-0.008614
-"Manchester","South DeKalb",FALSE,"Model without small-particle loss",1.3143,0.18392,0.19382,-0.053754,-0.069305,-0.034801
-"Manchester","South DeKalb",FALSE,"Sensor model, with water uptake",1.3087,0.19132,0.19992,-0.046357,-0.075808,-0.01695
-"Manchester","South DeKalb",FALSE,"No small-particle loss, with water uptake",1.3264,0.17957,0.18874,-0.058104,-0.081797,-0.035458
-"London","South DeKalb",FALSE,"Amount of particles",0.72301,0.23766,0.2465,0,0,0
-"London","South DeKalb",FALSE,"Sensor model",0.49573,0.20493,0.21152,-0.032727,-0.053088,-0.0080979
-"London","South DeKalb",FALSE,"Model without small-particle loss",0.57346,0.18726,0.19382,-0.050397,-0.064562,-0.032695
-"London","South DeKalb",FALSE,"Sensor model, with water uptake",0.49276,0.19183,0.19992,-0.045831,-0.068903,-0.018108
-"London","South DeKalb",FALSE,"No small-particle loss, with water uptake",0.56797,0.18043,0.18874,-0.057233,-0.07533,-0.036484
-"Rubidoux","South DeKalb",FALSE,"Amount of particles",0.30507,0.24465,0.2465,0,0,0
-"Rubidoux","South DeKalb",FALSE,"Sensor model",0.36094,0.20281,0.21152,-0.041845,-0.068091,-0.016251
-"Rubidoux","South DeKalb",FALSE,"Model without small-particle loss",0.29584,0.18603,0.19382,-0.058623,-0.076246,-0.040849
-"Rubidoux","South DeKalb",FALSE,"Sensor model, with water uptake",0.26121,0.19162,0.19992,-0.053038,-0.080804,-0.023913
-"Rubidoux","South DeKalb",FALSE,"No small-particle loss, with water uptake",0.22729,0.18096,0.18874,-0.063689,-0.084302,-0.042243
-"Look Rock","South DeKalb",FALSE,"Amount of particles",0.33354,0.23869,0.2465,0,0,0
-"Look Rock","South DeKalb",FALSE,"Sensor model",0.28019,0.20256,0.21152,-0.036131,-0.059025,-0.012593
-"Look Rock","South DeKalb",FALSE,"Model without small-particle loss",0.27242,0.18643,0.19382,-0.052265,-0.069033,-0.035622
-"Look Rock","South DeKalb",FALSE,"Sensor model, with water uptake",0.2941,0.19202,0.19992,-0.046677,-0.087142,-0.011657
-"Look Rock","South DeKalb",FALSE,"No small-particle loss, with water uptake",0.29947,0.18085,0.18874,-0.057843,-0.091718,-0.028461
-"Denver La Casa","South DeKalb",FALSE,"Amount of particles",0.3472,0.32181,0.2465,0,0,0
-"Denver La Casa","South DeKalb",FALSE,"Sensor model",0.28728,0.28509,0.21152,-0.03672,-0.086914,0.012739
-"Denver La Casa","South DeKalb",FALSE,"Model without small-particle loss",0.29202,0.26967,0.19382,-0.052135,-0.090813,-0.014534
-"Denver La Casa","South DeKalb",FALSE,"Sensor model, with water uptake",0.38484,0.27912,0.19992,-0.042683,-0.093593,0.0076628
-"Denver La Casa","South DeKalb",FALSE,"No small-particle loss, with water uptake",0.4011,0.26943,0.18874,-0.052374,-0.091203,-0.010554
-"Manchester","Denver La Casa",FALSE,"Amount of particles",1.3837,0.40617,0.36315,0,0,0
-"Manchester","Denver La Casa",FALSE,"Sensor model",1.4402,0.33081,0.29204,-0.075356,-0.10873,-0.036416
-"Manchester","Denver La Casa",FALSE,"Model without small-particle loss",1.4022,0.33025,0.28324,-0.075919,-0.098948,-0.047121
-"Manchester","Denver La Casa",FALSE,"Sensor model, with water uptake",1.2592,0.29801,0.25236,-0.10816,-0.14286,-0.064914
-"Manchester","Denver La Casa",FALSE,"No small-particle loss, with water uptake",1.2629,0.30416,0.25347,-0.10201,-0.12634,-0.070095
-"London","Denver La Casa",FALSE,"Amount of particles",0.85768,0.40838,0.36315,0,0,0
-"London","Denver La Casa",FALSE,"Sensor model",0.71739,0.37416,0.29204,-0.034218,-0.070721,0.0085547
-"London","Denver La Casa",FALSE,"Model without small-particle loss",0.73344,0.3594,0.28324,-0.048979,-0.072767,-0.019174
-"London","Denver La Casa",FALSE,"Sensor model, with water uptake",0.56395,0.34337,0.25236,-0.06501,-0.10036,-0.023747
-"London","Denver La Casa",FALSE,"No small-particle loss, with water uptake",0.60187,0.33679,0.25347,-0.071592,-0.095549,-0.040859
-"Rubidoux","Denver La Casa",FALSE,"Amount of particles",0.4119,0.37713,0.36315,0,0,0
-"Rubidoux","Denver La Casa",FALSE,"Sensor model",0.37738,0.32185,0.29204,-0.055272,-0.091895,-0.016454
-"Rubidoux","Denver La Casa",FALSE,"Model without small-particle loss",0.36739,0.31439,0.28324,-0.062738,-0.086545,-0.034457
-"Rubidoux","Denver La Casa",FALSE,"Sensor model, with water uptake",0.38852,0.29661,0.25236,-0.080517,-0.11828,-0.041654
-"Rubidoux","Denver La Casa",FALSE,"No small-particle loss, with water uptake",0.38042,0.29655,0.25347,-0.080581,-0.10584,-0.052006
-"Look Rock","Denver La Casa",FALSE,"Amount of particles",0.53125,0.42115,0.36315,0,0,0
-"Look Rock","Denver La Casa",FALSE,"Sensor model",0.50058,0.364,0.29204,-0.057151,-0.092109,-0.018589
-"Look Rock","Denver La Casa",FALSE,"Model without small-particle loss",0.46011,0.35581,0.28324,-0.065338,-0.091169,-0.03676
-"Look Rock","Denver La Casa",FALSE,"Sensor model, with water uptake",0.32935,0.29489,0.25236,-0.12626,-0.16403,-0.081978
-"Look Rock","Denver La Casa",FALSE,"No small-particle loss, with water uptake",0.32787,0.29705,0.25347,-0.12409,-0.15231,-0.09161
-"South DeKalb","Denver La Casa",FALSE,"Amount of particles",0.41374,0.40772,0.36315,0,0,0
-"South DeKalb","Denver La Casa",FALSE,"Sensor model",0.36515,0.34256,0.29204,-0.065156,-0.09954,-0.026897
-"South DeKalb","Denver La Casa",FALSE,"Model without small-particle loss",0.33967,0.33332,0.28324,-0.074397,-0.097558,-0.049146
-"South DeKalb","Denver La Casa",FALSE,"Sensor model, with water uptake",0.32118,0.31859,0.25236,-0.089125,-0.12531,-0.048208
-"South DeKalb","Denver La Casa",FALSE,"No small-particle loss, with water uptake",0.32456,0.31731,0.25347,-0.090404,-0.11463,-0.060232
+"London","Manchester",TRUE,"Weather only",0.8842960661,0.8394462574,0.8903245343,0.4783369878,0.3810826084,0.5936717285
+"London","Manchester",TRUE,"Total particle volume",0.6265672779,0.3611092696,0.2957694909,0,0,0
+"London","Manchester",TRUE,"Physical model",0.7214863501,0.4219895669,0.2582551082,0.06088029738,0.01683251128,0.1070333725
+"London","Manchester",TRUE,"Physical model without additional attenuation",0.6872620544,0.3882678975,0.246869472,0.0271586279,-0.003907577534,0.06069265106
+"London","Manchester",TRUE,"Physical model with particle growth",0.7126177259,0.4022342789,0.2397694021,0.04112500931,-0.0001022761739,0.08372430845
+"London","Manchester",TRUE,"Physical model with particle growth and no additional attenuation",0.6811595375,0.3792604634,0.2420734567,0.01815119382,-0.01015954559,0.04886248777
+"Rubidoux","Manchester",TRUE,"Weather only",1.021677717,0.9106361411,0.8903245343,0.6212128826,0.5020800354,0.7379743127
+"Rubidoux","Manchester",TRUE,"Total particle volume",1.304140623,0.2894232586,0.2957694909,0,0,0
+"Rubidoux","Manchester",TRUE,"Physical model",1.421422103,0.2684389508,0.2582551082,-0.02098430775,-0.05907092586,0.02330176205
+"Rubidoux","Manchester",TRUE,"Physical model without additional attenuation",1.370526898,0.2518203805,0.246869472,-0.03760287805,-0.06385194214,-0.007727838102
+"Rubidoux","Manchester",TRUE,"Physical model with particle growth",1.399428589,0.2453104027,0.2397694021,-0.04411285588,-0.07752851578,-0.008474601178
+"Rubidoux","Manchester",TRUE,"Physical model with particle growth and no additional attenuation",1.362492428,0.2436472505,0.2420734567,-0.04577600811,-0.06925886087,-0.02294819069
+"Look Rock","Manchester",TRUE,"Weather only",0.8939025144,0.8840022485,0.8903245343,0.4689972919,0.3206069774,0.5985610481
+"Look Rock","Manchester",TRUE,"Total particle volume",1.376133812,0.4150049565,0.2957694909,0,0,0
+"Look Rock","Manchester",TRUE,"Physical model",1.211581853,0.3396491119,0.2582551082,-0.07535584462,-0.1385471503,-0.006613328792
+"Look Rock","Manchester",TRUE,"Physical model without additional attenuation",1.312177421,0.343160799,0.246869472,-0.07184415753,-0.1187920123,-0.02757702818
+"Look Rock","Manchester",TRUE,"Physical model with particle growth",1.281951114,0.3190026376,0.2397694021,-0.09600231894,-0.1565574317,-0.03770016781
+"Look Rock","Manchester",TRUE,"Physical model with particle growth and no additional attenuation",1.357801024,0.339105653,0.2420734567,-0.07589930354,-0.1181576535,-0.03833753832
+"South DeKalb","Manchester",TRUE,"Weather only",0.9595720407,0.8792854752,0.8903245343,0.5872314062,0.4791822648,0.6860320668
+"South DeKalb","Manchester",TRUE,"Total particle volume",1.249306511,0.292054069,0.2957694909,0,0,0
+"South DeKalb","Manchester",TRUE,"Physical model",1.235188294,0.282007781,0.2582551082,-0.01004628799,-0.05558034502,0.03709350844
+"South DeKalb","Manchester",TRUE,"Physical model without additional attenuation",1.28301278,0.2617253744,0.246869472,-0.03032869463,-0.0626867114,0.002852562738
+"South DeKalb","Manchester",TRUE,"Physical model with particle growth",1.267543426,0.2639130277,0.2397694021,-0.02814104132,-0.07124856288,0.01378609788
+"South DeKalb","Manchester",TRUE,"Physical model with particle growth and no additional attenuation",1.292422299,0.2576677141,0.2420734567,-0.03438635492,-0.06319633852,-0.004399057111
+"Denver La Casa","Manchester",TRUE,"Weather only",1.10682795,0.9203561306,0.8903245343,0.2433724899,-0.09829635377,0.6285703497
+"Denver La Casa","Manchester",TRUE,"Total particle volume",0.9741120749,0.6769836408,0.2957694909,0,0,0
+"Denver La Casa","Manchester",TRUE,"Physical model",1.362254869,0.4963694488,0.2582551082,-0.180614192,-0.5271342657,-0.001538417667
+"Denver La Casa","Manchester",TRUE,"Physical model without additional attenuation",1.25184978,0.5157537047,0.246869472,-0.1612299361,-0.4567358222,-0.03266588508
+"Denver La Casa","Manchester",TRUE,"Physical model with particle growth",1.292540746,0.4967266578,0.2397694021,-0.1802569829,-0.5314891767,-0.02696256853
+"Denver La Casa","Manchester",TRUE,"Physical model with particle growth and no additional attenuation",1.198471059,0.5306982335,0.2420734567,-0.1462854073,-0.4318434832,-0.03383467338
+"Manchester","London",TRUE,"Weather only",0.961077006,0.8802818071,0.895045296,0.5606366294,0.455230788,0.6818116454
+"Manchester","London",TRUE,"Total particle volume",0.7265860308,0.3196451777,0.2378775792,0,0,0
+"Manchester","London",TRUE,"Physical model",0.9626234599,0.4287997957,0.2259829608,0.109154618,0.04925560431,0.1737070537
+"Manchester","London",TRUE,"Physical model without additional attenuation",0.8745918458,0.3747855953,0.2061593761,0.05514041763,0.01589626469,0.0952724439
+"Manchester","London",TRUE,"Physical model with particle growth",0.9209563444,0.399511516,0.2100709298,0.07986633834,0.0316099314,0.1304429937
+"Manchester","London",TRUE,"Physical model with particle growth and no additional attenuation",0.8513545151,0.3603759798,0.1994341839,0.04073080213,0.007529334848,0.07332356739
+"Rubidoux","London",TRUE,"Weather only",0.9684360232,0.9369302242,0.895045296,0.6138903953,0.51147402,0.7491000181
+"Rubidoux","London",TRUE,"Total particle volume",0.7544559849,0.3230398289,0.2378775792,0,0,0
+"Rubidoux","London",TRUE,"Physical model",0.7905180529,0.3457155117,0.2259829608,0.02267568283,-0.02060352306,0.07184787935
+"Rubidoux","London",TRUE,"Physical model without additional attenuation",0.7647367139,0.3222775414,0.2061593761,-0.0007622875172,-0.03246877783,0.03458753244
+"Rubidoux","London",TRUE,"Physical model with particle growth",0.7725212509,0.3334323082,0.2100709298,0.01039247932,-0.0284885526,0.05189686128
+"Rubidoux","London",TRUE,"Physical model with particle growth and no additional attenuation",0.7589042295,0.3182503875,0.1994341839,-0.004789441382,-0.03317894264,0.02389013487
+"Look Rock","London",TRUE,"Weather only",0.9555093776,0.8768343728,0.895045296,0.5043002127,0.3922311534,0.6121854243
+"Look Rock","London",TRUE,"Total particle volume",0.6187821883,0.37253416,0.2378775792,0,0,0
+"Look Rock","London",TRUE,"Physical model",0.4824949904,0.3784770572,0.2259829608,0.005942897169,-0.04541132947,0.05600900701
+"Look Rock","London",TRUE,"Physical model without additional attenuation",0.5412700865,0.3655787288,0.2061593761,-0.006955431208,-0.04758196989,0.02823737338
+"Look Rock","London",TRUE,"Physical model with particle growth",0.5119773044,0.3587793162,0.2100709298,-0.01375484382,-0.06470792453,0.03065834634
+"Look Rock","London",TRUE,"Physical model with particle growth and no additional attenuation",0.5667859296,0.3534467455,0.1994341839,-0.01908741456,-0.05811275888,0.01357018527
+"South DeKalb","London",TRUE,"Weather only",0.896119827,0.8923962004,0.895045296,0.6160069183,0.5285810417,0.6981052104
+"South DeKalb","London",TRUE,"Total particle volume",0.6805101005,0.2763892821,0.2378775792,0,0,0
+"South DeKalb","London",TRUE,"Physical model",0.5527645123,0.3159555821,0.2259829608,0.03956629995,0.003019148746,0.07396382132
+"South DeKalb","London",TRUE,"Physical model without additional attenuation",0.6064333123,0.2869799514,0.2061593761,0.01059066931,-0.01908742017,0.03651469152
+"South DeKalb","London",TRUE,"Physical model with particle growth",0.5810133515,0.2985415335,0.2100709298,0.02215225135,-0.01073554645,0.05041813738
+"South DeKalb","London",TRUE,"Physical model with particle growth and no additional attenuation",0.6244108955,0.2774392244,0.1994341839,0.001049942342,-0.0251231084,0.02226519597
+"Denver La Casa","London",TRUE,"Weather only",0.9669288619,0.8829111451,0.895045296,0.1466811561,-0.2487266049,0.6414816521
+"Denver La Casa","London",TRUE,"Total particle volume",0.7886550032,0.7362299891,0.2378775792,0,0,0
+"Denver La Casa","London",TRUE,"Physical model",0.5917774196,0.5730634967,0.2259829608,-0.1631664924,-0.5207286475,0.04179956808
+"Denver La Casa","London",TRUE,"Physical model without additional attenuation",0.5851989189,0.5808840134,0.2061593761,-0.1553459757,-0.4553071888,-0.004447342891
+"Denver La Casa","London",TRUE,"Physical model with particle growth",0.5671061224,0.5583305078,0.2100709298,-0.1778994813,-0.5415358003,-0.002302345782
+"Denver La Casa","London",TRUE,"Physical model with particle growth and no additional attenuation",0.5860276891,0.585669134,0.1994341839,-0.1505608551,-0.4463368446,-0.01864982814
+"Manchester","Rubidoux",TRUE,"Weather only",1.435249904,1.432451415,0.797900989,1.126282219,0.4938076688,2.026985649
+"Manchester","Rubidoux",TRUE,"Total particle volume",1.241561924,0.3061691955,0.2214067427,0,0,0
+"Manchester","Rubidoux",TRUE,"Physical model",1.607634165,0.2591581951,0.1999378876,-0.04701100041,-0.187325082,0.05855848401
+"Manchester","Rubidoux",TRUE,"Physical model without additional attenuation",1.449218134,0.253859721,0.1807146809,-0.05230947453,-0.1443129801,0.01753958985
+"Manchester","Rubidoux",TRUE,"Physical model with particle growth",1.553384245,0.2346832389,0.1874266673,-0.07148595658,-0.2050564007,0.02388884973
+"Manchester","Rubidoux",TRUE,"Physical model with particle growth and no additional attenuation",1.420549105,0.2461413827,0.1752047613,-0.0600278128,-0.1441947221,-0.0004493714112
+"London","Rubidoux",TRUE,"Weather only",1.177645398,1.177642515,0.797900989,0.7079196866,0.4143660314,1.075732726
+"London","Rubidoux",TRUE,"Total particle volume",0.9625014736,0.4697228285,0.2214067427,0,0,0
+"London","Rubidoux",TRUE,"Physical model",1.268849351,0.739768024,0.1999378876,0.2700451956,0.1350554599,0.4209332127
+"London","Rubidoux",TRUE,"Physical model without additional attenuation",1.151489558,0.6326663586,0.1807146809,0.1629435302,0.06893931271,0.2709068582
+"London","Rubidoux",TRUE,"Physical model with particle growth",1.226064262,0.6967251311,0.1874266673,0.2270023026,0.1011083292,0.3610706828
+"London","Rubidoux",TRUE,"Physical model with particle growth and no additional attenuation",1.121321261,0.603302625,0.1752047613,0.1335797965,0.04711690992,0.2263315823
+"Look Rock","Rubidoux",TRUE,"Weather only",1.124158352,0.7718259783,0.797900989,0.3749543868,0.2198199206,0.5101016348
+"Look Rock","Rubidoux",TRUE,"Total particle volume",0.5505106708,0.3968715915,0.2214067427,0,0,0
+"Look Rock","Rubidoux",TRUE,"Physical model",0.5437060913,0.3287042876,0.1999378876,-0.06816730395,-0.1269937694,0.007545547883
+"Look Rock","Rubidoux",TRUE,"Physical model without additional attenuation",0.5098164746,0.3384217915,0.1807146809,-0.05844979997,-0.1035103443,-0.008074498049
+"Look Rock","Rubidoux",TRUE,"Physical model with particle growth",0.5545167744,0.3379951066,0.1874266673,-0.05887648494,-0.1189110235,0.01512880993
+"Look Rock","Rubidoux",TRUE,"Physical model with particle growth and no additional attenuation",0.5160283422,0.3430383312,0.1752047613,-0.05383326032,-0.09606777128,-0.004205265819
+"South DeKalb","Rubidoux",TRUE,"Weather only",0.85910793,0.7613708636,0.797900989,0.4823176768,0.3590786793,0.634466363
+"South DeKalb","Rubidoux",TRUE,"Total particle volume",0.2913835037,0.2790531868,0.2214067427,0,0,0
+"South DeKalb","Rubidoux",TRUE,"Physical model",0.3241167376,0.2328704967,0.1999378876,-0.04618269014,-0.09839186523,0.0140486254
+"South DeKalb","Rubidoux",TRUE,"Physical model without additional attenuation",0.285830685,0.231866014,0.1807146809,-0.04718717283,-0.08783763889,-0.004719733843
+"South DeKalb","Rubidoux",TRUE,"Physical model with particle growth",0.3132389029,0.2415563359,0.1874266673,-0.03749685094,-0.08070454943,0.01887468399
+"South DeKalb","Rubidoux",TRUE,"Physical model with particle growth and no additional attenuation",0.2827605166,0.2421720213,0.1752047613,-0.0368811655,-0.07162993294,0.0008224841128
+"Denver La Casa","Rubidoux",TRUE,"Weather only",0.8099232559,0.7787865602,0.797900989,0.3206045148,0.1404759421,0.5260278865
+"Denver La Casa","Rubidoux",TRUE,"Total particle volume",0.7612660726,0.4581820454,0.2214067427,0,0,0
+"Denver La Casa","Rubidoux",TRUE,"Physical model",0.6594068235,0.3984866327,0.1999378876,-0.0596954127,-0.2184615159,0.03200549312
+"Denver La Casa","Rubidoux",TRUE,"Physical model without additional attenuation",0.6523649544,0.3987457522,0.1807146809,-0.0594362932,-0.1935108477,0.005444497298
+"Denver La Casa","Rubidoux",TRUE,"Physical model with particle growth",0.6546468538,0.3862758762,0.1874266673,-0.07190616913,-0.2372428396,0.006970566493
+"Denver La Casa","Rubidoux",TRUE,"Physical model with particle growth and no additional attenuation",0.6609992088,0.3972132076,0.1752047613,-0.06096883776,-0.1941768958,-0.0005013673219
+"Manchester","Look Rock",TRUE,"Weather only",1.181042346,1.125766088,0.9136000416,0.5596195564,0.2700720507,0.9935493382
+"Manchester","Look Rock",TRUE,"Total particle volume",1.111817787,0.5661465313,0.4367876241,0,0,0
+"Manchester","Look Rock",TRUE,"Physical model",1.148922466,0.5784782386,0.4511404551,0.01233170729,-0.04815066558,0.08424200177
+"Manchester","Look Rock",TRUE,"Physical model without additional attenuation",1.158312575,0.553358705,0.4216796888,-0.01278782634,-0.05597167641,0.03188277946
+"Manchester","Look Rock",TRUE,"Physical model with particle growth",1.166014863,0.535178403,0.423112216,-0.03096812835,-0.08321604502,0.0257751909
+"Manchester","Look Rock",TRUE,"Physical model with particle growth and no additional attenuation",1.170937718,0.5329926152,0.4099692406,-0.03315391615,-0.07003796909,0.003955953346
+"London","Look Rock",TRUE,"Weather only",1.154900113,0.9807754185,0.9136000416,0.4102464926,0.2292876727,0.6274507599
+"London","Look Rock",TRUE,"Total particle volume",0.8000981219,0.570528926,0.4367876241,0,0,0
+"London","Look Rock",TRUE,"Physical model",0.8843291504,0.7149119696,0.4511404551,0.1443830437,0.0726372979,0.2308321186
+"London","Look Rock",TRUE,"Physical model without additional attenuation",0.870493626,0.6584408034,0.4216796888,0.0879118774,0.0380979901,0.1478691082
+"London","Look Rock",TRUE,"Physical model with particle growth",0.8801583956,0.6721191053,0.423112216,0.1015901794,0.03525699011,0.1794041609
+"London","Look Rock",TRUE,"Physical model with particle growth and no additional attenuation",0.8698576883,0.6305097917,0.4099692406,0.05998086577,0.01322136904,0.113242394
+"Rubidoux","Look Rock",TRUE,"Weather only",1.085390805,0.9582249872,0.9136000416,0.389443451,0.2798966454,0.6105303769
+"Rubidoux","Look Rock",TRUE,"Total particle volume",0.6609256789,0.5687815362,0.4367876241,0,0,0
+"Rubidoux","Look Rock",TRUE,"Physical model",0.7799403417,0.6078153447,0.4511404551,0.03903380848,-0.02292875205,0.1483368801
+"Rubidoux","Look Rock",TRUE,"Physical model without additional attenuation",0.7015469144,0.5804095258,0.4216796888,0.01162798955,-0.03485908502,0.08522119475
+"Rubidoux","Look Rock",TRUE,"Physical model with particle growth",0.6957922466,0.5559706459,0.423112216,-0.0128108903,-0.06615604984,0.07259092715
+"Rubidoux","Look Rock",TRUE,"Physical model with particle growth and no additional attenuation",0.6543654426,0.5495073261,0.4099692406,-0.01927421012,-0.05925709766,0.03544328424
+"South DeKalb","Look Rock",TRUE,"Weather only",1.013404162,0.9145339797,0.9136000416,0.4359024291,0.3306265848,0.5450991423
+"South DeKalb","Look Rock",TRUE,"Total particle volume",0.5170101301,0.4786315506,0.4367876241,0,0,0
+"South DeKalb","Look Rock",TRUE,"Physical model",0.5037601736,0.4708454017,0.4511404551,-0.007786148922,-0.0492619545,0.03016601338
+"South DeKalb","Look Rock",TRUE,"Physical model without additional attenuation",0.4787966578,0.4475068346,0.4216796888,-0.03112471604,-0.06254761727,-0.003827932333
+"South DeKalb","Look Rock",TRUE,"Physical model with particle growth",0.4581676171,0.4315403554,0.423112216,-0.04709119523,-0.08379353151,-0.01323711064
+"South DeKalb","Look Rock",TRUE,"Physical model with particle growth and no additional attenuation",0.4512393117,0.4256604635,0.4099692406,-0.05297108707,-0.08164465092,-0.02854121391
+"Denver La Casa","Look Rock",TRUE,"Weather only",1.204576252,0.9165088606,0.9136000416,0.108361113,-0.3973662843,0.8244724052
+"Denver La Casa","Look Rock",TRUE,"Total particle volume",1.095050173,0.8081477477,0.4367876241,0,0,0
+"Denver La Casa","Look Rock",TRUE,"Physical model",0.5046354425,0.4999931014,0.4511404551,-0.3081546462,-0.9465525349,-0.008758985976
+"Denver La Casa","Look Rock",TRUE,"Physical model without additional attenuation",0.5745502431,0.5028586416,0.4216796888,-0.3052891061,-0.8697339004,-0.0589312608
+"Denver La Casa","Look Rock",TRUE,"Physical model with particle growth",0.5418014597,0.5003960339,0.423112216,-0.3077517137,-0.9399208226,-0.04378020267
+"Denver La Casa","Look Rock",TRUE,"Physical model with particle growth and no additional attenuation",0.6594725712,0.5340894621,0.4099692406,-0.2740582856,-0.7988506401,-0.06357012498
+"Manchester","South DeKalb",TRUE,"Weather only",0.9215643268,0.7778331584,0.5754922206,0.5109216176,0.2502401671,0.8231715836
+"Manchester","South DeKalb",TRUE,"Total particle volume",1.36691388,0.2669115408,0.2371625311,0,0,0
+"Manchester","South DeKalb",TRUE,"Physical model",1.478801276,0.3071478575,0.2038365958,0.04023631667,-0.04115708701,0.1123959732
+"Manchester","South DeKalb",TRUE,"Physical model without additional attenuation",1.438379448,0.2624023596,0.1812830138,-0.004509181222,-0.05644004782,0.04269841551
+"Manchester","South DeKalb",TRUE,"Physical model with particle growth",1.473346234,0.2791235939,0.1904480803,0.01221205314,-0.05677743685,0.06862497615
+"Manchester","South DeKalb",TRUE,"Physical model with particle growth and no additional attenuation",1.444700695,0.2553000296,0.1825881993,-0.01161151122,-0.05494339483,0.02654277587
+"London","South DeKalb",TRUE,"Weather only",0.6388106771,0.6214033492,0.5754922206,0.2203056399,0.1206824519,0.365263617
+"London","South DeKalb",TRUE,"Total particle volume",0.7232617127,0.4010977092,0.2371625311,0,0,0
+"London","South DeKalb",TRUE,"Physical model",0.6605397019,0.5154543466,0.2038365958,0.1143566374,0.03319285821,0.2060824556
+"London","South DeKalb",TRUE,"Physical model without additional attenuation",0.6769665035,0.4669032112,0.1812830138,0.06580550204,0.008359641865,0.1320995657
+"London","South DeKalb",TRUE,"Physical model with particle growth",0.6788642703,0.4975617732,0.1904480803,0.09646406404,0.02557639387,0.1806607718
+"London","South DeKalb",TRUE,"Physical model with particle growth and no additional attenuation",0.6960219922,0.4579753898,0.1825881993,0.05687768056,0.006503611494,0.1160303714
+"Rubidoux","South DeKalb",TRUE,"Weather only",0.6834466534,0.6044618278,0.5754922206,0.3626997298,0.2786864351,0.5090854327
+"Rubidoux","South DeKalb",TRUE,"Total particle volume",0.2417676052,0.241762098,0.2371625311,0,0,0
+"Rubidoux","South DeKalb",TRUE,"Physical model",0.2823136428,0.2118570477,0.2038365958,-0.0299050503,-0.06879494839,0.01727230913
+"Rubidoux","South DeKalb",TRUE,"Physical model without additional attenuation",0.2199519924,0.1927319984,0.1812830138,-0.04903009957,-0.07960549617,-0.0191267359
+"Rubidoux","South DeKalb",TRUE,"Physical model with particle growth",0.2418078738,0.2001113002,0.1904480803,-0.04165079781,-0.07370218007,-0.007151994449
+"Rubidoux","South DeKalb",TRUE,"Physical model with particle growth and no additional attenuation",0.2081941945,0.194923613,0.1825881993,-0.046838485,-0.07271831797,-0.02545241275
+"Look Rock","South DeKalb",TRUE,"Weather only",0.7590126253,0.5771350687,0.5754922206,0.2914153963,0.1959406071,0.3956561985
+"Look Rock","South DeKalb",TRUE,"Total particle volume",0.3610791177,0.2857196724,0.2371625311,0,0,0
+"Look Rock","South DeKalb",TRUE,"Physical model",0.2522710317,0.211105392,0.2038365958,-0.07461428047,-0.1240749036,-0.01684902742
+"Look Rock","South DeKalb",TRUE,"Physical model without additional attenuation",0.2430240519,0.1957448158,0.1812830138,-0.0899748566,-0.1289748361,-0.04462676934
+"Look Rock","South DeKalb",TRUE,"Physical model with particle growth",0.2503755687,0.1951262293,0.1904480803,-0.09059344312,-0.1378433166,-0.0397756007
+"Look Rock","South DeKalb",TRUE,"Physical model with particle growth and no additional attenuation",0.253745737,0.195204338,0.1825881993,-0.09051533439,-0.1263844232,-0.05248590273
+"Denver La Casa","South DeKalb",TRUE,"Weather only",0.6455879964,0.6186048308,0.5754922206,0.07140880283,-0.1996627978,0.470967228
+"Denver La Casa","South DeKalb",TRUE,"Total particle volume",0.963241327,0.5471960279,0.2371625311,0,0,0
+"Denver La Casa","South DeKalb",TRUE,"Physical model",0.4702006877,0.3233737237,0.2038365958,-0.2238223042,-0.5245466315,-0.0736542964
+"Denver La Casa","South DeKalb",TRUE,"Physical model without additional attenuation",0.5743701157,0.3419790977,0.1812830138,-0.2052169302,-0.4373610796,-0.09651273555
+"Denver La Casa","South DeKalb",TRUE,"Physical model with particle growth",0.5334904344,0.3256453539,0.1904480803,-0.2215506741,-0.5111170581,-0.08804344064
+"Denver La Casa","South DeKalb",TRUE,"Physical model with particle growth and no additional attenuation",0.6397443405,0.3580882186,0.1825881993,-0.1891078093,-0.4108825911,-0.09210699188
+"Manchester","Denver La Casa",TRUE,"Weather only",1.725010746,1.136751997,1.025851381,0.7375071581,0.3749934442,1.35976688
+"Manchester","Denver La Casa",TRUE,"Total particle volume",0.8146560579,0.3992448389,0.3162901995,0,0,0
+"Manchester","Denver La Casa",TRUE,"Physical model",1.106945012,0.2976665511,0.2088515946,-0.1015782878,-0.2033331088,0.02553602883
+"Manchester","Denver La Casa",TRUE,"Physical model without additional attenuation",0.9637844084,0.2930468574,0.1976929966,-0.1061979815,-0.1745237222,-0.0217935016
+"Manchester","Denver La Casa",TRUE,"Physical model with particle growth",1.075176889,0.2857448608,0.1982699525,-0.1134999782,-0.2073901043,0.0004977009194
+"Manchester","Denver La Casa",TRUE,"Physical model with particle growth and no additional attenuation",0.9386179642,0.2925483523,0.1939195891,-0.1066964867,-0.1689156686,-0.03057222589
+"London","Denver La Casa",TRUE,"Weather only",1.376882015,1.016311099,1.025851381,0.5554099341,0.3563927957,0.8343836431
+"London","Denver La Casa",TRUE,"Total particle volume",1.172964724,0.4609011645,0.3162901995,0,0,0
+"London","Denver La Casa",TRUE,"Physical model",1.715290095,0.595519102,0.2088515946,0.1346179376,0.03280343985,0.2453186019
+"London","Denver La Casa",TRUE,"Physical model without additional attenuation",1.522151573,0.515360564,0.1976929966,0.05445939953,-0.02168175425,0.1341129501
+"London","Denver La Casa",TRUE,"Physical model with particle growth",1.631789447,0.5587229921,0.1982699525,0.09782182768,0.004461189765,0.1986933132
+"London","Denver La Casa",TRUE,"Physical model with particle growth and no additional attenuation",1.459966033,0.4933820881,0.1939195891,0.0324809236,-0.0348384609,0.1032883035
+"Rubidoux","Denver La Casa",TRUE,"Weather only",0.8372791482,0.8309841995,1.025851381,0.4574515581,0.3421412768,0.5740725205
+"Rubidoux","Denver La Casa",TRUE,"Total particle volume",0.476482372,0.3735326414,0.3162901995,0,0,0
+"Rubidoux","Denver La Casa",TRUE,"Physical model",0.3830191935,0.3151220016,0.2088515946,-0.05841063978,-0.09373683723,-0.01610884666
+"Rubidoux","Denver La Casa",TRUE,"Physical model without additional attenuation",0.3880330069,0.31048069,0.1976929966,-0.06305195135,-0.08948951009,-0.03262296736
+"Rubidoux","Denver La Casa",TRUE,"Physical model with particle growth",0.388831946,0.3050531538,0.1982699525,-0.06847948762,-0.09986424007,-0.03151361115
+"Rubidoux","Denver La Casa",TRUE,"Physical model with particle growth and no additional attenuation",0.3991333036,0.307194253,0.1939195891,-0.06633838843,-0.090241314,-0.03815632606
+"Look Rock","Denver La Casa",TRUE,"Weather only",0.9764705623,0.8214907933,1.025851381,0.4756547771,0.3123601935,0.6469046527
+"Look Rock","Denver La Casa",TRUE,"Total particle volume",0.3974436998,0.3458360162,0.3162901995,0,0,0
+"Look Rock","Denver La Casa",TRUE,"Physical model",0.4222458091,0.3315733471,0.2088515946,-0.01426266908,-0.07684099098,0.05591049902
+"Look Rock","Denver La Casa",TRUE,"Physical model without additional attenuation",0.368710133,0.3076687312,0.1976929966,-0.03816728495,-0.09529917803,0.01774777756
+"Look Rock","Denver La Casa",TRUE,"Physical model with particle growth",0.422778926,0.3331928336,0.1982699525,-0.01264318257,-0.07666023937,0.05615068097
+"Look Rock","Denver La Casa",TRUE,"Physical model with particle growth and no additional attenuation",0.3649523926,0.3077863036,0.1939195891,-0.03804971261,-0.09464265758,0.01568480337
+"South DeKalb","Denver La Casa",TRUE,"Weather only",0.8674727764,0.8574994773,1.025851381,0.4771827924,0.3145237683,0.6404484
+"South DeKalb","Denver La Casa",TRUE,"Total particle volume",0.383341348,0.380316685,0.3162901995,0,0,0
+"South DeKalb","Denver La Casa",TRUE,"Physical model",0.3058433819,0.2996922382,0.2088515946,-0.08062444684,-0.1214160043,-0.03072019757
+"South DeKalb","Denver La Casa",TRUE,"Physical model without additional attenuation",0.2952077301,0.2950100704,0.1976929966,-0.08530661463,-0.1130813618,-0.04993203431
+"South DeKalb","Denver La Casa",TRUE,"Physical model with particle growth",0.304277746,0.3008802624,0.1982699525,-0.07943642259,-0.1152250123,-0.03166725482
+"South DeKalb","Denver La Casa",TRUE,"Physical model with particle growth and no additional attenuation",0.303669656,0.3036629097,0.1939195891,-0.07665377524,-0.1032249089,-0.0420963872
+"London","Manchester",FALSE,"Total particle volume",0.638483091,0.3069180533,0.3136308923,0,0,0
+"London","Manchester",FALSE,"Physical model",0.7043890058,0.2703632173,0.2686222855,-0.03655483593,-0.08036017691,0.01281904178
+"London","Manchester",FALSE,"Physical model without additional attenuation",0.6819704279,0.2544689167,0.2561360094,-0.05244913657,-0.0786472992,-0.01957708347
+"London","Manchester",FALSE,"Physical model with particle growth",0.7097651988,0.2594071551,0.2573654466,-0.04751089819,-0.09696825445,0.006647372859
+"London","Manchester",FALSE,"Physical model with particle growth and no additional attenuation",0.6879713217,0.2470724948,0.2470475369,-0.05984555851,-0.09589049554,-0.01877153005
+"Rubidoux","Manchester",FALSE,"Total particle volume",1.646337746,0.3174576875,0.3136308923,0,0,0
+"Rubidoux","Manchester",FALSE,"Physical model",1.651034253,0.2572079622,0.2686222855,-0.06024972525,-0.1082472011,-0.006191976632
+"Rubidoux","Manchester",FALSE,"Physical model without additional attenuation",1.626416003,0.25023517,0.2561360094,-0.0672225175,-0.09659532291,-0.0318032274
+"Rubidoux","Manchester",FALSE,"Physical model with particle growth",1.498532083,0.2459762338,0.2573654466,-0.07148145368,-0.1316268648,-0.01211325454
+"Rubidoux","Manchester",FALSE,"Physical model with particle growth and no additional attenuation",1.504579937,0.2400084189,0.2470475369,-0.07744926855,-0.1201672595,-0.03261320173
+"Look Rock","Manchester",FALSE,"Total particle volume",0.9914124852,0.3090255105,0.3136308923,0,0,0
+"Look Rock","Manchester",FALSE,"Physical model",0.9859829434,0.2649675832,0.2686222855,-0.04405792734,-0.09043100027,0.001676754295
+"Look Rock","Manchester",FALSE,"Physical model without additional attenuation",1.02283798,0.2530113191,0.2561360094,-0.05601419135,-0.08373494989,-0.02646022588
+"Look Rock","Manchester",FALSE,"Physical model with particle growth",1.112944784,0.2460386192,0.2573654466,-0.06298689126,-0.1191694979,-0.003560967599
+"Look Rock","Manchester",FALSE,"Physical model with particle growth and no additional attenuation",1.132528865,0.2399449026,0.2470475369,-0.06908060787,-0.1131115699,-0.01822267183
+"South DeKalb","Manchester",FALSE,"Total particle volume",1.283600321,0.3068922795,0.3136308923,0,0,0
+"South DeKalb","Manchester",FALSE,"Physical model",1.261819298,0.2576249995,0.2686222855,-0.04926728005,-0.09316712424,0.001584555506
+"South DeKalb","Manchester",FALSE,"Physical model without additional attenuation",1.310981933,0.2479280124,0.2561360094,-0.0589642671,-0.08665295871,-0.02422232785
+"South DeKalb","Manchester",FALSE,"Physical model with particle growth",1.235029245,0.2490177505,0.2573654466,-0.05787452908,-0.1121725458,-0.001802465733
+"South DeKalb","Manchester",FALSE,"Physical model with particle growth and no additional attenuation",1.281435796,0.2408480233,0.2470475369,-0.06604425624,-0.1047836302,-0.02579927395
+"Denver La Casa","Manchester",FALSE,"Total particle volume",1.866367945,0.4393421428,0.3136308923,0,0,0
+"Denver La Casa","Manchester",FALSE,"Physical model",1.866878911,0.3678396391,0.2686222855,-0.07150250373,-0.148996381,0.009453097063
+"Denver La Casa","Manchester",FALSE,"Physical model without additional attenuation",1.838959386,0.3729122006,0.2561360094,-0.06642994218,-0.1218083077,-0.004631545126
+"Denver La Casa","Manchester",FALSE,"Physical model with particle growth",1.606895143,0.3483539653,0.2573654466,-0.09098817748,-0.1649023439,-0.01168724388
+"Denver La Casa","Manchester",FALSE,"Physical model with particle growth and no additional attenuation",1.627351611,0.3530461139,0.2470475369,-0.08629602892,-0.1443218124,-0.02399249927
+"Manchester","London",FALSE,"Total particle volume",0.6446670429,0.308531064,0.3208220465,0,0,0
+"Manchester","London",FALSE,"Physical model",0.8359768123,0.3391740007,0.3441005047,0.03064293666,-0.008569336572,0.07018436635
+"Manchester","London",FALSE,"Physical model without additional attenuation",0.7703785752,0.3110015033,0.3218864779,0.002470439318,-0.02668462639,0.03029018119
+"Manchester","London",FALSE,"Physical model with particle growth",0.8372294182,0.3280981948,0.333273509,0.01956713082,-0.0202118259,0.05728173656
+"Manchester","London",FALSE,"Physical model with particle growth and no additional attenuation",0.779146576,0.3010670103,0.3104906838,-0.007464053742,-0.0384941181,0.02195417097
+"Rubidoux","London",FALSE,"Total particle volume",1.011689953,0.3211027716,0.3208220465,0,0,0
+"Rubidoux","London",FALSE,"Physical model",0.9089418724,0.3459070784,0.3441005047,0.02480430672,-0.01064848461,0.05588117017
+"Rubidoux","London",FALSE,"Physical model without additional attenuation",0.9169162006,0.3203938863,0.3218864779,-0.0007088853263,-0.02748136217,0.0239198177
+"Rubidoux","London",FALSE,"Physical model with particle growth",0.7773086659,0.3289521952,0.333273509,0.007849423557,-0.02891514,0.03863760302
+"Rubidoux","London",FALSE,"Physical model with particle growth and no additional attenuation",0.8072762129,0.30504984,0.3104906838,-0.01605293163,-0.04538754624,0.00900671124
+"Look Rock","London",FALSE,"Total particle volume",0.5191342248,0.3101020821,0.3208220465,0,0,0
+"Look Rock","London",FALSE,"Physical model",0.4262129848,0.326383395,0.3441005047,0.01628131284,-0.02360939682,0.04889108943
+"Look Rock","London",FALSE,"Physical model without additional attenuation",0.4640373976,0.3048913421,0.3218864779,-0.005210740044,-0.03583033393,0.02153443484
+"Look Rock","London",FALSE,"Physical model with particle growth",0.4506982527,0.3300484918,0.333273509,0.01994640969,-0.05399758163,0.06410142642
+"Look Rock","London",FALSE,"Physical model with particle growth and no additional attenuation",0.4795286396,0.304753294,0.3104906838,-0.005348788122,-0.06946795276,0.03777926959
+"South DeKalb","London",FALSE,"Total particle volume",0.75093487,0.3084828926,0.3208220465,0,0,0
+"South DeKalb","London",FALSE,"Physical model",0.603716248,0.3326140064,0.3441005047,0.02413111386,-0.008990105354,0.05818246709
+"South DeKalb","London",FALSE,"Physical model without additional attenuation",0.6667790588,0.3097171875,0.3218864779,0.001234294967,-0.02551319636,0.02811166776
+"South DeKalb","London",FALSE,"Physical model with particle growth",0.5855831622,0.318917946,0.333273509,0.01043505346,-0.02484298468,0.04157037649
+"South DeKalb","London",FALSE,"Physical model with particle growth and no additional attenuation",0.6440676924,0.2963656554,0.3104906838,-0.01211723717,-0.04083476268,0.01409382287
+"Denver La Casa","London",FALSE,"Total particle volume",1.006288499,0.4505199438,0.3208220465,0,0,0
+"Denver La Casa","London",FALSE,"Physical model",0.8763772263,0.505071082,0.3441005047,0.05455113817,-0.0238964526,0.1263217507
+"Denver La Casa","London",FALSE,"Physical model without additional attenuation",0.8841060981,0.4718674412,0.3218864779,0.02134749741,-0.03588188682,0.07636435715
+"Denver La Casa","London",FALSE,"Physical model with particle growth",0.6723277799,0.4803263339,0.333273509,0.02980639013,-0.04258740506,0.0970130737
+"Denver La Casa","London",FALSE,"Physical model with particle growth and no additional attenuation",0.7066081889,0.4529264196,0.3104906838,0.002406475771,-0.05444832989,0.05624528918
+"Manchester","Rubidoux",FALSE,"Total particle volume",1.441006994,0.3013889582,0.3045459104,0,0,0
+"Manchester","Rubidoux",FALSE,"Physical model",1.597570827,0.2512729775,0.2616805883,-0.05011598075,-0.07589414168,-0.0254107794
+"Manchester","Rubidoux",FALSE,"Physical model without additional attenuation",1.536014999,0.2400616101,0.2500990899,-0.06132734811,-0.08301741399,-0.04196781702
+"Manchester","Rubidoux",FALSE,"Physical model with particle growth",1.487040793,0.2166776345,0.2254602227,-0.0847113237,-0.1135610049,-0.05778029376
+"Manchester","Rubidoux",FALSE,"Physical model with particle growth and no additional attenuation",1.462156565,0.2099889141,0.2198760801,-0.09140004408,-0.1187252112,-0.06865463479
+"London","Rubidoux",FALSE,"Total particle volume",0.888370972,0.3029233352,0.3045459104,0,0,0
+"London","Rubidoux",FALSE,"Physical model",0.7489789862,0.2742854978,0.2616805883,-0.02863783742,-0.06076483912,0.007462574791
+"London","Rubidoux",FALSE,"Physical model without additional attenuation",0.7774925252,0.2561326673,0.2500990899,-0.04679066798,-0.06878502736,-0.02046534206
+"London","Rubidoux",FALSE,"Physical model with particle growth",0.6450849053,0.2357559327,0.2254602227,-0.0671674025,-0.09334570241,-0.03505405799
+"London","Rubidoux",FALSE,"Physical model with particle growth and no additional attenuation",0.6902332763,0.2246505067,0.2198760801,-0.07827282855,-0.09657215501,-0.05527224139
+"Look Rock","Rubidoux",FALSE,"Total particle volume",0.4882201971,0.3130805628,0.3045459104,0,0,0
+"Look Rock","Rubidoux",FALSE,"Physical model",0.5219671231,0.2666956251,0.2616805883,-0.0463849377,-0.07612688221,-0.01588837329
+"Look Rock","Rubidoux",FALSE,"Physical model without additional attenuation",0.4681240904,0.2535417359,0.2500990899,-0.05953882692,-0.0820581208,-0.0355729416
+"Look Rock","Rubidoux",FALSE,"Physical model with particle growth",0.4562724001,0.2166889833,0.2254602227,-0.09639157945,-0.1566298949,-0.04497584116
+"Look Rock","Rubidoux",FALSE,"Physical model with particle growth and no additional attenuation",0.4302622247,0.2093518329,0.2198760801,-0.1037287298,-0.1587060744,-0.04928559187
+"South DeKalb","Rubidoux",FALSE,"Total particle volume",0.3388917783,0.3024531702,0.3045459104,0,0,0
+"South DeKalb","Rubidoux",FALSE,"Physical model",0.3758088412,0.2547943383,0.2616805883,-0.04765883189,-0.07336301307,-0.01875896
+"South DeKalb","Rubidoux",FALSE,"Physical model without additional attenuation",0.3218792965,0.2411516531,0.2500990899,-0.06130151707,-0.08340944041,-0.04051089523
+"South DeKalb","Rubidoux",FALSE,"Physical model with particle growth",0.2745473889,0.2213737028,0.2254602227,-0.0810794674,-0.1076000585,-0.05329639694
+"South DeKalb","Rubidoux",FALSE,"Physical model with particle growth and no additional attenuation",0.2476870088,0.2138165819,0.2198760801,-0.0886365883,-0.1126516841,-0.06703422751
+"Denver La Casa","Rubidoux",FALSE,"Total particle volume",0.5408032478,0.3715822964,0.3045459104,0,0,0
+"Denver La Casa","Rubidoux",FALSE,"Physical model",0.5817318941,0.3603348215,0.2616805883,-0.0112474749,-0.07768538126,0.05126559755
+"Denver La Casa","Rubidoux",FALSE,"Physical model without additional attenuation",0.5632834866,0.3484020114,0.2500990899,-0.02318028504,-0.07029214967,0.02475241708
+"Denver La Casa","Rubidoux",FALSE,"Physical model with particle growth",0.6322914511,0.3431785705,0.2254602227,-0.02840372593,-0.08976002801,0.03023917895
+"Denver La Casa","Rubidoux",FALSE,"Physical model with particle growth and no additional attenuation",0.6105223149,0.3355572809,0.2198760801,-0.03602501555,-0.08146270479,0.01103819258
+"Manchester","Look Rock",FALSE,"Total particle volume",1.129668082,0.5669730696,0.5842505905,0,0,0
+"Manchester","Look Rock",FALSE,"Physical model",1.139665867,0.5171310419,0.5278704934,-0.04984202763,-0.08023748589,-0.02005365708
+"Manchester","Look Rock",FALSE,"Physical model without additional attenuation",1.163855459,0.5167261612,0.5290092547,-0.05024690834,-0.07338930361,-0.02706955837
+"Manchester","Look Rock",FALSE,"Physical model with particle growth",1.163652219,0.4361239956,0.4488375314,-0.1308490739,-0.1706242756,-0.09060999355
+"Manchester","Look Rock",FALSE,"Physical model with particle growth and no additional attenuation",1.180931779,0.4507219452,0.4635292486,-0.1162511244,-0.1453738717,-0.08678473253
+"London","Look Rock",FALSE,"Total particle volume",0.7005218074,0.5666661393,0.5842505905,0,0,0
+"London","Look Rock",FALSE,"Physical model",0.5846207757,0.5129169193,0.5278704934,-0.05374921995,-0.08245283244,-0.02083852811
+"London","Look Rock",FALSE,"Physical model without additional attenuation",0.6228319373,0.514238943,0.5290092547,-0.0524271963,-0.07332565739,-0.02921094312
+"London","Look Rock",FALSE,"Physical model with particle growth",0.5542534814,0.4448436986,0.4488375314,-0.1218224407,-0.1658039049,-0.06992229146
+"London","Look Rock",FALSE,"Physical model with particle growth and no additional attenuation",0.5965848088,0.4563194635,0.4635292486,-0.1103466758,-0.1420069387,-0.07348663049
+"Rubidoux","Look Rock",FALSE,"Total particle volume",0.8042786284,0.5771412698,0.5842505905,0,0,0
+"Rubidoux","Look Rock",FALSE,"Physical model",0.7909224786,0.5202334607,0.5278704934,-0.05690780901,-0.08594498589,-0.02271496639
+"Rubidoux","Look Rock",FALSE,"Physical model without additional attenuation",0.7427306379,0.5212952786,0.5290092547,-0.05584599116,-0.08008411177,-0.02861945629
+"Rubidoux","Look Rock",FALSE,"Physical model with particle growth",0.5893577083,0.4360940638,0.4488375314,-0.141047206,-0.1843478978,-0.0894466855
+"Rubidoux","Look Rock",FALSE,"Physical model with particle growth and no additional attenuation",0.5876892729,0.4505121044,0.4635292486,-0.1266291653,-0.1613738568,-0.08841914479
+"South DeKalb","Look Rock",FALSE,"Total particle volume",0.6290943107,0.5667529066,0.5842505905,0,0,0
+"South DeKalb","Look Rock",FALSE,"Physical model",0.5693026747,0.5143737961,0.5278704934,-0.05237911048,-0.08133669243,-0.02170254095
+"South DeKalb","Look Rock",FALSE,"Physical model without additional attenuation",0.5739110015,0.5161320379,0.5290092547,-0.05062086865,-0.07392128541,-0.02697468574
+"South DeKalb","Look Rock",FALSE,"Physical model with particle growth",0.4709543917,0.4383658826,0.4488375314,-0.128387024,-0.1699967396,-0.08323904092
+"South DeKalb","Look Rock",FALSE,"Physical model with particle growth and no additional attenuation",0.4920677499,0.4521323356,0.4635292486,-0.114620571,-0.1457782127,-0.08182752283
+"Denver La Casa","Look Rock",FALSE,"Total particle volume",0.8485656584,0.6591132663,0.5842505905,0,0,0
+"Denver La Casa","Look Rock",FALSE,"Physical model",0.8280929191,0.6154066242,0.5278704934,-0.0437066421,-0.1001295718,0.01628281691
+"Denver La Casa","Look Rock",FALSE,"Physical model without additional attenuation",0.7737789914,0.6115310394,0.5290092547,-0.04758222692,-0.09295509011,-0.003604536747
+"Denver La Casa","Look Rock",FALSE,"Physical model with particle growth",0.5467440243,0.4970023669,0.4488375314,-0.1621108994,-0.2296032649,-0.0959007171
+"Denver La Casa","Look Rock",FALSE,"Physical model with particle growth and no additional attenuation",0.5541815242,0.5094137576,0.4635292486,-0.1496995087,-0.202970201,-0.100692158
+"Manchester","South DeKalb",FALSE,"Total particle volume",1.277229652,0.2376730406,0.2465005644,0,0,0
+"Manchester","South DeKalb",FALSE,"Physical model",1.304656954,0.2011372368,0.2115160898,-0.03653580381,-0.05895320781,-0.008614031773
+"Manchester","South DeKalb",FALSE,"Physical model without additional attenuation",1.314251172,0.1839195214,0.1938155713,-0.05375351919,-0.06930536748,-0.0348007183
+"Manchester","South DeKalb",FALSE,"Physical model with particle growth",1.308711857,0.1913157119,0.1999246086,-0.04635732875,-0.07580833242,-0.01695031195
+"Manchester","South DeKalb",FALSE,"Physical model with particle growth and no additional attenuation",1.326396164,0.1795687075,0.1887358761,-0.05810433311,-0.08179730133,-0.03545818986
+"London","South DeKalb",FALSE,"Total particle volume",0.7230104566,0.2376609124,0.2465005644,0,0,0
+"London","South DeKalb",FALSE,"Physical model",0.4957343286,0.2049335095,0.2115160898,-0.03272740293,-0.05308751888,-0.008097947094
+"London","South DeKalb",FALSE,"Physical model without additional attenuation",0.5734611908,0.1872639623,0.1938155713,-0.05039695014,-0.06456226113,-0.03269475504
+"London","South DeKalb",FALSE,"Physical model with particle growth",0.4927588794,0.1918303893,0.1999246086,-0.04583052316,-0.06890275441,-0.01810771805
+"London","South DeKalb",FALSE,"Physical model with particle growth and no additional attenuation",0.5679721256,0.1804274697,0.1887358761,-0.05723344275,-0.0753298444,-0.03648440594
+"Rubidoux","South DeKalb",FALSE,"Total particle volume",0.3050701209,0.2446530606,0.2465005644,0,0,0
+"Rubidoux","South DeKalb",FALSE,"Physical model",0.3609405061,0.2028080854,0.2115160898,-0.04184497523,-0.06809085734,-0.01625125244
+"Rubidoux","South DeKalb",FALSE,"Physical model without additional attenuation",0.2958376712,0.1860302599,0.1938155713,-0.05862280076,-0.07624569535,-0.04084899286
+"Rubidoux","South DeKalb",FALSE,"Physical model with particle growth",0.2612088294,0.1916155163,0.1999246086,-0.05303754432,-0.08080352109,-0.02391316779
+"Rubidoux","South DeKalb",FALSE,"Physical model with particle growth and no additional attenuation",0.227289788,0.1809641333,0.1887358761,-0.06368892729,-0.0843021627,-0.04224337376
+"Look Rock","South DeKalb",FALSE,"Total particle volume",0.3335402077,0.2386921534,0.2465005644,0,0,0
+"Look Rock","South DeKalb",FALSE,"Physical model",0.280194573,0.2025607776,0.2115160898,-0.03613137588,-0.05902504862,-0.01259307229
+"Look Rock","South DeKalb",FALSE,"Physical model without additional attenuation",0.2724234258,0.1864270696,0.1938155713,-0.05226508387,-0.0690333342,-0.03562219397
+"Look Rock","South DeKalb",FALSE,"Physical model with particle growth",0.2941021136,0.1920156498,0.1999246086,-0.0466765036,-0.08714174539,-0.01165715363
+"Look Rock","South DeKalb",FALSE,"Physical model with particle growth and no additional attenuation",0.2994665891,0.1808493891,0.1887358761,-0.05784276433,-0.09171776731,-0.02846074051
+"Denver La Casa","South DeKalb",FALSE,"Total particle volume",0.3471993449,0.3218056955,0.2465005644,0,0,0
+"Denver La Casa","South DeKalb",FALSE,"Physical model",0.2872776339,0.2850860914,0.2115160898,-0.03671960413,-0.08691440103,0.01273912928
+"Denver La Casa","South DeKalb",FALSE,"Physical model without additional attenuation",0.2920205659,0.2696711343,0.1938155713,-0.05213456119,-0.0908129086,-0.01453425315
+"Denver La Casa","South DeKalb",FALSE,"Physical model with particle growth",0.3848389411,0.2791231293,0.1999246086,-0.04268256619,-0.09359282013,0.00766285
+"Denver La Casa","South DeKalb",FALSE,"Physical model with particle growth and no additional attenuation",0.401103218,0.2694318948,0.1887358761,-0.05237380074,-0.09120345467,-0.01055442429
+"Manchester","Denver La Casa",FALSE,"Total particle volume",1.383743434,0.4061667195,0.3631510588,0,0,0
+"Manchester","Denver La Casa",FALSE,"Physical model",1.44019483,0.3308107262,0.2920415615,-0.07535599329,-0.1087252509,-0.03641611911
+"Manchester","Denver La Casa",FALSE,"Physical model without additional attenuation",1.402181357,0.3302475875,0.2832380028,-0.07591913197,-0.09894795228,-0.04712111282
+"Manchester","Denver La Casa",FALSE,"Physical model with particle growth",1.259176781,0.2980061286,0.2523596263,-0.1081605909,-0.14285749,-0.06491391802
+"Manchester","Denver La Casa",FALSE,"Physical model with particle growth and no additional attenuation",1.262871184,0.3041596844,0.2534698943,-0.1020070351,-0.1263409576,-0.07009500096
+"London","Denver La Casa",FALSE,"Total particle volume",0.8576800415,0.4083830318,0.3631510588,0,0,0
+"London","Denver La Casa",FALSE,"Physical model",0.717392182,0.3741647783,0.2920415615,-0.03421825351,-0.070720808,0.008554720133
+"London","Denver La Casa",FALSE,"Physical model without additional attenuation",0.7334423947,0.3594041085,0.2832380028,-0.04897892333,-0.07276707062,-0.01917390486
+"London","Denver La Casa",FALSE,"Physical model with particle growth",0.5639484201,0.3433728748,0.2523596263,-0.065010157,-0.1003608482,-0.023747232
+"London","Denver La Casa",FALSE,"Physical model with particle growth and no additional attenuation",0.6018715923,0.336791246,0.2534698943,-0.07159178586,-0.09554885135,-0.04085903129
+"Rubidoux","Denver La Casa",FALSE,"Total particle volume",0.4118972315,0.3771265788,0.3631510588,0,0,0
+"Rubidoux","Denver La Casa",FALSE,"Physical model",0.3773842801,0.3218547259,0.2920415615,-0.05527185287,-0.09189495399,-0.01645400973
+"Rubidoux","Denver La Casa",FALSE,"Physical model without additional attenuation",0.3673859649,0.3143882039,0.2832380028,-0.0627383749,-0.08654457429,-0.03445693268
+"Rubidoux","Denver La Casa",FALSE,"Physical model with particle growth",0.3885182036,0.2966094029,0.2523596263,-0.08051717584,-0.1182814719,-0.04165376245
+"Rubidoux","Denver La Casa",FALSE,"Physical model with particle growth and no additional attenuation",0.3804168673,0.2965460523,0.2534698943,-0.08058052643,-0.1058412808,-0.05200550535
+"Look Rock","Denver La Casa",FALSE,"Total particle volume",0.5312483026,0.4211458483,0.3631510588,0,0,0
+"Look Rock","Denver La Casa",FALSE,"Physical model",0.500580782,0.3639950352,0.2920415615,-0.05715081309,-0.0921092815,-0.01858897317
+"Look Rock","Denver La Casa",FALSE,"Physical model without additional attenuation",0.4601120158,0.3558075151,0.2832380028,-0.0653383332,-0.0911693522,-0.03675969164
+"Look Rock","Denver La Casa",FALSE,"Physical model with particle growth",0.3293451913,0.2948879774,0.2523596263,-0.1262578709,-0.1640315738,-0.08197776037
+"Look Rock","Denver La Casa",FALSE,"Physical model with particle growth and no additional attenuation",0.3278679205,0.2970540007,0.2534698943,-0.1240918476,-0.1523088833,-0.09161000034
+"South DeKalb","Denver La Casa",FALSE,"Total particle volume",0.4137362199,0.407715307,0.3631510588,0,0,0
+"South DeKalb","Denver La Casa",FALSE,"Physical model",0.3651508804,0.3425592858,0.2920415615,-0.06515602121,-0.09954012507,-0.02689671057
+"South DeKalb","Denver La Casa",FALSE,"Physical model without additional attenuation",0.3396710944,0.3333181486,0.2832380028,-0.07439715841,-0.09755768487,-0.04914568764
+"South DeKalb","Denver La Casa",FALSE,"Physical model with particle growth",0.3211806574,0.3185907437,0.2523596263,-0.08912456329,-0.1253062464,-0.04820816581
+"South DeKalb","Denver La Casa",FALSE,"Physical model with particle growth and no additional attenuation",0.3245567463,0.3173110503,0.2534698943,-0.09040425672,-0.1146341825,-0.06023184691

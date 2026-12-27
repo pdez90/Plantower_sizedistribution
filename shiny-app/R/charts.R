@@ -36,36 +36,37 @@ chart_map <- function(country, chosen, narrow = FALSE) {
 sites_with_ratio <- function() { d <- TAB$sites[!is.na(TAB$sites$ratio_median), ]; d[order(d$country != "US", -d$ratio_median), ] }
 chart_ratio <- function(chosen, narrow = FALSE) {
   d <- sites_with_ratio(); r <- rows_of(d$site); d$y <- r[d$site]; d$x <- d$ratio_median
-  d$tip <- tip_html(d$site, `Typical day` = paste(num(d$ratio_median, 2), "times the reference"), `Middle half of days` = paste(num(d$ratio_q25, 2), "to", num(d$ratio_q75, 2)), `9 in 10 days` = paste(num(d$ratio_q05, 2), "to", num(d$ratio_q95, 2)), Days = d$days)
+  d$tip <- tip_html(d$site, Median = paste(num(d$ratio_median, 2), "times the reference"), `Middle half of days` = paste(num(d$ratio_q25, 2), "to", num(d$ratio_q75, 2)), `9 in 10 days` = paste(num(d$ratio_q05, 2), "to", num(d$ratio_q95, 2)), Days = d$days)
   p <- ggplot(d, aes(x, y)) + geom_vline(xintercept = 1, colour = INK2, linetype = "42", linewidth = .6) + geom_segment(aes(x = ratio_q05, xend = ratio_q95, yend = y), colour = "#9dc8f7", linewidth = .9) + geom_segment(aes(x = ratio_q25, xend = ratio_q75, yend = y), colour = BLUE, linewidth = 4.2) +
     geom_point(shape = 21, size = 4.2, fill = "white", colour = INK, stroke = 1.1) + annotate("text", x = 1, y = max(r) + .5, label = if (narrow) "Equal" else "Same as the reference", hjust = -.04, size = 3.5, colour = INK2) +
     scale_x_continuous(trans = "log2", breaks = c(.5, 1, 1.5, 2), labels = if (narrow) c("0.5", "1", "", "2") else c("0.5", "1", "1.5", "2")) + scale_y_continuous(breaks = unname(r), labels = names(r), limits = c(.45, max(r) + .75), expand = c(0, 0)) + labs(x = if (narrow) "Reading / reference" else "PurpleAir reading divided by the reference", y = NULL) + look()
   list(plot = p, points = d)
 }
 chart_mix <- function(narrow = FALSE) {
-  d <- sites_with_ratio(); r <- rows_of(d$site); k <- c(Organics = "organics", Sulfate = "sulfate", Nitrate = "nitrate")
+  d <- sites_with_ratio(); r <- rows_of(d$site); k <- c(`Organic aerosol` = "organics", Sulfate = "sulfate", Nitrate = "nitrate")
   l <- do.call(rbind, lapply(seq_along(k), function(i) data.frame(site = d$site, y = r[d$site], part = names(k)[i], v = d[[k[i]]], from = if (i > 1) rowSums(d[k[seq_len(i - 1)]]) else 0)))
   l$x <- 100 * (l$from + l$v / 2); l$part <- factor(l$part, rev(names(k))); l$tip <- paste0("<strong>", l$site, "</strong><br>", l$part, ": ", pct(l$v))
-  p <- ggplot(l, aes(100 * v, y, fill = part)) + geom_col(orientation = "y", width = .58, colour = "white", linewidth = .9) + geom_text(data = l[l$v > (if (narrow) .125 else .1), ], aes(x = x, label = pct(v)), size = 3.5, colour = ifelse(l$part[l$v > (if (narrow) .125 else .1)] == "Organics", "white", INK)) +
-    scale_fill_manual(values = c(Organics = "#1757ac", Sulfate = ORANGE, Nitrate = AQUA), breaks = names(k)) + scale_x_continuous(expand = expansion(mult = c(0, .02)), labels = function(v) paste0(v, "%")) + y_rows(r) + labs(x = "Average share by mass", y = NULL) + look() + legend_rows(FALSE)
+  p <- ggplot(l, aes(100 * v, y, fill = part)) + geom_col(orientation = "y", width = .58, colour = "white", linewidth = .9) + geom_text(data = l[l$v > (if (narrow) .125 else .1), ], aes(x = x, label = pct(v)), size = 3.5, colour = ifelse(l$part[l$v > (if (narrow) .125 else .1)] == "Organic aerosol", "white", INK)) +
+    scale_fill_manual(values = c(`Organic aerosol` = "#1757ac", Sulfate = ORANGE, Nitrate = AQUA), breaks = names(k)) + scale_x_continuous(expand = expansion(mult = c(0, .02)), labels = function(v) paste0(v, "%")) + y_rows(r) + labs(x = "Average share by mass", y = NULL) + look() + legend_rows(FALSE)
   list(plot = p, points = l)
 }
 
 # What the sensor sees
 x_diameter <- function(lim = c(.05, 5)) scale_x_log10(breaks = c(.05, .1, .2, .3, .5, 1, 2.5, 5), labels = c("0.05", "0.1", "0.2", "", "0.5", "1", "2.5", "5"), limits = lim, expand = expansion(mult = .01))
 chart_response <- function(diameter, narrow = FALSE) {
-  d <- TAB$response_curve; m <- max(d$with_loss); k <- c("Published model, as we read it" = "with_loss", "Same, small particles counted in full" = "without_loss")
+  d <- TAB$response_curve; m <- max(d$with_loss); k <- c("With additional attenuation of small particles" = "with_loss", "No additional attenuation" = "without_loss")
   l <- do.call(rbind, lapply(names(k), function(n) data.frame(x = d$diameter_um, y = 100 * d[[k[n]]] / m, series = n))); l$series <- factor(l$series, names(k))
   l$tip <- tip_html(paste(formatC(l$x, digits = 2, format = "fg", flag = "#"), UM), Response = paste0(num(l$y, 0), "% of the peak"))
+  short <- if (narrow) c("With additional attenuation", "No additional attenuation") else names(k)
   here <- l[l$series == names(k)[1], ]; here <- here[which.min(abs(log(here$x / diameter))), ]
   p <- ggplot(l, aes(x, y, colour = series, linetype = series)) + geom_vline(xintercept = diameter, colour = "#b9b9b9", linewidth = .5) + geom_line(linewidth = 1) + geom_point(data = here, size = 5, shape = 21, fill = BLUE, colour = "white", stroke = 1.2, show.legend = FALSE) +
-    scale_colour_manual(values = c(BLUE, ORANGE)) + scale_linetype_manual(values = c("solid", "31")) + x_diameter() + scale_y_continuous(expand = expansion(mult = c(.01, .06)), labels = function(v) paste0(v, "%")) +
+    scale_colour_manual(values = c(BLUE, ORANGE), labels = short) + scale_linetype_manual(values = c("solid", "31"), labels = short) + x_diameter() + scale_y_continuous(expand = expansion(mult = c(.01, .06)), labels = function(v) paste0(v, "%")) +
     labs(x = paste0("Particle diameter (", UM, ")"), y = "Response, % of the peak") + look() + theme(panel.grid.major.y = element_line(colour = GRID, linewidth = .35), panel.grid.major.x = element_blank()) + guides(colour = guide_legend(ncol = if (narrow) 1 else 2), linetype = guide_legend(ncol = if (narrow) 1 else 2))
   list(plot = p, points = l)
 }
 response_at <- function(x, column = "with_loss") approx(log(TAB$response_curve$diameter_um), TAB$response_curve[[column]], log(x), rule = 2)$y
 chart_seen <- function(site, narrow = FALSE) {
-  d <- pick(TAB$typical_sizes, site = site); s <- d$volume_share * response_at(d$diameter_um); k <- c("Where the particle volume is", "Where the sensor's signal comes from")
+  d <- pick(TAB$typical_sizes, site = site); s <- d$volume_share * response_at(d$diameter_um); k <- c("Particle volume", "Predicted optical signal")
   l <- rbind(data.frame(x = d$diameter_um, y = d$volume_share / sum(d$volume_share), series = k[1]), data.frame(x = d$diameter_um, y = s / sum(s), series = k[2])); l$series <- factor(l$series, k); l$y <- 100 * l$y
   l$tip <- tip_html(paste(formatC(l$x, digits = 2, format = "fg", flag = "#"), UM), Share = paste0(num(l$y, 1), "%"))
   p <- ggplot(l, aes(x, y, colour = series, fill = series)) + geom_area(position = "identity", alpha = .12, linewidth = 1) + scale_colour_manual(values = c(AQUA, BLUE)) + scale_fill_manual(values = c(AQUA, BLUE)) +
@@ -77,7 +78,7 @@ chart_seen <- function(site, narrow = FALSE) {
 mix_signal <- function(center, spread) { d <- TAB$response_curve; d <- d[d$diameter_um <= 2.5, ]; w <- dnorm(log(d$diameter_um), log(center), log(spread)); sum(w * d$with_loss) / sum(w) }
 REF_MIX <- c(center = .35, spread = 1.7)
 chart_mixes <- function(center, spread, narrow = FALSE) {
-  d <- TAB$response_curve$diameter_um; d <- d[d <= 2.5]; k <- c("Your mix", "Comparison mix"); f <- function(c0, s0) { w <- dnorm(log(d), log(c0), log(s0)); 100 * w / sum(w) }
+  d <- TAB$response_curve$diameter_um; d <- d[d <= 2.5]; k <- c("Your distribution", "Comparison"); f <- function(c0, s0) { w <- dnorm(log(d), log(c0), log(s0)); 100 * w / sum(w) }
   l <- rbind(data.frame(x = d, y = f(center, spread), series = k[1]), data.frame(x = d, y = f(REF_MIX[["center"]], REF_MIX[["spread"]]), series = k[2])); l$series <- factor(l$series, k)
   l$tip <- tip_html(paste(formatC(l$x, digits = 2, format = "fg", flag = "#"), UM), Share = paste0(num(l$y, 1), "%"))
   p <- ggplot(l, aes(x, y, colour = series, fill = series)) + geom_area(position = "identity", alpha = .12, linewidth = 1) + scale_colour_manual(values = c(BLUE, "#8a8a8a")) + scale_fill_manual(values = c(BLUE, "#8a8a8a")) + x_diameter(c(.05, 2.5)) + scale_y_continuous(expand = expansion(mult = c(0, .06)), labels = NULL) +
@@ -86,21 +87,21 @@ chart_mixes <- function(center, spread, narrow = FALSE) {
 }
 
 # Testing the model
-PRED <- c("Amount of particles", "Sensor model", "Model without small-particle loss")
+PRED <- c("Total particle volume", "Physical model", "Physical model without additional attenuation")
 chart_local <- function(narrow = FALSE) {
   d <- pick(TAB$model_local, predictor = PRED); r <- rows_of(d$site); d$predictor <- factor(d$predictor, PRED); d$y <- r[d$site] + c(.2, 0, -.2)[d$predictor]; d$x <- 100 * d$explained
-  d$tip <- tip_html(d$site, Predictor = d$predictor, `Variation explained` = pct(d$explained), Days = d$days)
-  p <- ggplot(d, aes(x, y, colour = predictor, shape = predictor)) + geom_hline(yintercept = seq_along(r), colour = GRID, linewidth = .35) + geom_point(size = DOT) + scale_colour_manual(values = c(AQUA, BLUE, ORANGE)) + scale_shape_manual(values = c(15, 16, 17)) +
+  d$tip <- tip_html(d$site, Predictor = d$predictor, `Variation explained` = pct(d$explained), Days = d$days); short <- if (narrow) c(PRED[1:2], "No additional attenuation") else PRED
+  p <- ggplot(d, aes(x, y, colour = predictor, shape = predictor)) + geom_hline(yintercept = seq_along(r), colour = GRID, linewidth = .35) + geom_point(size = DOT) + scale_colour_manual(values = c(AQUA, BLUE, ORANGE), labels = short) + scale_shape_manual(values = c(15, 16, 17), labels = short) +
     scale_x_continuous(labels = function(v) paste0(v, "%")) + y_rows(r) + labs(x = if (narrow) "Variation explained" else "Variation in daily readings explained", y = NULL) + look() + legend_rows(narrow)
   list(plot = p, points = d)
 }
 chart_midpoint <- function(narrow = FALSE) {
-  d <- TAB$small_particles; k <- c("Water uptake included" = TRUE, "Water uptake left out" = FALSE); d$series <- factor(names(k)[match(d$growth, k)], names(k)); d$x <- d$midpoint_um; d$y <- 100 * (d$relative_error - 1)
+  d <- TAB$small_particles; k <- c("Particle growth included" = TRUE, "Particle growth left out" = FALSE); d$series <- factor(names(k)[match(d$growth, k)], names(k)); d$x <- d$midpoint_um; d$y <- 100 * (d$relative_error - 1)
   d$tip <- tip_html(paste("Midpoint", num(d$x, 3), UM), Error = paste0(signed(d$y, 1), "%")); b <- d[d$growth & d$midpoint_um >= d$lowest & d$midpoint_um <= d$highest, ]
   p <- ggplot(d, aes(x, y, colour = series)) + annotate("rect", xmin = min(b$x), xmax = max(b$x), ymin = -Inf, ymax = Inf, fill = BLUE, alpha = .08) + geom_hline(yintercept = 0, colour = INK2, linewidth = .5) + geom_vline(xintercept = .25, colour = INK2, linetype = "42", linewidth = .6) +
-    annotate("text", x = .253, y = 21, label = if (narrow) "Our reading\nof the model" else "Midpoint in our reading\nof the published model", hjust = 0, vjust = 1, size = 3.5, colour = INK2, lineheight = .95) + geom_line(linewidth = 1) + geom_point(data = b[b$midpoint_um == b$best, ], size = 5, shape = 21, fill = BLUE, colour = "white", stroke = 1.2, show.legend = FALSE) +
+    annotate("text", x = .253, y = 21, label = if (narrow) "Published,\nas we read it" else "Midpoint in our reconstruction\nof the published response", hjust = 0, vjust = 1, size = 3.5, colour = INK2, lineheight = .95) + geom_line(linewidth = 1) + geom_point(data = b[b$midpoint_um == b$best, ], size = 5, shape = 21, fill = BLUE, colour = "white", stroke = 1.2, show.legend = FALSE) +
     scale_colour_manual(values = c(BLUE, ORANGE)) + scale_y_continuous(labels = function(v) paste0(ifelse(v > 0, "+", ""), minus_axis(v), "%")) + scale_x_continuous(breaks = seq(.15, .3, .05)) +
-    labs(x = paste0(if (narrow) "Midpoint (" else "Diameter at which half the signal is kept (", UM, ")"), y = "Error compared with no loss") + look() + theme(panel.grid.major.y = element_line(colour = GRID, linewidth = .35), panel.grid.major.x = element_blank()) + legend_rows(narrow)
+    labs(x = paste0(if (narrow) "Midpoint (" else "Diameter at which the additional reduction reaches 50% (", UM, ")"), y = "Change in prediction error") + look() + theme(panel.grid.major.y = element_line(colour = GRID, linewidth = .35), panel.grid.major.x = element_blank()) + legend_rows(narrow)
   list(plot = p, points = d)
 }
 six_order <- c("Rubidoux", "Look Rock", "South DeKalb", "Denver La Casa", "Manchester", "London")
@@ -119,7 +120,7 @@ ADDED <- c("Particle size", "Composition", "Size and composition")
 chart_added <- function(question, narrow = FALSE) {
   d <- pick(TAB$explain_and_correct, question = question); k <- if (question == "explain") 100 else 1; r <- rows_of(d$site); d$added <- factor(d$added, ADDED); d$y <- r[d$site] + c(.24, 0, -.24)[d$added]; for (v in c("change", "lo", "hi")) d[[v]] <- k * d[[v]]; d$x <- d$change
   dg <- if (question == "explain") 0 else 2; unit <- if (question == "explain") "points" else UNIT
-  d$tip <- tip_html(d$site, Added = d$added, Change = paste(signed(d$change, dg), unit), `95% range` = paste(num(d$lo, dg), "to", num(d$hi, dg)))
+  d$tip <- tip_html(d$site, Added = d$added, Change = paste(signed(d$change, dg), unit), `95% interval` = paste(num(d$lo, dg), "to", num(d$hi, dg)))
   p <- ggplot(d, aes(x, y, colour = added, shape = added)) + geom_vline(xintercept = 0, colour = INK2, linewidth = .6) + geom_segment(aes(x = lo, xend = hi, yend = y), linewidth = .9) + geom_point(size = DOT) + scale_colour_manual(values = c(BLUE, ORANGE, DARK)) + scale_shape_manual(values = c(16, 15, 17)) +
     scale_x_continuous(labels = function(v) paste0(ifelse(v > 0, "+", ""), minus_axis(v))) + scale_y_continuous(breaks = unname(r), labels = wrap_names(names(r), TRUE), limits = c(.45, max(r) + .55), expand = c(0, 0)) +
     labs(x = if (question == "explain") { if (narrow) "Change (percentage points)" else "Change in variation explained (percentage points)" } else paste0("Change in average error (", UNIT, ")"), y = NULL) + look() + legend_rows(narrow)
@@ -127,7 +128,7 @@ chart_added <- function(question, narrow = FALSE) {
 }
 
 # Corrections used elsewhere
-METHOD <- c("US EPA correction", "Correction from other places", "Same, with composition", "Correction fitted locally")
+METHOD <- c("US EPA correction", "Calibration from other stations", "Same, with composition", "Calibration fitted locally")
 elsewhere_rows <- function(group) { d <- TAB$corrections_elsewhere; d <- if (group == "US") pick(d, fitted_at = "The other four US stations") else pick(d, fitted_at = c("Manchester", "London", "Three US stations")); d$row <- if (group == "US") d$used_at else paste0(d$used_at, ", from ", sub("Three US", "three US", d$fitted_at)); d }
 chart_elsewhere <- function(group, narrow = FALSE) {
   d <- pick(elsewhere_rows(group), method = METHOD); r <- rows_of(d$row); d$method <- factor(d$method, METHOD); d$y <- r[d$row]; d$x <- d$error; d$tip <- tip_html(d$row, Method = d$method, Error = paste(num(d$error, 2), UNIT), Days = d$days); s <- do.call(rbind, lapply(split(d, d$row), function(z) data.frame(y = z$y[1], lo = min(z$x), hi = max(z$x))))
@@ -136,15 +137,15 @@ chart_elsewhere <- function(group, narrow = FALSE) {
   list(plot = p, points = d)
 }
 chart_which_stations <- function(narrow = FALSE) {
-  d <- pick(TAB$corrections_elsewhere, method = "Correction from other places", fitted_at = c("Three US stations", "US stations without Rubidoux", "US stations without Look Rock")); r <- rows_of(d$fitted_at); d$y <- r[d$fitted_at] + ifelse(d$used_at == "London", .12, -.12); d$x <- d$error
+  d <- pick(TAB$corrections_elsewhere, method = METHOD[2], fitted_at = c("Three US stations", "US stations without Rubidoux", "US stations without Look Rock")); r <- rows_of(d$fitted_at); d$y <- r[d$fitted_at] + ifelse(d$used_at == "London", .12, -.12); d$x <- d$error
   d$tip <- tip_html(d$fitted_at, `Used in` = d$used_at, Error = paste(num(d$error, 2), UNIT))
   p <- ggplot(d, aes(x, y, colour = used_at, shape = used_at)) + geom_hline(yintercept = seq_along(r), colour = GRID, linewidth = .35) + geom_point(size = DOT + .4) + scale_colour_manual(values = c(London = BLUE, Manchester = ORANGE), labels = function(v) paste("Used in", v)) + scale_shape_manual(values = c(London = 16, Manchester = 15), labels = function(v) paste("Used in", v)) +
     scale_x_continuous(limits = c(0, 2.5), expand = expansion(mult = c(0, .03))) + scale_y_continuous(breaks = unname(r), labels = wrap_names(names(r), TRUE), limits = c(.45, max(r) + .55), expand = c(0, 0)) + labs(x = paste0("Average error (", UNIT, ")"), y = NULL) + look() + legend_rows(narrow)
   list(plot = p, points = d)
 }
 chart_humidity <- function(narrow = FALSE) {
-  d <- pick(TAB$humidity_sensors, site = c("London", "Manchester")); d <- d[order(d$site), ]; r <- rows_of(d$change_made); d$y <- r[d$change_made] + ifelse(d$site == "London", .13, -.13); d$x <- d$change; d$tip <- tip_html(d$site, Change = paste(signed(d$change, 2), UNIT), `95% range` = paste(num(d$lo, 2), "to", num(d$hi, 2)))
+  d <- pick(TAB$humidity_sensors, site = c("London", "Manchester")); d <- d[order(d$site), ]; r <- rows_of(d$change_made); d$y <- r[d$change_made] + ifelse(d$site == "London", .13, -.13); d$x <- d$change; d$tip <- tip_html(d$site, Change = paste(signed(d$change, 2), UNIT), `95% interval` = paste(num(d$lo, 2), "to", num(d$hi, 2)))
   p <- ggplot(d, aes(x, y, colour = site, shape = site)) + geom_vline(xintercept = 0, colour = INK2, linewidth = .6) + geom_segment(aes(x = lo, xend = hi, yend = y), linewidth = .9) + geom_point(size = DOT) + scale_colour_manual(values = c(London = BLUE, Manchester = ORANGE)) + scale_shape_manual(values = c(London = 16, Manchester = 15)) +
-    scale_x_continuous(labels = function(v) paste0(ifelse(v > 0, "+", ""), minus_axis(v))) + scale_y_continuous(breaks = unname(r), labels = vapply(names(r), function(s) paste(strwrap(s, if (narrow) 19 else 30), collapse = "\n"), ""), limits = c(.45, max(r) + .55), expand = c(0, 0)) + labs(x = if (narrow) paste0("Change (", UNIT, ")") else paste0("Change in average error (", UNIT, ")"), y = NULL) + look() + legend_rows(narrow)
+    scale_x_continuous(breaks = if (narrow) c(-.4, -.2, 0) else waiver(), labels = function(v) paste0(ifelse(v > 0, "+", ""), minus_axis(v))) + scale_y_continuous(breaks = unname(r), labels = vapply(names(r), function(s) paste(strwrap(s, if (narrow) 19 else 30), collapse = "\n"), ""), limits = c(.45, max(r) + .55), expand = c(0, 0)) + labs(x = if (narrow) paste0("Change (", UNIT, ")") else paste0("Change in average error (", UNIT, ")"), y = NULL) + look() + legend_rows(narrow)
   list(plot = p, points = d)
 }

@@ -1,11 +1,36 @@
 "site_left_out","pairs","first","second","difference","lo","hi","pairs_lower"
-"none",30,"fig5_weather","fig5",0.063517,0.045242,0.1027,9
-"none",30,"growth","fig5_weather",-0.095713,-0.13315,-0.078659,27
-"none",30,"growth","fig5",-0.032197,-0.04247,-0.023502,29
-"none",30,"volume_weather","volume",0.048657,0.00912,0.1201,12
-"none",30,"growth_weather","growth",0.077693,0.060354,0.11178,5
-"London",20,"fig5_weather","fig5",0.018083,-0.00082564,0.067322,7
-"London",20,"growth","fig5_weather",-0.055165,-0.10243,-0.038748,18
-"London",20,"growth","fig5",-0.037082,-0.049359,-0.026572,20
-"London",20,"volume_weather","volume",0.034489,-0.011205,0.11752,11
-"London",20,"growth_weather","growth",0.040819,0.023329,0.083727,4
+"none",30,"fig5_weather","fig5",0.06351670947,0.04524208866,0.1027000877,9
+"none",30,"growth","fig5_weather",-0.09571334538,-0.1331495083,-0.07865898058,27
+"none",30,"growth","fig5",-0.03219663591,-0.04247047975,-0.02350210382,29
+"none",30,"volume_weather","volume",0.04865651386,0.009120022081,0.1201029087,12
+"none",30,"growth_weather","growth",0.07769251769,0.06035416603,0.1117833755,5
+"Manchester, to Aug 2020",20,"fig5_weather","fig5",0.06416625855,0.04089437177,0.1078422406,8
+"Manchester, to Aug 2020",20,"growth","fig5_weather",-0.1005355127,-0.1425713971,-0.07944844973,18
+"Manchester, to Aug 2020",20,"growth","fig5",-0.03636925411,-0.04871097851,-0.02615538432,19
+"Manchester, to Aug 2020",20,"volume_weather","volume",0.05336857313,0.007563213212,0.1402840841,8
+"Manchester, to Aug 2020",20,"growth_weather","growth",0.08441811514,0.06283944506,0.1222912056,3
+"London",20,"fig5_weather","fig5",0.01808301582,-0.0008256377246,0.06732166259,7
+"London",20,"growth","fig5_weather",-0.05516495606,-0.1024306267,-0.03874849101,18
+"London",20,"growth","fig5",-0.03708194024,-0.04935875515,-0.02657194785,20
+"London",20,"volume_weather","volume",0.03448936533,-0.01120500982,0.1175216874,11
+"London",20,"growth_weather","growth",0.04081851404,0.02332871396,0.08372684775,4
+"Rubidoux",20,"fig5_weather","fig5",0.06264796822,0.03973265515,0.1105930315,6
+"Rubidoux",20,"growth","fig5_weather",-0.09481930523,-0.1420394155,-0.0762185618,17
+"Rubidoux",20,"growth","fig5",-0.03217133701,-0.04439323574,-0.02270050293,19
+"Rubidoux",20,"volume_weather","volume",0.05910334481,0.007903189456,0.1576461635,7
+"Rubidoux",20,"growth_weather","growth",0.07632921336,0.05578250785,0.1190277179,4
+"Look Rock",20,"fig5_weather","fig5",0.07743061453,0.05535268161,0.1191474117,6
+"Look Rock",20,"growth","fig5_weather",-0.09709784193,-0.1388892177,-0.07484497411,17
+"Look Rock",20,"growth","fig5",-0.0196672274,-0.02635782905,-0.0130740111,20
+"Look Rock",20,"volume_weather","volume",0.0590092768,0.02186214777,0.1332255126,8
+"Look Rock",20,"growth_weather","growth",0.08117922964,0.05933080823,0.1180564159,4
+"South DeKalb",20,"fig5_weather","fig5",0.07668417719,0.0529739623,0.1224341955,5
+"South DeKalb",20,"growth","fig5_weather",-0.1146628458,-0.1586299365,-0.09413489421,19
+"South DeKalb",20,"growth","fig5",-0.03797866863,-0.05085870287,-0.02740896193,19
+"South DeKalb",20,"volume_weather","volume",0.05916725062,0.009548519991,0.1486320755,6
+"South DeKalb",20,"growth_weather","growth",0.09444710938,0.0731889373,0.1345384143,2
+"Denver La Casa",20,"fig5_weather","fig5",0.08208822252,0.06319031073,0.1061647654,4
+"Denver La Casa",20,"growth","fig5_weather",-0.1119996106,-0.1364990051,-0.0931958468,19
+"Denver La Casa",20,"growth","fig5",-0.02991138805,-0.04277248073,-0.0196530927,19
+"Denver La Casa",20,"volume_weather","volume",0.02680127247,-0.0008985172868,0.05585226207,8
+"Denver La Casa",20,"growth_weather","growth",0.08896292459,0.07204626916,0.1101529348,3

@@ -15,6 +15,8 @@ li { margin-bottom: .45rem; }
 .chart-table summary { cursor: pointer; color: #1757ac; font-size: .88rem; width: max-content; padding: .2rem 0; }
 .table-wrap { overflow-x: auto; }
 .table-wrap table { font-size: .87rem; font-variant-numeric: tabular-nums; width: auto; margin: .3rem 0 0; }
+.table-wrap.plain { margin: .6rem 0 .5rem; }
+.table-wrap.plain table { font-size: .93rem; }
 .table-wrap th { font-weight: 620; vertical-align: bottom; }
 .story p { margin: .35rem 0 .4rem; }
 .more { font-size: .93rem; }
@@ -32,6 +34,10 @@ li { margin-bottom: .45rem; }
 .terms dd { margin: 0; }
 .foot { border-top: 1px solid #e3e3e3; margin-top: 2.5rem; color: #5c5c5c; font-size: .88rem; padding-bottom: 1.5rem; }
 .foot p { margin-bottom: .3rem; }
-@media (max-width: 720px) { h1 { font-size: 1.5rem; } .maps { grid-template-columns: minmax(0, 1fr); gap: 0; } .lead-text { font-size: 1.05rem; } }
+.callout { background: #f5f8fc; border-left: 4px solid #1757ac; border-radius: 0 6px 6px 0; padding: .9rem 1.2rem .3rem; margin: 1rem 0 1.5rem; }
+.callout h2, .callout h3 { margin: 0 0 .4rem; }
+h3 + p { margin-top: .3rem; }
+.chart-note { margin-bottom: .9rem; }
+@media (max-width: 720px) { h1 { font-size: 1.5rem; } .maps { grid-template-columns: minmax(0, 1fr); gap: 0; } .lead-text { font-size: 1.05rem; } .table-wrap.plain table { font-size: .82rem; } .table-wrap.plain :is(th, td) { padding-left: .25rem; padding-right: .35rem; } }
 .table-wrap td { vertical-align: top; }
 #status td:nth-child(2), #status td:nth-child(3) { white-space: nowrap; }
