@@ -5,7 +5,7 @@ library(bslib)
 library(ggplot2)
 
 REPO <- "https://github.com/pdez90/Plantower_sizedistribution"
-AUTHORS <- "Dr Priyanka deSouza"; CONTACT <- "priyanka.desouza@ucdenver.edu"      # shown under the title; leave empty to hide
+AUTHORS <- "Dr Priyanka deSouza"; CONTACT <- "priyanka.desouza@ucdenver.edu"; AFFILIATION <- "University of Colorado Denver"      # shown under the title; leave empty to hide
 
 page <- function(...) div(class = "page", ...)
 lead <- function(...) p(class = "lead-text", ...)
@@ -31,29 +31,74 @@ TERMS <- list(
 site_choice <- unique(TAB$typical_sizes$site)
 
 ui <- page_navbar(
-  title = "PurpleAir and particle size", id = "nav", window_title = "What a PurpleAir monitor measures", lang = "en", fillable = FALSE, navbar_options = navbar_options(theme = "light", bg = "#ffffff"),
+  title = HTML("PurpleAir&nbsp;and particle&nbsp;size"), id = "nav", window_title = "What does a PurpleAir monitor actually measure?", lang = "en", fillable = FALSE, navbar_options = navbar_options(theme = "light", bg = "#ffffff"),
   theme = bs_theme(version = 5, primary = "#1757ac", "font-family-base" = "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif", "body-color" = INK),
   header = tags$head(tags$script(HTML("Shiny.addCustomMessageHandler('top', function(x) { window.scrollTo(0, 0); });")), tags$link(rel = "stylesheet", href = "style.css"), tags$meta(name = "description", content = "How particle size and composition affect PurpleAir PM2.5 readings, at monitoring stations in the United States and the United Kingdom")),
-  footer = div(class = "foot", div(class = "page", p("These results have not been peer reviewed. ", if (any(TAB$status$state == "preliminary")) tagList("Those marked ", span_mark("Preliminary results", ""), " are still under review, for the reason given under Methods, data and limitations.")),
-    p("This site is not affiliated with PurpleAir, Plantower or the US EPA. ", tags$a(href = REPO, "Code and tables of this site"), ". The analysis code will be added there."))),
+  footer = div(class = "foot", div(class = "page", p("These findings are from an ongoing study and have not yet been peer reviewed. This research is independent of PurpleAir, Plantower and the US Environmental Protection Agency. ", if (any(TAB$status$state == "preliminary")) tagList("Those marked ", span_mark("Preliminary results", ""), " are still under review, for the reason given under Methods and data.")),
+    p(tags$a(href = REPO, "Code and tables of this site"), ". The analysis code will be added there."))),
 
   nav_panel("Overview", value = "overview", page(
-    h1("What a PurpleAir monitor measures, and what it misses"), if (nzchar(AUTHORS)) p(class = "authors", AUTHORS, if (nzchar(CONTACT)) tagList(" (", tags$a(href = paste0("mailto:", CONTACT), CONTACT, .noWS = "outside"), ")")),
-    lead("PurpleAir monitors are widely used to measure fine particulate matter (", PM, "). They estimate particle mass from the light scattered by airborne particles. Because particles of different sizes and chemical compositions scatter different amounts of light, the same ", PM, " concentration can produce different PurpleAir readings."),
-    lead("We examined measurements from ", word(V$sites), " monitoring locations in the United States and the United Kingdom to understand what determines PurpleAir readings, why they differ from reference measurements and whether accounting for particle characteristics improves their accuracy."),
-    div(class = "callout", h2("What we found"), p("Particle size strongly influences what PurpleAir monitors measure. A physical model predicted daily sensor readings well across diverse environments, although the contribution of small particles remains uncertain. Measuring particle size and composition helped explain why PurpleAir readings differed from reference measurements, but incorporating this information into calibration equations provided limited and inconsistent improvements in accuracy.")),
-    chart_ui("before_after", paste("The EPA correction reduced average measurement error at all", word(nrow(overview_errors())), "stations evaluated"), join_parts("Mean absolute difference between daily PurpleAir and reference ", PM, " measurements (", UNIT, ")"), tables = "corrections_elsewhere", height = "340px",
-      note = join_parts("The US Environmental Protection Agency (EPA) developed a correction that uses PurpleAir readings and relative humidity to estimate ambient ", PM, ". The improvement varied considerably among locations.")),
-    story("Particle size shapes what the sensor reports", p("For the same total volume of particles, a physical model of the PurpleAir sensor predicts the strongest response to particles approximately ", num(V$peak, 1), " ", UM, " in diameter and a much weaker response to particles larger than about 1 ", UM, "."),
-      p("When fitted separately at each station with humidity and temperature, the model explained ", range_pct(V$model), " of the variation in log-transformed daily PurpleAir readings during months excluded from model development. A simpler model using total particle volume and the same meteorological measurements explained ", range_pct(V$volume), "."), to = "go_sensor", label = "See how the sensor responds to particles"),
-    story("How does PurpleAir respond to small particles?", p("Small particles scatter less light than larger particles, making them harder for optical sensors to detect. Our reconstruction of the published model assumes that the sensor records progressively less of this scattered light for particles smaller than 0.30 ", UM, "."),
-      p("Across multiple monitoring locations, we generally predicted PurpleAir readings more accurately when we reduced this assumed loss of signal."),
-      p("This finding suggests that small particles may contribute more to PurpleAir readings than our reconstruction assumes. However, particles may also grow as they absorb moisture, or their diameters may be underestimated by the instruments used to measure them. Growth alone is unlikely to explain the finding, because it also held in fairly dry air. Our measurements cannot fully distinguish these explanations or establish the smallest particle that PurpleAir can detect."), to = "go_small", label = "Look at the evidence on small particles"),
-    story("Why understanding measurement errors does not always improve accuracy", p("Particle size and chemical composition helped explain why PurpleAir readings differed from reference measurements. However, adding this information to calibration models produced limited improvements in accuracy. Among the US and UK locations included in this comparison, only ", paste(names(V$correct)[vapply(names(V$correct), clear_change, NA)], collapse = " and "), " showed a clear improvement when both particle size and composition were included."), to = "go_explain", label = "Compare explaining and correcting the error"),
-    story("Do corrections work in new locations?", p("A correction developed in Manchester predicted reference ", PM, " in London with an average error of ", num(V$ml, 2), " ", UNIT, ", close to the ", num(V$ll, 2), " ", UNIT, " obtained with a correction developed in London itself."),
-      p("Transferring corrections between US stations proved more challenging at Rubidoux, California, where particles contained a higher proportion of nitrate. A correction developed at the other four US stations had an average error of ", num(V$rub, 2), " ", UNIT, " at Rubidoux."), to = "go_elsewhere", label = "Explore corrections in new places"))),
+    h1("What does a PurpleAir monitor actually measure?"),
+    if (nzchar(AUTHORS)) p(class = "authors", if (nzchar(CONTACT)) tags$a(href = paste0("mailto:", CONTACT), title = CONTACT, AUTHORS) else AUTHORS, if (nzchar(AFFILIATION)) paste(" |", AFFILIATION)),
+    p(class = "message", "We can improve our understanding of what PurpleAir measures without necessarily improving our estimates of how much particulate matter is in the air."),
+    div(class = "opening",
+      div(p("Two days with the same amount of fine particulate matter (", PM, ") in the air can produce very different PurpleAir readings. Why?"),
+        p("PurpleAir monitors estimate particle mass by measuring how much light airborne particles scatter. The amount of light scattered depends on particle size, chemical composition and how much water the particles absorb from the surrounding air."),
+        p("We examined measurements from ", word(V$sites), " monitoring locations across the United States and United Kingdom to understand how these factors influence PurpleAir readings and whether accounting for them can improve estimates of air pollution.")),
+      div(class = "callout", h2("What we found"), tags$ul(
+        li(strong("Particle size matters."), " Understanding how particles scatter light allows us to predict much of the day-to-day variation in PurpleAir readings."),
+        li(strong("Small particles may contribute more than expected."), " Our predictions generally improved when we increased the contribution of particles smaller than 0.30 ", UM, "."),
+        li(strong("Understanding measurement errors does not always help correct them."), " Detailed measurements of particle size and composition helped explain why PurpleAir readings differed from reference measurements, but rarely improved our estimates of ", PM, ".")))),
 
-  nav_panel("Stations", value = "stations", page(
+    div(class = "accuracy",
+      h2("How accurate are PurpleAir measurements?"),
+      div(class = "accuracy-text",
+        p("Uncorrected PurpleAir readings often differ substantially from measurements made by reference instruments."),
+        p("The US Environmental Protection Agency (EPA) developed a correction that uses the PurpleAir reading and relative humidity to estimate ", PM, " concentrations."),
+        p("Applying the EPA correction reduced average measurement error at all ", word(nrow(overview_errors())), " stations where we evaluated it. The size of the improvement varied considerably between locations.")),
+      chart_ui("before_after", "Average error before and after applying the EPA correction", note = join_parts("Each pair of dots represents one monitoring station. Orange dots show the average absolute error of the original PurpleAir readings, and blue dots show the error after correction. Values closer to zero indicate better agreement with reference measurements."), tables = "corrections_elsewhere", height = "300px")),
+    p("For example, at Rubidoux, California, the correction reduced average error from ", num(epa_change("Rubidoux", "before"), 2), " to ", num(epa_change("Rubidoux", "after"), 2), " ", UNIT, ". At Look Rock, Tennessee, the improvement was considerably smaller, from ", num(epa_change("Look Rock", "before"), 2), " to ", num(epa_change("Look Rock", "after"), 2), " ", UNIT, "."),
+    p("Why does the same correction work better in some locations than others? One possible explanation is that the particles themselves are different."),
+    actionLink("go_stations", "Explore measurements at each station", class = "more"),
+
+    story("Why does particle size matter?", p("Imagine two samples of air containing the same mass of particles. One contains many small particles, while the other contains fewer, larger particles."),
+      p("These two samples can scatter very different amounts of light and produce different PurpleAir readings."),
+      sample_figure(),
+      p("A physical model of the Plantower PMS5003 sensor inside PurpleAir predicts that, for the same total particle volume, the sensor responds most strongly to particles approximately ", num(V$peak, 1), " ", UM, " in diameter. Its response is considerably weaker for particles larger than 1 ", UM, "."),
+      p("Using measured particle size distributions, humidity and temperature, we could predict much of the daily variation in PurpleAir readings across six monitoring locations. A simpler model based on total particle volume also performed well."), to = "go_sensor", label = "Explore how the sensor responds to different particle sizes"),
+
+    story("Can PurpleAir detect particles smaller than 0.3 \u00b5m?", p(class = "answer", strong("Our measurements cannot answer this question."), " They do not show the smallest particle that PurpleAir can detect. They do suggest that small particles may contribute more to its readings than expected."),
+      p("Small particles scatter relatively little light, making them difficult for optical sensors to detect."),
+      p("Our reconstruction of a published physical model assumes that the sensor registers progressively less of the available scattering signal as particle diameter decreases below 0.30 ", UM, "."),
+      p("We generally predicted PurpleAir readings more accurately when we reduced this assumed loss of signal."),
+      p("One possibility is that PurpleAir is more sensitive to small particles than the model assumes. Another is that particles are larger when they reach the sensor than our independent measurements suggest, either because they absorb moisture or because of uncertainty in particle sizing."),
+      p("The improvement persisted under some relatively dry conditions. Simulations also indicated that the instrument-specific sizing uncertainties we evaluated rarely reproduced the combined findings across locations."),
+      p("We still cannot determine the smallest particle that PurpleAir can detect."), to = "go_small", label = "Explore the evidence on small particles"),
+
+    story("Can we use this knowledge to improve accuracy?", p("We asked two related questions."),
+      tags$ol(li("When we know the ", PM, " concentration from a reference instrument, can particle size and composition explain why PurpleAir readings differ from it?"),
+        li("When we only have a PurpleAir reading and weather measurements, does additional information about the particles help us estimate ", PM, " more accurately?")),
+      p("The answers were surprisingly different."),
+      p("Particle size and composition helped explain measurement errors at several locations. However, adding this information to calibration equations produced little improvement in accuracy at most locations."),
+      h3(class = "figure-title", "Does knowing more about particles improve PurpleAir measurements?"),
+      two(chart_ui("matched_explain", "Measurement bias explained", "Higher percentages indicate better explanation of measurement bias.", tables = "explain_and_correct", height = "250px"),
+          chart_ui("matched_correct", "Calibration error", join_parts("Lower calibration errors indicate more accurate ", PM, " estimates."), tables = "explain_and_correct", height = "250px")),
+      p(class = "chart-note", "Open dots show values before including particle size and composition, and filled dots show values after. A change is clear when its 95% confidence interval excludes zero. Manchester values are for the ", V$man_days, " days that could be analyzed in the same way as London."),
+      p("Manchester was an exception, where including particle size and composition improved accuracy in our main comparison."),
+      p("Even when we improved our physical model's ability to predict PurpleAir readings, the resulting change in average local calibration error was less than ", num(ceiling(100 * V$optics_mae) / 100, 2), " ", UNIT, "."),
+      p("We could predict what the sensor would report more accurately without meaningfully improving our estimate of how much particulate matter was in the air."), to = "go_explain", label = "Compare explaining and correcting measurement errors"),
+
+    story("Does a correction developed in one location work elsewhere?", p("A correction developed in Manchester estimated ", PM, " in London almost as accurately as one developed using London's own measurements. Average errors were ", num(V$ml, 2), " and ", num(V$ll, 2), " ", UNIT, ", respectively."),
+      p("Transferring corrections between US monitoring stations was sometimes more challenging."),
+      p("At Rubidoux, California, particles contained a considerably higher proportion of nitrate than at the other US stations. A correction developed using measurements from those four stations had an average error of ", num(V$rub, 2), " ", UNIT, " at Rubidoux."),
+      p("These findings suggest that the types of particles represented when developing a correction may influence how well it performs elsewhere, even across large geographic distances."), to = "go_elsewhere", label = "Explore how corrections perform in new locations"),
+
+    story("What does this mean for PurpleAir users?", p("Our findings suggest several practical considerations for researchers and others using PurpleAir measurements."),
+      tags$ul(li("Apply an appropriate correction to raw PurpleAir measurements."), li("Check that the monitor's humidity and temperature sensors are functioning correctly."),
+        li("Consider whether a correction has been evaluated under conditions similar to those where you intend to use it."), li("Where possible, compare corrected measurements with a nearby reference instrument.")),
+      p("More complicated calibration equations do not necessarily produce more accurate estimates."), to = "go_means", label = "Explore practical recommendations"))),
+
+  nav_panel("Monitoring sites", value = "stations", page(
     h1("Where we measured"), lead("We analyzed measurements from ", word(V$us), " locations in the United States and ", word(V$uk), " in the United Kingdom. Each location provided a different combination of PurpleAir readings, reference ", PM, " measurements, particle size distributions and chemical composition data."),
     p("Select a station to explore its measurements and the role it played in our study."),
     div(class = "maps", chart_ui("map_us", "United States", height = "340px", click = TRUE), chart_ui("map_uk", "United Kingdom", height = "340px", click = TRUE)),
@@ -62,13 +107,14 @@ ui <- page_navbar(
         chart_ui("mix", "How particle composition varies among stations", "Average contributions of organic aerosol, sulfate and nitrate to their combined mass. Other particle components, including black carbon, mineral dust, ammonium and sea salt, are excluded from this comparison.", tables = "sites", height = "400px")),
     p(class = "chart-note", "Both UK reference monitors and three of the five US reference monitors shown here also estimate particle mass using scattered light. Differences between PurpleAir and reference measurements may therefore reflect uncertainties in both instruments."))),
 
-  nav_panel("The sensor", value = "sensor", page(
+  nav_panel("How PurpleAir works", value = "sensor", page(
     h1("What the sensor sees"), lead("Inside a PurpleAir monitor, a fan draws air through a sensor containing a laser and a light detector. As particles cross the laser beam, they scatter light. The sensor uses this light to estimate particle size, number and ultimately ", PM, " mass concentration."),
     p("Two features of this process affect measurement accuracy."),
     p(strong("Small particles scatter relatively little light."), " Some produce signals too weak for the sensor to distinguish from background noise."),
     p(strong("Larger particles can appear smaller than they are."), " The laser beam is most intense at its center. A large particle passing through a weaker region of the beam can produce the same signal as a smaller particle passing through its center. The sensor may therefore underestimate the size and mass of larger particles."),
     chart_ui("response", "How particle size affects the predicted sensor response", "The curves show how much optical signal the sensor is expected to produce for the same total volume of particles of different diameters. We calculated these responses using a physical model developed by Ouimette and colleagues (2024).", tables = "response_curve", height = "350px"),
     div(class = "control", sliderInput("diameter", paste0("Particle diameter (", UM, ")"), min = .1, max = 2.5, value = .4, step = .05, width = "100%", ticks = FALSE), uiOutput("diameter_text")),
+    p("For the same total particle volume, the predicted response is strongest at approximately ", num(V$peak, 1), " ", UM, " and much weaker for particles larger than about 1 ", UM, "."),
     p("The solid line includes an additional reduction in the modeled response to particles smaller than 0.30 ", UM, ", which we estimated from Figure 5 of Ouimette et al. (2024). We call this our reconstruction of the published model. The dashed line removes the additional reduction."),
     p("Both curves account for the fact that small particles naturally scatter less light. Removing the additional reduction does not imply that the sensor detects every small particle."),
     h2("Which particles contribute most to the sensor reading?"),
@@ -82,14 +128,14 @@ ui <- page_navbar(
           p(class = "chart-note", "Half of the particle volume lies below the median diameter, before particles larger than 2.5 ", UM, " are removed. The predicted optical signal is not the ", PM, " concentration that the sensor reports.")),
         chart_ui("mixes", "The two size distributions", paste0("Equal mass below 2.5 ", UM, " and equal density"), height = "280px")))),
 
-  nav_panel("Testing the model", value = "model", page(
+  nav_panel("Testing the physics", value = "model", page(
     h1("How well does the physical model predict PurpleAir readings?"), lead("We used measured particle size distributions to calculate the optical signal expected from the PurpleAir sensor. We then evaluated how accurately this signal predicted daily PurpleAir readings."),
     p("We compared the physical model with simpler measures of particle volume and tested alternative assumptions about small particles and water uptake. We evaluated predictions using months or monitoring locations excluded from model development. These analyses were exploratory."),
     navset_underline(id = "model_tab",
       nav_panel("Site by site",
         h2("The physical model predicts daily PurpleAir readings well at most stations"),
         p("At each station, we developed a model using measured particle size distributions, humidity and temperature. We evaluated its predictions one month at a time using data from the remaining months."),
-        p("The physical model explained ", range_pct(V$model), " of the variation in daily log-transformed PurpleAir readings. Total particle volume also performed well, although the physical model improved predictions at several stations."),
+        p("The physical model explained ", range_pct(V$model), " of the variation in daily log-transformed PurpleAir readings. A simpler model using total particle volume and the same humidity and temperature measurements explained ", range_pct(V$volume), ". The physical model improved predictions at several stations."),
         chart_ui("local", "Variation in daily PurpleAir readings explained", "Predictive R\u00b2 in months left out of the fit. Manchester is shown in three periods because the relationship between its particle sizing instrument and an independent particle counter changed during the study.", tables = "model_local", height = "430px",
           table_note = "The first two columns after the days use humidity and temperature alone, or with total particle volume. Negative values indicate that the model predicted less accurately than using the overall average reading at that station."),
         p("Removing the additional reduction in sensitivity to particles smaller than 0.30 ", UM, " increased the variation explained in all ", word(V$noloss_cases), " comparisons. The improvements were modest, ranging from approximately ", V$noloss_gain[1], " to ", V$noloss_gain[2], " percentage points, and prediction error was clearly lower in ", word(V$noloss_clear), " of them.")),
@@ -126,7 +172,7 @@ ui <- page_navbar(
         p("The gain from modeled growth held whichever station we left out. The poorer transfer with humidity and temperature terms rested mostly on London. Without London, these terms increased the average error by only ", num(V$weather_nolondon, 2), ", and the increase was not clear."),
         p("Without additional humidity and temperature terms, the error of the original physical model after removing the offset was within 25% of the locally fitted model's error in ", V$near, " of ", V$pairs, " comparisons. When these meteorological terms were included, this occurred in only ", word(V$near_weather), " comparisons, partly because the locally fitted models had become more accurate. Relationships between weather and sensor readings may differ among locations."))))),
 
-  nav_panel("Explain and correct", value = "explain", page(
+  nav_panel("Explaining vs. correcting bias", value = "explain", page(
     h1("Does understanding measurement bias help us correct it?"), lead("We asked two related questions."),
     p(strong("Can we explain why PurpleAir readings differ from reference measurements?"), " When the reference ", PM, " concentration is known, we can investigate whether particle size and composition help explain why PurpleAir readings are higher or lower."),
     p(strong(join_parts("Can we improve estimates of ambient ", PM, "?")), " When reference measurements are unavailable, we must estimate ", PM, " from the PurpleAir reading and other available information. We tested whether adding particle size and composition improves these estimates beyond what we can achieve using PurpleAir readings, humidity and temperature alone."),
@@ -143,7 +189,7 @@ ui <- page_navbar(
     p("Particle size can also influence calibration in competing ways. For a given PurpleAir reading, particles that scatter more light per unit mass would suggest a lower actual ", PM, " concentration. However, these particles may also occur more frequently on days with higher pollution concentrations. These relationships can partially offset one another."),
     p("Uncertainties in measurements of particle size, composition and reference ", PM, " may further limit the improvement achievable through calibration."))),
 
-  nav_panel("New places", value = "elsewhere", page(
+  nav_panel("Calibration across locations", value = "elsewhere", page(
     h1("How well do calibration equations work in new locations?"), lead("PurpleAir monitors are often used in places without nearby reference measurements. We therefore tested whether calibration equations developed at one or more monitoring stations could accurately estimate ", PM, " elsewhere."),
     p("For each comparison, we excluded the destination station when developing the transferred calibration."),
     div(class = "inline", radioButtons("group", "Destination", c("United States" = "US", "United Kingdom" = "UK"), inline = TRUE)),
@@ -160,7 +206,7 @@ ui <- page_navbar(
     p("Locally fitted calibration equations were less sensitive to these errors, possibly because their coefficients partially accommodated the faulty measurements."),
     p(class = "chart-note", "This result rests mainly on one location with a severe fault. The comparison has one day fewer than the ", V$lon_days, " London days used elsewhere on this site, because it needs both the original and the checked humidity."))),
 
-  nav_panel("In practice", value = "means", page(
+  nav_panel("Practical guidance", value = "means", page(
     h1("What this means in practice"),
     h2("For people who use PurpleAir measurements"),
     p(strong("Apply an appropriate correction."), " Uncorrected PurpleAir readings generally exceeded reference measurements at the stations we studied. The US EPA correction reduced average error at all ", word(nrow(overview_errors())), " stations evaluated, including both UK locations."),
@@ -173,8 +219,8 @@ ui <- page_navbar(
     p("We do not yet know why our physical model predicts PurpleAir readings more accurately when smaller particles contribute more to the modeled signal. Possible explanations include differences in sensor sensitivity, particle growth in humid air and uncertainties in measured particle diameter. Growth alone is unlikely to be the reason."),
     p("Our study includes a limited number of monitoring locations. Reference instruments also have measurement uncertainties, and several analyses were exploratory. Further evaluation is needed to establish how well these findings apply to other environments."))),
 
-  nav_panel("Methods, data and limitations", value = "about", page(
-    h1("Methods, data and limitations"),
+  nav_panel("Methods and data", value = "about", page(
+    h1("Methods and data"),
     h2("How we did the analysis"),
     p("We used daily averages of the ", PM, " value that PurpleAir labels CF=1 and compared them with reference measurements over the same hours. At the US stations of the ASCENT network we used PurpleAir monitors within 350 m of the station, so they were not always beside the research instruments. Average error on this site is the mean absolute difference from the reference."),
     p("We tested models and calibration equations on data left out of their development, either one calendar month at a time or a whole station. We call a difference clear when its 95% confidence interval excludes zero."),
@@ -197,13 +243,17 @@ ui <- page_navbar(
 )
 
 server <- function(input, output, session) {
-  for (x in c("sensor", "explain", "elsewhere")) local({ to <- x; observeEvent(input[[paste0("go_", to)]], nav_select("nav", to)) })
+  for (x in c("stations", "sensor", "explain", "elsewhere", "means")) local({ to <- x; observeEvent(input[[paste0("go_", to)]], nav_select("nav", to)) })
   observeEvent(input$go_small, { nav_select("nav", "model"); nav_select("model_tab", "Small particles") })
   observeEvent(input$nav, session$sendCustomMessage("top", 1), ignoreInit = TRUE)
   tab <- function(d, ...) { a <- c(...); d <- d[unname(a)]; names(d) <- names(a); d }
 
   chart_server("before_after", chart_before_after, function() { d <- overview_errors(); data.frame(Station = d$used_at, Days = d$days, `As reported` = num(d$before, 2), `After the EPA correction` = num(d$after, 2), check.names = FALSE) },
     function() paste0("Average error at each station before and after the US EPA correction. It falls at every station, from ", span(overview_errors()$before), " to ", span(overview_errors()$after), " micrograms per cubic meter."))
+
+  for (q in c("explain", "correct")) local({ q <- q; chart_server(paste0("matched_", q), function(n) chart_matched(q, n), function() { d <- matched(q); f <- function(x) if (q == "explain") pct(x) else num(x, 2)
+      data.frame(Location = d$site, Days = d$days, Before = f(d$without), After = f(d$with), `Change is` = ifelse(d$clear, "clear", "not clear"), check.names = FALSE) },
+    function() paste(if (q == "explain") "Measurement bias explained" else "Calibration error", "before and after including particle size and composition:", paste(matched_text(q), collapse = "; "))) })
 
   site_table <- function(co) function() { d <- pick(TAB$sites, country = co); data.frame(Station = d$site, Place = d$place, Measured = as.character(site_role(d)), check.names = FALSE) }
   us <- chart_server("map_us", function(n) chart_map("US", input$site, n), site_table("US"), function() "Map of the stations in the United States. The table lists them.")

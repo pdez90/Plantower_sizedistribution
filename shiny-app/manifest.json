@@ -1213,16 +1213,16 @@
   },
   "files": {
     "R/charts.R": {
-      "checksum": "f34529b0584b4f3656eaf1f54c577beb"
+      "checksum": "7b132cd90248bd24fec8c8d45c031214"
     },
     "R/helpers.R": {
-      "checksum": "a176c312925d371c61381dd4db7e1a0c"
+      "checksum": "fa46c07134a5c1c2211ef47265e444a1"
     },
     "R/values.R": {
-      "checksum": "7c3fd2edad24eb9ac20dffcb894b68de"
+      "checksum": "102e9490717a6a03d2edb59f3658cd43"
     },
     "app.R": {
-      "checksum": "fd2d834a4c64d1edb3f21ddd38db5cea"
+      "checksum": "eb1c53d614d82093ca7f45c7f22024c9"
     },
     "data/corrections_elsewhere.csv": {
       "checksum": "96bd9d0861380f456a47095d8b50f896"
@@ -1279,7 +1279,7 @@
       "checksum": "3fac7a90615ecc71319f0498e8b5e15d"
     },
     "www/style.css": {
-      "checksum": "6dad796eb61282cf47caef27df58729a"
+      "checksum": "fea1e364878bbe811f96b2a0807f9702"
     }
   },
   "users": null

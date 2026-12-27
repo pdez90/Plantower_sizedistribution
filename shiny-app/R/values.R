@@ -1,5 +1,6 @@
 # Numbers quoted in the text. All come from the tables in data/, so the text follows when the tables are refreshed.
 overview_errors <- function() { d <- TAB$corrections_elsewhere; d <- d[d$fitted_at %in% c("The other four US stations", "Three US stations"), ]; b <- pick(d, method = "No correction"); a <- pick(d, method = "US EPA correction"); o <- data.frame(used_at = b$used_at, days = b$days, before = b$error, after = a$error[match(b$used_at, a$used_at)]); o[order(-o$before), ] }
+epa_change <- function(site, when) one_value(overview_errors(), when, used_at = site)
 V <- local({
   e <- TAB$corrections_elsewhere; us <- "The other four US stations"; er <- function(u, f, m) one_value(e, "error", used_at = u, fitted_at = f, method = m); mean_us <- function(m) mean(pick(e, fitted_at = us, method = m)$error)
   l <- TAB$model_local; x <- TAB$explain_and_correct; both <- function(q, col) setNames(pick(x, question = q, added = "Size and composition")[[col]], pick(x, question = q, added = "Size and composition")$site)

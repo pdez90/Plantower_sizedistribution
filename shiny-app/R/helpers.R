@@ -23,7 +23,7 @@ li <- function(...) tags$li(join_parts(...))
 
 # Mark for tables whose results are still under review (data/status.csv)
 preliminary <- function(tables) any(TAB$status$state[TAB$status$table %in% tables] == "preliminary")
-state_mark <- function(tables) if (preliminary(tables)) span_mark("Preliminary results", "These results are still under review. See Methods, data and limitations.")
+state_mark <- function(tables) if (preliminary(tables)) span_mark("Preliminary results", "These results are still under review. See Methods and data.")
 span_mark <- function(text, title) tags$span(class = "mark-change", title = title, text)
 
 # Chart module: a plot with a hover box, a note, and the same numbers as a table

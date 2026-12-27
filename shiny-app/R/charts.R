@@ -86,7 +86,7 @@ chart_mixes <- function(center, spread, narrow = FALSE) {
   list(plot = p, points = l)
 }
 
-# Testing the model
+# Testing the physics
 PRED <- c("Total particle volume", "Physical model", "Physical model without additional attenuation")
 chart_local <- function(narrow = FALSE) {
   d <- pick(TAB$model_local, predictor = PRED); r <- rows_of(d$site); d$predictor <- factor(d$predictor, PRED); d$y <- r[d$site] + c(.2, 0, -.2)[d$predictor]; d$x <- 100 * d$explained
@@ -125,6 +125,35 @@ chart_added <- function(question, narrow = FALSE) {
     scale_x_continuous(labels = function(v) paste0(ifelse(v > 0, "+", ""), minus_axis(v))) + scale_y_continuous(breaks = unname(r), labels = wrap_names(names(r), TRUE), limits = c(.45, max(r) + .55), expand = c(0, 0)) +
     labs(x = if (question == "explain") { if (narrow) "Change (percentage points)" else "Change in variation explained (percentage points)" } else paste0("Change in average error (", UNIT, ")"), y = NULL) + look() + legend_rows(narrow)
   list(plot = p, points = d)
+}
+
+# Overview: bias explained and calibration error, before and after adding particle size and composition
+matched <- function(question) { d <- pick(TAB$explain_and_correct, question = question, added = "Size and composition"); d$clear <- d$lo > 0 | d$hi < 0; d }
+matched_text <- function(question) { d <- matched(question); f <- function(x) if (question == "explain") pct(x) else num(x, 2); paste0(d$site, " ", f(d$without), " to ", f(d$with), ifelse(d$clear, "", " (not clear)")) }
+chart_matched <- function(question, narrow = FALSE) {
+  d <- matched(question); k <- if (question == "explain") 100 else 1; r <- rows_of(d$site); d$y <- r[d$site]; d$from <- k * d$without; d$to <- k * d$with; show <- function(x) if (question == "explain") pct(x) else num(x, 2)
+  d$state <- factor(ifelse(d$clear, "Clear change", "Not clear"), c("Clear change", "Not clear")); d$label <- paste0(show(d$without), " \u2192 ", show(d$with)); low <- min(d$from, d$to); wide <- max(d$from, d$to) - low
+  tip <- tip_html(d$site, Before = show(d$without), After = show(d$with), Change = ifelse(d$clear, "clear", "not clear"), Days = d$days); pts <- rbind(data.frame(x = d$from, y = d$y, tip = tip), data.frame(x = d$to, y = d$y, tip = tip))
+  p <- ggplot(d, aes(colour = state)) + geom_segment(aes(x = from, xend = to, y = y, yend = y, linetype = state), linewidth = 1) + geom_point(aes(x = from, y = y), shape = 21, fill = "white", size = DOT, stroke = 1.2) + geom_point(aes(x = to, y = y), size = DOT + .4) +
+    geom_text(aes(x = (from + to) / 2, y = y + .36, label = label), size = 3.7, colour = INK, show.legend = FALSE) + scale_colour_manual(values = c(`Clear change` = BLUE, `Not clear` = "#8a8a8a"), drop = FALSE) + scale_linetype_manual(values = c(`Clear change` = "solid", `Not clear` = "22"), drop = FALSE) +
+    scale_x_continuous(limits = c(low - .16 * wide, low + 1.16 * wide), labels = if (question == "explain") function(v) paste0(v, "%") else function(v) formatC(v, digits = 1, format = "f")) + scale_y_continuous(breaks = unname(r), labels = wrap_names(names(r), TRUE), limits = c(.6, max(r) + .65), expand = c(0, 0)) +
+    labs(x = if (question == "explain") "Variation in bias explained" else paste0("Average error (", UNIT, ")"), y = NULL) + look()
+  list(plot = p, points = pts)
+}
+
+# Overview: three air samples with the same total particle volume, drawn to scale
+sample_circles <- function(n, radius, size = 200) {
+  cols <- ceiling(sqrt(n)); step <- (size - 2 * radius) / max(cols, 1); i <- seq_len(n) - 1; rows <- ceiling(n / cols); shake <- function(k) { v <- sin((i + 1) * k) * 43758.5453; v - floor(v) - .5 }; room <- if (n == 1) 0 else max(0, step - 2 * radius)
+  x <- radius + step * (i %% cols + .5) + room * shake(12.9898); y <- size / 2 + step * (i %/% cols - (rows - 1) / 2) + room * shake(78.233)
+  sprintf("<svg viewBox='0 0 %d %d' role='img' aria-label='%s'><rect width='%d' height='%d' rx='6' fill='#f5f8fc'/><path d='%s' stroke='%s' stroke-width='%.2f' stroke-linecap='round' fill='none'/></svg>", size, size, paste(format(n, big.mark = ","), if (n == 1) "particle" else "particles"), size, size, paste0(sprintf("M%.1f %.1fh0", x, y), collapse = ""), BLUE, 2 * radius)
+}
+sample_figure <- function(d = c(.15, .40, 1.50), largest = 26) {
+  peak <- max(TAB$response_curve$with_loss); a <- response_at(d) / peak; b <- response_at(d, "without_loss") / peak; n <- round((max(d) / d)^3); share <- function(x) if (x < .005) "less than 1%" else pct(x)
+  names <- c("Smaller particles", "Intermediate particles", "Larger particles"); amount <- c("Many particles", "Intermediate number", "Fewer particles"); level <- c("Weak modeled response", "Strongest modeled response", "Weak modeled response")
+  one <- function(i) div(class = "sample", strong(names[i]), div(class = "sample-size", paste(num(d[i], 2), UM)), HTML(sample_circles(n[i], largest * d[i] / max(d))),
+    div(join_parts(amount[i], ": ", format(n[i], big.mark = ","))), div(class = "bar", div(style = paste0("width:", round(100 * a[i], 1), "%"))), div(join_parts(level[i], ": ", share(a[i]))))
+  tagList(h3(class = "figure-title", "Three air samples with the same total particle volume"), div(class = "samples", one(1), one(2), one(3)),
+    p(class = "chart-note", "Circle sizes and particle numbers are to scale. The response is modeled with our reconstruction of the published model, as a share of the strongest response, for the same total particle volume. Without the additional loss of signal for small particles, the response at ", num(d[1], 2), " ", UM, " would be ", pct(b[1]), "."))
 }
 
 # Corrections used elsewhere

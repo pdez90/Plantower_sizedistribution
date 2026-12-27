@@ -38,7 +38,7 @@ The numbers in the text and charts follow the tables. Read the sentences around 
 
 `data/status.csv` lists each table as `current` or `preliminary`. Every chart that uses a table marked `preliminary` shows a "Preliminary results" badge, and the note in the same table says what is under review. The states are set in the last part of `tools/make_data.R`.
 
-The name and contact address under the title are `AUTHORS` and `CONTACT`, near the top of `app.R`.
+The name and contact address under the title are `AUTHORS`, `CONTACT` and `AFFILIATION`, near the top of `app.R`.
 
 ## Publish on Posit Connect Cloud
 
@@ -51,4 +51,4 @@ The name and contact address under the title are `AUTHORS` and `CONTACT`, near t
 
 ## Licenses
 
-The code is under the MIT License of this repository. The data keep the terms of their providers, listed on the page "Methods, data and limitations" of the site.
+The code is under the MIT License of this repository. The data keep the terms of their providers, listed on the page "Methods and data" of the site.
