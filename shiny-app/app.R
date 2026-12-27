@@ -35,7 +35,7 @@ ui <- page_navbar(
   theme = bs_theme(version = 5, primary = "#1757ac", "font-family-base" = "system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif", "body-color" = INK),
   header = tags$head(tags$script(HTML("Shiny.addCustomMessageHandler('top', function(x) { window.scrollTo(0, 0); });")), tags$link(rel = "stylesheet", href = "style.css"), tags$meta(name = "description", content = "How particle size and composition affect PurpleAir PM2.5 readings, at monitoring stations in the United States and the United Kingdom")),
   footer = div(class = "foot", div(class = "page", p("These findings are from an ongoing study and have not yet been peer reviewed. This research is independent of PurpleAir, Plantower and the US Environmental Protection Agency. ", if (any(TAB$status$state == "preliminary")) tagList("Those marked ", span_mark("Preliminary results", ""), " are still under review, for the reason given under Methods and data.")),
-    p(tags$a(href = REPO, "Code and tables of this site"), ". The analysis code will be added there."))),
+    p(tags$a(href = REPO, "Code and tables of this site"), ". The analysis code is in the same repository."))),
 
   nav_panel("Overview", value = "overview", page(
     h1("What does a PurpleAir monitor actually measure?"),
@@ -237,7 +237,7 @@ ui <- page_navbar(
       li("London particle sizes and composition: \u00a9 Crown 2026 copyright Defra via ", tags$a(href = "https://uk-air.defra.gov.uk", "uk-air.defra.gov.uk"), ", licensed under the Open Government Licence."),
       li("Table Mountain: Ouimette et al. (2022), ", tags$a(href = "https://doi.org/10.5194/amt-15-655-2022", "Atmos. Meas. Tech. 15, 655"), "."),
       li("Model of the sensor: Ouimette et al. (2024), ", tags$a(href = "https://doi.org/10.1080/02786826.2023.2285935", "Aerosol Sci. Technol. 58, 1"), ". US EPA correction: Barkjohn et al. (2021), ", tags$a(href = "https://doi.org/10.5194/amt-14-4617-2021", "Atmos. Meas. Tech. 14, 4617"), "."),
-      li("Map outlines: Natural Earth, public domain."), li("Code of this site: MIT License. The data keep the terms above. The code of the analyses will be added to the same repository."))))
+      li("Map outlines: Natural Earth, public domain."), li("Code of this site: MIT License. The data keep the terms above. The code of the analyses is in the same repository."))))
 )
 
 server <- function(input, output, session) {
