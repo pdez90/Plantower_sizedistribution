@@ -54,10 +54,10 @@ chart_mix <- function(narrow = FALSE) {
 # What the sensor sees
 x_diameter <- function(lim = c(.05, 5)) scale_x_log10(breaks = c(.05, .1, .2, .3, .5, 1, 2.5, 5), labels = c("0.05", "0.1", "0.2", "", "0.5", "1", "2.5", "5"), limits = lim, expand = expansion(mult = .01))
 chart_response <- function(diameter, narrow = FALSE) {
-  d <- TAB$response_curve; m <- max(d$with_loss); k <- c("With additional attenuation of small particles" = "with_loss", "No additional attenuation" = "without_loss")
+  d <- TAB$response_curve; m <- max(d$with_loss); k <- c("Published response (Figure 5 approximation)" = "with_loss", "No additional small-particle attenuation" = "without_loss")
   l <- do.call(rbind, lapply(names(k), function(n) data.frame(x = d$diameter_um, y = 100 * d[[k[n]]] / m, series = n))); l$series <- factor(l$series, names(k))
   l$tip <- tip_html(paste(formatC(l$x, digits = 2, format = "fg", flag = "#"), UM), Response = paste0(num(l$y, 0), "% of the peak"))
-  short <- if (narrow) c("With additional attenuation", "No additional attenuation") else names(k)
+  short <- if (narrow) sub(" (", "\n(", names(k), fixed = TRUE) else names(k)
   here <- l[l$series == names(k)[1], ]; here <- here[which.min(abs(log(here$x / diameter))), ]
   p <- ggplot(l, aes(x, y, colour = series, linetype = series)) + geom_vline(xintercept = diameter, colour = "#b9b9b9", linewidth = .5) + geom_line(linewidth = 1) + geom_point(data = here, size = 5, shape = 21, fill = BLUE, colour = "white", stroke = 1.2, show.legend = FALSE) +
     scale_colour_manual(values = c(BLUE, ORANGE), labels = short) + scale_linetype_manual(values = c("solid", "31"), labels = short) + x_diameter() + scale_y_continuous(expand = expansion(mult = c(.01, .06)), labels = function(v) paste0(v, "%")) +
@@ -147,27 +147,28 @@ sample_circles <- function(n, radius, size = 200) {
   x <- radius + step * (i %% cols + .5) + room * shake(12.9898); y <- size / 2 + step * (i %/% cols - (rows - 1) / 2) + room * shake(78.233)
   sprintf("<svg viewBox='0 0 %d %d' role='img' aria-label='%s'><rect width='%d' height='%d' rx='6' fill='#f5f8fc'/><path d='%s' stroke='%s' stroke-width='%.2f' stroke-linecap='round' fill='none'/></svg>", size, size, paste(format(n, big.mark = ","), if (n == 1) "particle" else "particles"), size, size, paste0(sprintf("M%.1f %.1fh0", x, y), collapse = ""), BLUE, 2 * radius)
 }
-RESPONSES <- c("Figure 5-informed response" = "with_loss", "Without additional small-particle attenuation" = "without_loss", "With estimated small-particle attenuation" = "estimated_loss")
-SAMPLES <- c("Smaller particles" = .15, "Intermediate particles" = .40, "Larger particles" = 1.50)
-relative_signal <- function(d, response) response_at(d, response) / response_at(SAMPLES[[2]], response)
+RESPONSES <- c("Published response (Figure 5 approximation)" = "with_loss", "No additional small-particle attenuation" = "without_loss", "Response estimated from our field measurements" = "estimated_loss")
+SAMPLES <- c("Smallest particles" = .15, "Small particles" = .20, "Intermediate particles" = .40, "Large particle" = 1.50); FOCUS <- 2; COMPARED_WITH <- .40
+relative_signal <- function(d, response) response_at(d, response) / response_at(COMPARED_WITH, response)
 share_text <- function(x) if (x < .01) "less than 1%" else pct(x)
 sample_figure <- function(largest = 26) {
-  d <- unname(SAMPLES); n <- round((max(d) / d)^3); amount <- c("Many particles", "Intermediate number", "Single particle")
-  one <- function(i) div(class = "sample", strong(names(SAMPLES)[i]), div(class = "sample-size", paste(num(d[i], 2), UM)), HTML(sample_circles(n[i], largest * d[i] / max(d))),
-    div(if (n[i] == 1) amount[i] else join_parts(amount[i], ": ", format(n[i], big.mark = ","))), uiOutput(paste0("signal_", i)))
-  tagList(h3(class = "figure-title", "Three air samples with the same total particle volume"),
-    div(class = "choose", radioButtons("response_model", "Choose a model", RESPONSES)), div(class = "samples", one(1), one(2), one(3)),
-    p(class = "chart-note", "Each sample contains approximately the same total particle volume. Assuming equal particle density, the samples also contain the same particle mass. The bars show the predicted sensor response relative to particles ", num(d[2], 2), " ", UM, " in diameter. Circle sizes and particle numbers are to scale."),
-    uiOutput("response_note"))
+  d <- unname(SAMPLES); n <- round((max(d) / d)^3)
+  one <- function(i) div(class = paste("sample", if (i == FOCUS) "focus"), strong(names(SAMPLES)[i]), div(class = "sample-size", paste(num(d[i], 2), UM)), HTML(sample_circles(n[i], largest * d[i] / max(d))),
+    div(paste(format(n[i], big.mark = ","), if (n[i] == 1) "particle" else "particles")), uiOutput(paste0("signal_", i)), if (i == FOCUS) div(class = "focus-note", "The models differ most here"))
+  tagList(h3(class = "figure-title", "Four air samples with the same total particle volume"),
+    div(class = "choose", radioButtons("response_model", "Choose a model", RESPONSES)), div(class = "samples", lapply(seq_along(d), one)),
+    p(class = "chart-note", strong("What the percentages mean."), " Each bar shows the modeled light signal that the sensor records from particles of one size, divided by the signal from the same total volume of ", num(COMPARED_WITH, 2), " ", UM, " particles. Assuming equal particle density, the samples also contain the same particle mass, so this is also the relative signal per unit mass. It is not the share of particles that the sensor detects."),
+    p(strong("Why does the difference matter?"), " At ", num(d[FOCUS], 2), " ", UM, ", our fitted model predicts a substantially stronger response than the published curve suggests. At ", num(d[1], 2), " ", UM, ", both models predict very little signal. Our findings suggest that the sensor may respond more strongly to small particles than previously assumed, although particle growth and uncertainty in measured diameters could also explain some of this difference."),
+    tags$details(class = "chart-table", tags$summary("Compare the three models"), div(class = "table-wrap plain", tableOutput("response_table")), response_notes()))
 }
 signal_bar <- function(i, response) { a <- relative_signal(SAMPLES[[i]], response); tagList(div(class = "bar", div(style = paste0("width:", round(100 * a, 1), "%"))), div("Predicted relative signal: ", strong(class = "keep", share_text(a)))) }
-response_note <- function(response) {
-  at <- function(d, k = response) share_text(relative_signal(d, k)); small <- SAMPLES[[1]]
-  p(class = "chart-note", switch(response,
-    with_loss = join_parts("This response is our reconstruction of the published model, based on Figure 5 of Ouimette et al. (2024). It assumes an additional loss of signal below 0.30 ", UM, "."),
-    without_loss = join_parts("This response removes the additional loss of signal. Small particles still scatter less light, so ", num(small, 2), " ", UM, " particles produce ", at(small), " of the signal of ", num(SAMPLES[[2]], 2), " ", UM, " particles."),
-    estimated_loss = join_parts("This response uses our estimated midpoint of ", num(V$mid, 2), " ", UM, ", the diameter at which half of the expected signal is retained. We estimated it from all locations together, with water uptake included. Midpoints from ", num(V$mid_lo, 2), " to ", num(V$mid_hi, 3), " ", UM, " performed similarly. At ", num(small, 2), " ", UM, ", below the midpoint, the signal stays small. At 0.20 ", UM, ", it is ", at(.2), ", compared with ", at(.2, "with_loss"), " in the Figure 5-informed response.")),
-    " The diameters are those of the particles as they cross the laser, so the figure adds no water uptake.")
+response_table <- function() { o <- data.frame(names(RESPONSES), lapply(SAMPLES, function(d) sub("less than ", "<", vapply(RESPONSES, function(k) share_text(relative_signal(d, k)), ""))), check.names = FALSE); names(o) <- c("Predicted relative signal at", paste(num(unname(SAMPLES), 2), "&micro;m")); o }
+response_notes <- function() {
+  at_midpoint <- function(m) { d <- SAMPLES[[FOCUS]]; pct(relative_signal(d, "without_loss") * plogis((d - m) / .01)) }
+  tagList(p(class = "chart-note", strong(names(RESPONSES)[1]), " is our reconstruction of the published model, based on Figure 5 of Ouimette et al. (2024). It assumes an additional loss of signal below 0.30 ", UM, "."),
+    p(class = "chart-note", strong(names(RESPONSES)[2]), " removes this loss. Small particles still scatter less light per unit volume."),
+    p(class = "chart-note", strong(names(RESPONSES)[3]), " assumes that half of the expected signal is retained at ", num(V$mid, 2), " ", UM, ". We estimated this midpoint from all locations together, with water uptake included. Midpoints from ", num(V$mid_lo, 2), " to ", num(V$mid_hi, 3), " ", UM, " performed similarly and would give ", at_midpoint(V$mid_hi), " to ", at_midpoint(V$mid_lo), " at ", num(SAMPLES[[FOCUS]], 2), " ", UM, ". A model without additional attenuation also performed similarly."),
+    p(class = "chart-note", "Circle sizes and particle numbers are to scale. The diameters are those of the particles as they cross the laser, so the figure adds no water uptake."))
 }
 
 # Corrections used elsewhere

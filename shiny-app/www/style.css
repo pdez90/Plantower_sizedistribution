@@ -54,7 +54,7 @@ h3 + p { margin-top: .3rem; }
 .accuracy .chart { grid-area: chart; margin-top: .4rem; }
 .story .answer { background: #f5f8fc; border-left: 4px solid #1757ac; padding: .6rem 1rem; margin-bottom: .8rem; }
 .figure-title { margin: 1.2rem 0 .6rem; }
-.samples { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; max-width: 760px; font-size: .92rem; line-height: 1.45; margin-bottom: .6rem; }
+.samples { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .9rem; max-width: 960px; font-size: .92rem; line-height: 1.45; margin-bottom: .6rem; }
 .samples svg { width: 100%; display: block; margin: .4rem 0; }
 .sample-size { color: #5c5c5c; }
 .bar { height: 10px; background: #e6e6e6; border-radius: 3px; margin: .35rem 0; overflow: hidden; }
@@ -67,3 +67,6 @@ h3 + p { margin-top: .3rem; }
 .choose .shiny-options-group { display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; } .choose .radio { margin: 0; } .choose .form-group { width: auto; margin-bottom: .7rem; } .choose .control-label { font-weight: 600; }
 .keep { white-space: nowrap; } .choose .radio label { display: flex; align-items: flex-start; } .choose .radio input { flex: none; margin-top: .2rem; } .choose .radio span { margin-left: .4rem; }
 .message { max-width: 850px !important; text-wrap: balance; }
+.sample { padding: .6rem .6rem .5rem; border: 2px solid transparent; border-radius: 8px; } .sample.focus { border-color: #1757ac; background: #fff; box-shadow: 0 1px 6px rgba(23, 87, 172, .16); }
+.focus-note { color: #1757ac; font-weight: 620; margin-top: .25rem; }
+@media (max-width: 720px) { .samples { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: .84rem; } .sample { padding: .5rem; } }
