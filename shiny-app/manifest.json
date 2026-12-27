@@ -1213,16 +1213,16 @@
   },
   "files": {
     "R/charts.R": {
-      "checksum": "7b132cd90248bd24fec8c8d45c031214"
+      "checksum": "69c202371d606d19684a7ddbc93c8507"
     },
     "R/helpers.R": {
       "checksum": "fa46c07134a5c1c2211ef47265e444a1"
     },
     "R/values.R": {
-      "checksum": "102e9490717a6a03d2edb59f3658cd43"
+      "checksum": "896a81c9f853cabb4d8f4527c827937e"
     },
     "app.R": {
-      "checksum": "eb1c53d614d82093ca7f45c7f22024c9"
+      "checksum": "6a525d00b4468960dbe481f42e1edd9c"
     },
     "data/corrections_elsewhere.csv": {
       "checksum": "96bd9d0861380f456a47095d8b50f896"
@@ -1252,7 +1252,7 @@
       "checksum": "83b5477c28247f5245e13f80fc5de875"
     },
     "data/response_curve.csv": {
-      "checksum": "96fb71ef9718ece0d1a7de9547e34f67"
+      "checksum": "267bdcc8f620ce599f1ae9a9fe3868df"
     },
     "data/sites.csv": {
       "checksum": "43e99af678dd4ebee0c89426c0215e7e"
@@ -1265,6 +1265,9 @@
     },
     "data/small_particles_by_place.csv": {
       "checksum": "f6327423e553113a00985bce7a361c10"
+    },
+    "data/small_particles_shared_error.csv": {
+      "checksum": "1286e6e26be0a7b2b6019812337b6faa"
     },
     "data/small_particles_simulation.csv": {
       "checksum": "0510134d8de3d69cf3ee60c658b58b66"
@@ -1279,7 +1282,7 @@
       "checksum": "3fac7a90615ecc71319f0498e8b5e15d"
     },
     "www/style.css": {
-      "checksum": "fea1e364878bbe811f96b2a0807f9702"
+      "checksum": "180fc8e8abbb642a5a8a8b9bb38fdc2b"
     }
   },
   "users": null

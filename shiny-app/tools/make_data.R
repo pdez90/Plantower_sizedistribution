@@ -75,8 +75,9 @@ qsca <- function(D, m = complex(real = 1.52, imaginary = .002), lam = .657) vapp
 stopifnot(abs(qsca(10*.657/pi, complex(real = 1.5, imaginary = 0))-2.8820) < 1e-3)                                       # published value
 S <- function(d) ifelse(d < .3, 1, exp(approx(log(c(.3,.4,.7,1,2,10)), log(c(1,.724,.34,.135,.047,.01)), log(d), rule = 2)$y))
 P <- function(d) approx(c(.20,.22,.24,.25,.26,.28,.30), c(.01,.08,.30,.48,.70,.90,1), d, yleft = 0, yright = 1)$y
+q <- src("midpoint"); MID <- q$best[q$version == "main" & q$model == 1 & q$growth][1]                                      # estimated midpoint, all locations together, with particle growth
 D <- exp(seq(log(.05), log(5), length.out = 231)); per_volume <- 1.5*qsca(D)/D                                           # scattering cross-section / volume
-out(data.frame(diameter_um = D, light_per_volume = per_volume, with_loss = per_volume*S(D)*P(D), without_loss = per_volume*S(D)), "response_curve")
+out(data.frame(diameter_um = D, light_per_volume = per_volume, with_loss = per_volume*S(D)*P(D), without_loss = per_volume*S(D), estimated_loss = per_volume*S(D)*plogis((D-MID)/.01)), "response_curve")
 
 ## Testing the model at six sites
 SITE6 <- c("Manchester, to Aug 2020" = "Manchester, 2019-20", "Manchester, Sep 2020 to 23 Aug 2021" = "Manchester, 2020-21", "Manchester, from 24 Aug 2021" = "Manchester, 2021-22")
@@ -101,7 +102,9 @@ q <- src("dry"); q <- q[q$version == "hours, PurpleAir at least 0.5" & q$kappa =
 out(data.frame(laser_humidity = q$laser_RH, hours = q$hours, error_reduction = q$gain, lo = q$lo, hi = q$hi, expected_from_growth = q[["expected: Figure 5 + growth"]]), "small_particles_by_humidity")
 one <- function(k, group) { x <- src(k); x <- x[x$true_midpoint == "0.25", ]; z <- x[x$case == "noise only", ]; x <- x[x$case == "Final: instrument-specific size errors", ]
   data.frame(site = if (group) "Combined" else nm(x$site), median_estimate = x$median, lo = x$lo, hi = x$hi, at_or_below_0_20 = x[["at_or_below_0.20"]], noise_only_at_or_below_0_20 = z[["at_or_below_0.20"]][if (group) 1 else match(x$site, z$site)]) }
-out(rbind(one("errors_all", TRUE), one("errors_one", FALSE)), "small_particles_supported_errors")                          # simulations with diameter errors supported for each instrument
+out(rbind(one("errors_all", TRUE), one("errors_one", FALSE)), "small_particles_supported_errors")                          # simulations with diameter errors in a plausible range for each instrument
+x <- src("errors_all"); x <- x[x$true_midpoint == "0.25" & grepl("common error", x$case), ]                                 # the same diameter error in every instrument
+out(data.frame(true_over_reported = as.numeric(sub(".* ", "", x$case)), median_estimate = x$median, lo = x$lo, hi = x$hi, at_or_below_0_20 = x[["at_or_below_0.20"]]), "small_particles_shared_error")
 
 ## Better optical models: prediction of PurpleAir readings and local calibration, as changes from the physical model
 q <- src("optics"); q <- q[q$place %in% c("ASCENT, mean of three stations", "Manchester", "London") & q$measure %in% c("R2, ln PurpleAir", "MAE, local calibration") & grepl("^(B|C|D|E|E0):", q$row), ]

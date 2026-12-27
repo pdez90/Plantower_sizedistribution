@@ -64,3 +64,6 @@ h3 + p { margin-top: .3rem; }
 @media (max-width: 720px) { h1 { font-size: 1.5rem; } .maps { grid-template-columns: minmax(0, 1fr); gap: 0; } .lead-text { font-size: 1.05rem; } .table-wrap.plain table { font-size: .82rem; } .table-wrap.plain :is(th, td) { padding-left: .25rem; padding-right: .35rem; } }
 .table-wrap td { vertical-align: top; }
 #status td:nth-child(2), #status td:nth-child(3) { white-space: nowrap; }
+.choose .shiny-options-group { display: flex; flex-wrap: wrap; gap: .1rem 1.4rem; } .choose .radio { margin: 0; } .choose .form-group { width: auto; margin-bottom: .7rem; } .choose .control-label { font-weight: 600; }
+.keep { white-space: nowrap; } .choose .radio label { display: flex; align-items: flex-start; } .choose .radio input { flex: none; margin-top: .2rem; } .choose .radio span { margin-left: .4rem; }
+.message { max-width: 850px !important; text-wrap: balance; }

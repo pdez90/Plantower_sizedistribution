@@ -40,15 +40,15 @@ ui <- page_navbar(
   nav_panel("Overview", value = "overview", page(
     h1("What does a PurpleAir monitor actually measure?"),
     if (nzchar(AUTHORS)) p(class = "authors", if (nzchar(CONTACT)) tags$a(href = paste0("mailto:", CONTACT), title = CONTACT, AUTHORS) else AUTHORS, if (nzchar(AFFILIATION)) paste(" |", AFFILIATION)),
-    p(class = "message", "We can improve our understanding of what PurpleAir measures without necessarily improving our estimates of how much particulate matter is in the air."),
+    p(class = "message", "We could predict what PurpleAir monitors report more accurately, but this did little to improve our estimates of how much particulate matter was actually in the air."),
     div(class = "opening",
       div(p("Two days with the same amount of fine particulate matter (", PM, ") in the air can produce very different PurpleAir readings. Why?"),
         p("PurpleAir monitors estimate particle mass by measuring how much light airborne particles scatter. The amount of light scattered depends on particle size, chemical composition and how much water the particles absorb from the surrounding air."),
         p("We examined measurements from ", word(V$sites), " monitoring locations across the United States and United Kingdom to understand how these factors influence PurpleAir readings and whether accounting for them can improve estimates of air pollution.")),
       div(class = "callout", h2("What we found"), tags$ul(
-        li(strong("Particle size matters."), " Understanding how particles scatter light allows us to predict much of the day-to-day variation in PurpleAir readings."),
-        li(strong("Small particles may contribute more than expected."), " Our predictions generally improved when we increased the contribution of particles smaller than 0.30 ", UM, "."),
-        li(strong("Understanding measurement errors does not always help correct them."), " Detailed measurements of particle size and composition helped explain why PurpleAir readings differed from reference measurements, but rarely improved our estimates of ", PM, ".")))),
+        li(strong("Particle size matters."), " For the same amount of particulate matter, PurpleAir can produce very different readings depending on particle size and composition."),
+        li(strong("Small particles may contribute more than expected."), " Predictions generally improved when our model assigned greater weight to particles smaller than 0.30 ", UM, "."),
+        li(strong("More detailed measurements rarely improved calibration."), " Adding particle size and composition to correction equations produced a clear improvement only in Manchester in our main comparison.")))),
 
     div(class = "accuracy",
       h2("How accurate are PurpleAir measurements?"),
@@ -61,19 +61,15 @@ ui <- page_navbar(
     p("Why does the same correction work better in some locations than others? One possible explanation is that the particles themselves are different."),
     actionLink("go_stations", "Explore measurements at each station", class = "more"),
 
-    story("Why does particle size matter?", p("Imagine two samples of air containing the same mass of particles. One contains many small particles, while the other contains fewer, larger particles."),
-      p("These two samples can scatter very different amounts of light and produce different PurpleAir readings."),
+    story("Why does particle size matter?", p("Imagine three air samples containing the same total mass of particles, all made of the same material. One contains many small particles, another contains fewer intermediate-sized particles, and the third contains a single large particle. How differently would PurpleAir respond to each sample?"),
       sample_figure(),
       p("A physical model of the Plantower PMS5003 sensor inside PurpleAir predicts that, for the same total particle volume, the sensor responds most strongly to particles approximately ", num(V$peak, 1), " ", UM, " in diameter. Its response is considerably weaker for particles larger than 1 ", UM, "."),
       p("Using measured particle size distributions, humidity and temperature, we could predict much of the daily variation in PurpleAir readings across six monitoring locations. A simpler model based on total particle volume also performed well."), to = "go_sensor", label = "Explore how the sensor responds to different particle sizes"),
 
-    story("Can PurpleAir detect particles smaller than 0.3 \u00b5m?", p(class = "answer", strong("Our measurements cannot answer this question."), " They do not show the smallest particle that PurpleAir can detect. They do suggest that small particles may contribute more to its readings than expected."),
-      p("Small particles scatter relatively little light, making them difficult for optical sensors to detect."),
-      p("Our reconstruction of a published physical model assumes that the sensor registers progressively less of the available scattering signal as particle diameter decreases below 0.30 ", UM, "."),
-      p("We generally predicted PurpleAir readings more accurately when we reduced this assumed loss of signal."),
-      p("One possibility is that PurpleAir is more sensitive to small particles than the model assumes. Another is that particles are larger when they reach the sensor than our independent measurements suggest, either because they absorb moisture or because of uncertainty in particle sizing."),
-      p("The improvement persisted under some relatively dry conditions. Simulations also indicated that the instrument-specific sizing uncertainties we evaluated rarely reproduced the combined findings across locations."),
-      p("We still cannot determine the smallest particle that PurpleAir can detect."), to = "go_small", label = "Explore the evidence on small particles"),
+    story("How much do particles smaller than 0.3 \u00b5m contribute to PurpleAir readings?", p(class = "answer", strong("Small particles appear to contribute more to PurpleAir readings than our reconstruction of a published physical model predicts.")),
+      p("Small particles scatter relatively little light, making them difficult for optical sensors to detect. The original model assumes an additional loss of signal for particles smaller than 0.30 ", UM, ". Across several monitoring locations, reducing this assumed loss generally improved our predictions."),
+      p("The improvement persisted under some relatively dry conditions. Simulations suggested that the instrument-specific measurement uncertainties we evaluated were unlikely to fully explain the combined observations."),
+      p("However, uncertainty in particle size, water uptake and the sensor's internal processing prevents us from determining the smallest particle PurpleAir can detect."), to = "go_small", label = "Explore the evidence on small particles"),
 
     story("Can we use this knowledge to improve accuracy?", p("We asked two related questions."),
       tags$ol(li("When we know the ", PM, " concentration from a reference instrument, can particle size and composition explain why PurpleAir readings differ from it?"),
@@ -107,7 +103,7 @@ ui <- page_navbar(
         chart_ui("mix", "How particle composition varies among stations", "Average contributions of organic aerosol, sulfate and nitrate to their combined mass. Other particle components, including black carbon, mineral dust, ammonium and sea salt, are excluded from this comparison.", tables = "sites", height = "400px")),
     p(class = "chart-note", "Both UK reference monitors and three of the five US reference monitors shown here also estimate particle mass using scattered light. Differences between PurpleAir and reference measurements may therefore reflect uncertainties in both instruments."))),
 
-  nav_panel("How PurpleAir works", value = "sensor", page(
+  nav_panel("How it works", value = "sensor", page(
     h1("What the sensor sees"), lead("Inside a PurpleAir monitor, a fan draws air through a sensor containing a laser and a light detector. As particles cross the laser beam, they scatter light. The sensor uses this light to estimate particle size, number and ultimately ", PM, " mass concentration."),
     p("Two features of this process affect measurement accuracy."),
     p(strong("Small particles scatter relatively little light."), " Some produce signals too weak for the sensor to distinguish from background noise."),
@@ -151,10 +147,11 @@ ui <- page_navbar(
         p("The midpoint with the lowest prediction error was below 0.25 ", UM, " at every location, but at most of them a wide range of midpoints performed similarly. At Rubidoux, every midpoint we tried did."),
         two(div(div(class = "table-wrap plain", tableOutput("midpoints")), p(class = "chart-note", "Particle growth in humid air is modeled. The lowest midpoint tested was 0.15 ", UM, ", so a value of 0.150 means 0.15 ", UM, " or lower. The last column gives the midpoints whose error was not clearly higher than the lowest. The combined estimate averages six locations, with the three Manchester periods counted as one.")),
           div(h3("What the simulations show"), p("We simulated a sensor with a true midpoint of 0.25 ", UM, " and estimated its midpoint in the same way as for the real sensors."), div(class = "table-wrap plain", tableOutput("simulations")),
-            p(class = "chart-note", "Combined estimates over all locations. The supported errors are the ranges that independent evidence allows for each sizing instrument. An underestimate of 10% lies outside all of them, but the Manchester diameters above 0.22 ", UM, " have no independent check."))),
+            p(class = "chart-note", "Combined estimates over all locations. We used published calibration criteria, instrument comparisons and available calibration records to define plausible ranges of particle sizing errors. These ranges are estimates because the actual measurement errors during the study are unknown. An underestimate of 10% lies outside all of them, but the Manchester diameters above 0.22 ", UM, " have no independent check."))),
         div(class = "callout", h3(paste0("Does this mean PurpleAir can detect particles as small as ", num(V$mid, 2), " ", UM, "?")),
           p("We cannot establish this from our measurements. In simulations, a sensor with a true response midpoint of 0.25 ", UM, " appeared to have a midpoint of approximately ", num(V$sim, 2), " ", UM, " when particle diameters and water uptake were both underestimated. Underestimating diameters by 10% was sometimes enough on its own, giving 0.20 ", UM, " or lower in ", pct(V$sim_sizes), " of simulations, compared with ", pct(V$sim_both), " for both errors together."),
-          p("With only the errors supported for each instrument, the estimate was 0.20 ", UM, " or lower in ", pct(V$sim_supported, 1), " of simulations for all locations together. At single locations it happened in ", num(100 * V$sim_supported_one[1], 0), " to ", pct(V$sim_supported_one[2]), " of simulations, about as often as with random noise alone, so one location is not enough to tell."),
+          p("With errors drawn from the plausible range for each instrument, the estimate was 0.20 ", UM, " or lower in ", pct(V$sim_supported, 1), " of simulations for all locations together. At single locations it happened in ", num(100 * V$sim_supported_one[1], 0), " to ", pct(V$sim_supported_one[2]), " of simulations, about as often as with random noise alone, so one location is not enough to tell."),
+          p("When all instruments were assumed to underestimate particle diameters systematically, the apparent increase in sensitivity was easier to reproduce. For example, when true diameters were 10% larger than reported across all instruments, ", pct(V$sim_shared), " of simulations produced an estimated midpoint of 0.20 ", UM, " or lower. This is higher than the ", pct(V$sim_sizes), " above, although the diameter error is the same. In the ", pct(V$sim_sizes), " scenario, diameter was the only systematic error. In the ", pct(V$sim_shared), " scenario, water uptake, the optical properties of the particles and the form of the signal loss also varied within plausible ranges."),
           p("The value of ", num(V$mid, 2), " ", UM, " is an estimated midpoint of the effective response, not a detection limit."),
           p("Our findings therefore suggest that small particles may make a greater contribution to PurpleAir readings than our reconstruction of the published model predicts. Further experiments are needed to determine why."))),
       nav_panel("From one place to another",
@@ -172,7 +169,7 @@ ui <- page_navbar(
         p("The gain from modeled growth held whichever station we left out. The poorer transfer with humidity and temperature terms rested mostly on London. Without London, these terms increased the average error by only ", num(V$weather_nolondon, 2), ", and the increase was not clear."),
         p("Without additional humidity and temperature terms, the error of the original physical model after removing the offset was within 25% of the locally fitted model's error in ", V$near, " of ", V$pairs, " comparisons. When these meteorological terms were included, this occurred in only ", word(V$near_weather), " comparisons, partly because the locally fitted models had become more accurate. Relationships between weather and sensor readings may differ among locations."))))),
 
-  nav_panel("Explaining vs. correcting bias", value = "explain", page(
+  nav_panel("Explaining vs. correcting", value = "explain", page(
     h1("Does understanding measurement bias help us correct it?"), lead("We asked two related questions."),
     p(strong("Can we explain why PurpleAir readings differ from reference measurements?"), " When the reference ", PM, " concentration is known, we can investigate whether particle size and composition help explain why PurpleAir readings are higher or lower."),
     p(strong(join_parts("Can we improve estimates of ambient ", PM, "?")), " When reference measurements are unavailable, we must estimate ", PM, " from the PurpleAir reading and other available information. We tested whether adding particle size and composition improves these estimates beyond what we can achieve using PurpleAir readings, humidity and temperature alone."),
@@ -189,8 +186,9 @@ ui <- page_navbar(
     p("Particle size can also influence calibration in competing ways. For a given PurpleAir reading, particles that scatter more light per unit mass would suggest a lower actual ", PM, " concentration. However, these particles may also occur more frequently on days with higher pollution concentrations. These relationships can partially offset one another."),
     p("Uncertainties in measurements of particle size, composition and reference ", PM, " may further limit the improvement achievable through calibration."))),
 
-  nav_panel("Calibration across locations", value = "elsewhere", page(
-    h1("How well do calibration equations work in new locations?"), lead("PurpleAir monitors are often used in places without nearby reference measurements. We therefore tested whether calibration equations developed at one or more monitoring stations could accurately estimate ", PM, " elsewhere."),
+  nav_panel("Transferability", value = "elsewhere", page(
+    h1("How well do calibration equations work in new locations?"), lead("Transferability describes how well a correction developed using measurements from one location or time period performs when applied elsewhere or at another time."),
+    p("PurpleAir monitors are often used in places without nearby reference measurements. We therefore tested whether calibration equations developed at one or more monitoring stations could accurately estimate ", PM, " elsewhere."),
     p("For each comparison, we excluded the destination station when developing the transferred calibration."),
     div(class = "inline", radioButtons("group", "Destination", c("United States" = "US", "United Kingdom" = "UK"), inline = TRUE)),
     chart_ui("elsewhere", "Average error at the destination station", join_parts("Mean absolute difference between corrected PurpleAir and reference ", PM, " (", UNIT, ")"), tables = "corrections_elsewhere", height = "390px"),
@@ -269,6 +267,8 @@ server <- function(input, output, session) {
 
   chart_server("response", function(n) chart_response(input$diameter, n), function() { x <- c(.1, .15, .2, .25, .3, .4, .5, .7, 1, 1.5, 2, 2.5); m <- max(TAB$response_curve$with_loss); data.frame(`Diameter (um)` = num(x, 2), `With additional attenuation` = pct(response_at(x) / m), `No additional attenuation` = pct(response_at(x, "without_loss") / m), check.names = FALSE) },
     function() paste0("Response of the sensor by particle diameter. It peaks near ", num(V$peak, 1), " micrometers and is ", pct(V$at2), " of the peak at 2 micrometers."))
+  for (k in seq_along(SAMPLES)) local({ i <- k; output[[paste0("signal_", i)]] <- renderUI(signal_bar(i, input$response_model)) })
+  output$response_note <- renderUI(response_note(input$response_model))
   output$diameter_text <- renderUI({ x <- response_at(input$diameter) / max(TAB$response_curve$with_loss); p(class = "readout", "For the same total particle volume, the predicted sensor response at ", num(input$diameter, 2), " ", UM, " is ", strong(if (x < .005) "less than 1%" else pct(x)), " of the maximum modeled response.") })
   chart_server("seen", function(n) chart_seen(input$seen_site, n), function() { d <- pick(TAB$typical_sizes, site = input$seen_site); s <- d$volume_share * response_at(d$diameter_um); g <- cut(d$diameter_um, c(0, .1, .2, .3, .4, .7), c("0.05 to 0.1", "0.1 to 0.2", "0.2 to 0.3", "0.3 to 0.4", "0.4 to 0.6")); data.frame(`Diameter (um)` = levels(g), `Share of volume` = pct(tapply(d$volume_share, g, sum) / sum(d$volume_share)), `Share of signal` = pct(tapply(s, g, sum) / sum(s)), check.names = FALSE) },
     function() paste("Particle volume and modeled signal by diameter at", input$seen_site, "on a typical day. The signal comes mostly from particles above 0.25 micrometers."))
@@ -284,8 +284,8 @@ server <- function(input, output, session) {
     function() paste0("Error when the relationship fitted at one of six stations is used at another, for: ", input$transfer_model, ". The table has the values."))
   output$midpoints <- renderTable({ d <- TAB$small_particles_by_place; tested <- range(TAB$small_particles$midpoint_um); show <- function(lo, hi) ifelse(lo <= tested[1] & hi >= tested[2], "No limit identified", paste(num(lo, 3), "to", num(hi, 3)))
     o <- data.frame(Location = c(d$site, "Combined"), Days = c(d$days, ""), `Best midpoint (um)` = num(c(d$best, V$mid), 3), `Similar performance (um)` = c(show(d$lowest, d$highest), show(V$mid_lo, V$mid_hi)), check.names = FALSE); names(o) <- sub("(um)", "(&micro;m)", names(o), fixed = TRUE); o }, spacing = "s", sanitize.colnames.function = identity)
-  output$simulations <- renderTable({ s <- pick(TAB$small_particles_simulation, analyst_models_growth = TRUE); a <- s[match(c("noise only", "growth too small", "sizes 10% low", "sizes 10% low, growth too small"), s$case), ]; b <- pick(TAB$small_particles_supported_errors, site = "Combined"); k <- c("median_estimate", "at_or_below_0_20"); d <- rbind(a[1, k], b[k], a[-1, k])
-    o <- data.frame(c("Random noise only", "Errors supported for each instrument", "Water uptake underestimated", "Diameters underestimated by 10%", "Both underestimated"), num(d$median_estimate, 2), ifelse(d$at_or_below_0_20 > 0 & d$at_or_below_0_20 < .01, pct(d$at_or_below_0_20, 1), pct(d$at_or_below_0_20)), check.names = FALSE); names(o) <- c("Error in the simulation", "Median estimate (&micro;m)", "Estimates of 0.20 &micro;m or lower"); o }, spacing = "s", sanitize.colnames.function = identity)
+  output$simulations <- renderTable({ s <- pick(TAB$small_particles_simulation, analyst_models_growth = TRUE); a <- s[match(c("noise only", "growth too small", "sizes 10% low", "sizes 10% low, growth too small"), s$case), ]; b <- pick(TAB$small_particles_supported_errors, site = "Combined"); k <- c("median_estimate", "at_or_below_0_20"); d <- rbind(a[1, k], b[k], a[-1, k], pick(TAB$small_particles_shared_error, true_over_reported = 1.1)[k])
+    o <- data.frame(c("Random noise only", "Plausible errors for each instrument", "Water uptake underestimated", "Diameters underestimated by 10%", "Both underestimated", "Diameters underestimated by 10%, other errors varied"), num(d$median_estimate, 3), ifelse(d$at_or_below_0_20 > 0 & d$at_or_below_0_20 < .01, pct(d$at_or_below_0_20, 1), pct(d$at_or_below_0_20)), check.names = FALSE); names(o) <- c("Error in the simulation", "Median estimate (&micro;m)", "Estimates of 0.20 &micro;m or lower"); o }, spacing = "s", sanitize.colnames.function = identity)
   output$transfer_models <- renderTable({ d <- TAB$model_transfer; d <- d[!d$weather_terms | d$predictor == MODELS[1], ]; k <- ifelse(d$weather_terms, "Physical model with humidity and temperature terms", d$predictor); f <- function(v) num(tapply(v, factor(k, c(MODELS[c(2, 1, 3, 4, 5)], "Physical model with humidity and temperature terms")), mean), 2)
     data.frame(Model = c(MODELS[c(2, 1, 3, 4, 5)], "Physical model with humidity and temperature terms"), `Used unchanged` = f(d$error_unchanged), `Offset corrected` = f(d$error_offset_removed), `Fitted locally` = f(d$error_fitted_locally), check.names = FALSE) }, spacing = "s")
   output$transfer_text <- renderUI({ k <- input$transfer_model; d <- pick(TAB$model_transfer, predictor = k, weather_terms = FALSE); name <- if (k == MODELS[1]) "the physical model" else if (k == MODELS[2]) "total particle volume" else paste0("the p", substring(k, 2))
