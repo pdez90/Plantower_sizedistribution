@@ -67,7 +67,7 @@ Known at this point: parts of A only (filter counts; La Casa has 112 usable days
 ## Second amendment, 2026-12-23
 Results for V1 and V4 had already been seen (`output/bias_*.csv`, `00_predicted_response_slopes.csv`). Results for V2 and V3 had not. An 8-replicate trial of the simulation had been seen; a full run of the older set of curves was stopped unread.
 
-The coded primary curve does not reproduce the published Figure 5 below 0.30 um: the figure falls to zero near 0.2 um, and Eq. 16 capped at 1 does not. I found the same thing when checking the figure, and my own digitising (`02b_digitise_figure5.R`) agrees with the readings supplied (0.08, 0.28, 0.50, 0.69, 0.90 against 0.08, 0.30, 0.48, 0.70, 0.90 at 0.22, 0.24, 0.25, 0.26, 0.28 um).
+The coded primary curve does not reproduce the published Figure 5 below 0.30 um: the figure falls to zero near 0.2 um, and Eq. 16 capped at 1 does not. I found the same thing when checking the figure, and my own digitising (the stage `figure5` repeats this check) agrees with the readings supplied (0.08, 0.28, 0.50, 0.69, 0.90 against 0.08, 0.30, 0.48, 0.70, 0.90 at 0.22, 0.24, 0.25, 0.26, 0.28 um).
 
 Every analysis that uses the theoretical curve is run with four versions. None is chosen by R2.
 - V1: Eq. 14 with Eq. 16 capped at 1, no roll-off (already reported)

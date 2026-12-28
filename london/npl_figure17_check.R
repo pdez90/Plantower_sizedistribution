@@ -1,5 +1,5 @@
 # Monthly means of the UK-AIR aerosol columns against values read by eye from Figures 17 and 18 of NPL Report ENV 43 (2021 network report).
-# Reading error is about 0.05 ug/m3. Run after step 2:  Rscript npl_figure17_check.R
+# Reading error is about 0.05 ug/m3. Run after step 2.
 suppressMessages(library(data.table)); u<-fread(cmd="gzip -dc uk_air_hourly.csv.gz",colClasses="character")
 n<-function(v){b<-startsWith(v,"<"); x<-suppressWarnings(as.numeric(sub("<","",v))); fifelse(b,x/2,x)}
 u[,month:=paste0(substr(date,7,10),"-",substr(date,4,5))]; m<-u[,.(org=mean(n(org),na.rm=TRUE),so4=mean(n(so4),na.rm=TRUE),no3=mean(n(no3),na.rm=TRUE)),by=month]

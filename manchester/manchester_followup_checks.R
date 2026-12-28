@@ -177,24 +177,3 @@ P(B); mm<-res99[check=="monitor"]; cat("monitors: fine volume R2 range",round(ra
 cA<-conv(mapA); A<-rbind(data.table(s="SMPS",D=Ds,f=sm),data.table(s="FIDAS as reported",D=D0,f=fm),data.table(s="FIDAS converted to 1.52",D=cA$D,f=cA$f))[D>=.17&D<=.62&f>0]
 P(dcast(A[s!="SMPS"][,.(s,D=round(D,3),f)],D~s,value.var="f")[1:12]); fwrite(B,"manchester_followup_summary.csv"); fwrite(A,"manchester_followup_spectra.csv")
 cat("mis after conversion over other ranges:\n"); for(rg in list(c(.2,.45),c(.3,.6),c(.25,.45))) print(round(rbind(reported=mis(D0,fm,rg[1],rg[2]),x1.1=mis(D0*1.1,fm,rg[1],rg[2]),x1.2=mis(D0*1.2,fm,rg[1],rg[2]),converted=mis(cA$D,cA$f,rg[1],rg[2])),3))
-
-# ---- part 8
-suppressMessages({library(ggplot2);library(patchwork)})
-# Shows: Follow-up checks. A: line plot, diameter across, number of particles per size step up, for the SMPS, FIDAS as reported and FIDAS converted to 1.52. B: dot plot of R2 by check for fine volume and modeled signal; fine volume 0.89 to 0.99, signal 0.67 to 0.87.
-# Methods:
-# 1. Hourly FIDAS and SMPS number distributions were averaged over hours with both instruments from December 2019 to August 2020.
-# 2. FIDAS diameters were converted from latex (1.59) to refractive index 1.52 + 0.002i with Mie scattering, assuming white light collected within 12 degrees of 90 degrees.
-# 3. Daily ln(PurpleAir PM2.5) was predicted from ln(volume below 0.5 um) or ln(modeled signal to 2.5 um), each with RH, RH squared and temperature.
-# 4. R2 is for calendar months left out of the fit; in "Year left out" the size limit was chosen and the model fitted in the other two years.
-# 5. In the last row, sizes below 0.45 um come from the SMPS, for 142 days up to August 2020.
-th<-theme_classic(base_size=9)+theme(axis.text=element_text(size=7,colour="black"),plot.title=element_text(size=9),legend.text=element_text(size=8),legend.title=element_blank(),plot.tag=element_text(face="bold",size=10))
-col<-c(SMPS="black",`FIDAS as reported`="#D55E00",`FIDAS converted to 1.52`="#0072B2")
-lab<-A[,.SD[which.max(D)],by=s]
-pa<-ggplot(A,aes(D,f,colour=s,linetype=s,shape=s))+geom_line(linewidth=.6)+geom_point(data=A[s!="SMPS"],size=1.2)+scale_x_log10(breaks=c(.2,.25,.3,.4,.5,.6),limits=c(.17,.62))+scale_y_log10(breaks=c(5,10,20,50,100,200,500,1000))+
-  scale_colour_manual(values=col)+scale_linetype_manual(values=c(SMPS="solid",`FIDAS as reported`="22",`FIDAS converted to 1.52`="solid"))+scale_shape_manual(values=c(SMPS=NA,`FIDAS as reported`=17,`FIDAS converted to 1.52`=16))+
-  labs(x="Particle diameter (µm)",y=expression("Particles per cm"^3*" per size decade"),title="Number distribution, Dec 2019 to Aug 2020",tag="a")+th+theme(legend.position=c(.02,.02),legend.justification=c(0,0),legend.key.width=unit(.9,"cm"),legend.background=element_blank())
-Bl<-melt(B,id="row",variable.name="p",value.name="R2"); Bl[,row:=factor(row,rev(B$row))]; Bl[,p:=factor(p,c("fine","signal"),c("Volume below 0.5 µm","Modeled signal"))]
-pb<-ggplot(Bl,aes(R2,row,colour=p,shape=p))+geom_vline(xintercept=c(.6,.7,.8,.9,1),colour="grey90",linewidth=.3)+geom_point(size=2)+scale_colour_manual(values=c(`Volume below 0.5 µm`="#0072B2",`Modeled signal`="#D55E00"))+scale_shape_manual(values=c(16,17))+
-  scale_x_continuous(limits=c(.6,1),breaks=seq(.6,1,.1))+labs(x=expression(R^2*" in data left out of the fit"),y=NULL,title="Prediction of PurpleAir readings",tag="b")+th+theme(legend.position="bottom",legend.margin=margin(0,0,0,0))
-ggsave("figure4_followup_checks.png",pa+pb+plot_layout(widths=c(1,1)),width=7.2,height=3.5,dpi=400); graphics.off()
-

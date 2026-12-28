@@ -1,6 +1,6 @@
 # Where each table and figure of the paper comes from
 
-The numbers are those of version 6.6.3 of the paper, "Particle size and composition explain variation in PurpleAir measurements but have limited benefits for PM2.5 calibration", 27 December 2026. Tables in the paper are rounded and laid out by hand from these files.
+The numbers are those of version 6.7.2 of the paper, "Particle size and composition explain variation in PurpleAir measurements but have limited benefits for PM2.5 calibration", 27 December 2026. Tables in the paper are rounded and laid out by hand from these files.
 
 ## Figures
 
@@ -12,8 +12,6 @@ The numbers are those of version 6.6.3 of the paper, "Particle size and composit
 | S1, S2, S3, S4, S6 | `figures/figureS1.png` and so on | `figures/figures_S1_to_S6.R`, called by `R/60_figures.R` |
 | S5 | `figures/figureS5.png` | `figure5_check/3_figure.R` |
 | S7 | `figures_us_uk/figureS7.png` | `figures_us_uk/figure_S7_uk_sites.R` |
-
-Other images, such as those in `manchester/` and `small_particle_response/results/`, are working figures with their own numbers.
 
 ## Tables
 

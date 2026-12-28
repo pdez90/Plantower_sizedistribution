@@ -2,7 +2,7 @@
 # Table Mountain (BOS), Zenodo 5764982: is the PMS5003 model's error in the optics or in the sensor response?
 # Usage: Rscript table_mountain_analysis.R <folder with bos_*.csv> <output folder>
 # Follows table_mountain_plan.md. Blocks marked ADDED were written after the planned results were seen.
-suppressMessages({library(data.table);library(ggplot2)}); setDTthreads(2)
+suppressMessages(library(data.table)); setDTthreads(2)
 a <- if(exists("TM_ARGS")) TM_ARGS else commandArgs(TRUE); IN <- a[1]; OUT <- a[2]; w <- function(x,f) fwrite(x,file.path(OUT,f))
 num <- function(x){for(j in names(x)[-1]) set(x,j=j,value=suppressWarnings(as.numeric(x[[j]]))); x[,time:=as.POSIXct(DateTimeUTC,tz="UTC")][]}
 nd <- num(fread(file.path(IN,"bos_neph_and_ambient.csv"))); pa <- num(fread(file.path(IN,"bos_pa.csv")))
@@ -66,21 +66,5 @@ PR <- rbindlist(lapply(c("pa","ch"),function(o) rbind(rbindlist(lapply(prs,funct
 EX <- rbindlist(lapply(c("pa","ch"),function(o) score(d,o,c("meas","v05","fig5","eq16",grep("vol_below|decrease|diam_x",pv,value=TRUE)),"primary",2000))); w(EX,"exploratory_variants.csv")
 w(d[,c("day","nh","b550","b700","b10","rh","temp","pa","ch",main),with=FALSE],"daily_values.csv")
 
-# ---- figure
-# Shows: (a) calculated against measured hourly scattering; (b) its ratio by month; (c) variation in daily PurpleAir values predicted by scattering and particle volume, calculated and measured.
-# Methods:
-# 1. Scattering calculated by Mie theory from sizes of 0.01 to 0.8 um (index 1.52+0.002i); hours with at least 5 Mm-1 measured.
-# 2. Daily ln(PurpleAir) regressed on ln(predictor), RH, RH squared and temperature; each month predicted from the others.
-# 3. Points are predictive R squared; lines are 95% intervals from resampling weeks.
-th <- theme_classic(base_size=8)+theme(axis.text=element_text(size=7,colour="black"),plot.title=element_text(size=8),plot.tag=element_text(face="bold",size=10),strip.background=element_blank(),strip.text=element_text(size=8,hjust=0),legend.position="none")
-pA <- ggplot(g,aes(bsp1_550,o550))+geom_point(size=.25,alpha=.15,colour="#2A6F97")+geom_abline(slope=1,intercept=0,linewidth=.4)+scale_x_log10(breaks=c(10,100,1000))+scale_y_log10(breaks=c(10,100,1000))+annotate("text",x=1500,y=900,label="1:1",size=2.5,hjust=0)+
-  labs(x="Measured scattering (1/Mm)",y="Calculated scattering (1/Mm)",tag="a")+th
-M1[,mid:=as.Date(paste0(month,"-15"))]; pB <- ggplot(M1,aes(mid,median_ratio))+annotate("rect",xmin=as.Date("2020-02-01"),xmax=as.Date("2021-01-31"),ymin=.8,ymax=1.25,fill="grey90")+geom_hline(yintercept=1,linewidth=.4)+geom_linerange(aes(ymin=p10,ymax=p90),colour="#2A6F97",linewidth=.5)+geom_point(colour="#2A6F97",size=1.6)+
-  scale_x_date(breaks=as.Date(c("2020-03-15","2020-06-15","2020-09-15","2020-12-15")),date_labels="%b")+labs(x="Month, 2020 to 2021",y="Calculated / measured",tag="b")+th
-lb <- c(vtot="Total volume",v05="Volume below 0.5 µm",mie="Scattering, perfect sensor",Ponly="+ small-particle loss only",fig5="+ both (Figure 5-informed)",Sonly="+ sizing loss only",meas="Scattering, perfect sensor ",measP="+ small-particle loss only ",meas5="+ both (Figure 5-informed) ",measS="+ sizing loss only ")
-F <- rbindlist(lapply(c("pa","ch"),function(o) score(d,o,names(lb),"primary"))); w(F,"figure_panel_c.csv"); F[,`:=`(lab=factor(lb[predictor],rev(lb)),src=factor(fifelse(predictor%in%c("vtot","v05"),"Volume",fifelse(grepl("^meas",predictor),"Measured scattering","Calculated scattering")),c("Volume","Calculated scattering","Measured scattering")),out=factor(outcome,c("pa","ch"),c("PurpleAir PM2.5","PurpleAir count above 0.3 µm")))]
-pC <- ggplot(F,aes(R2,lab,colour=src,shape=src))+geom_linerange(aes(xmin=R2_lo,xmax=R2_hi),linewidth=.5)+geom_point(size=1.8)+facet_grid(src~out,scales="free_y",space="free_y")+scale_colour_manual(values=c("#6B6B6B","#2A6F97","#B5541C"))+scale_x_continuous(breaks=seq(.75,.95,.05))+
-  labs(x="Variation in daily value predicted in excluded months (R²)",y=NULL,tag="c")+th+theme(strip.text.y=element_text(angle=0),panel.grid.major.x=element_line(colour="grey90",linewidth=.3),panel.spacing.x=unit(10,"pt"))
-png(file.path(OUT,"table_mountain_figure.png"),width=7.2,height=5.6,units="in",res=400)
-grid::grid.newpage(); L<-grid::grid.layout(2,2,heights=c(.43,.57)); grid::pushViewport(grid::viewport(layout=L)); v<-function(r,c) grid::viewport(layout.pos.row=r,layout.pos.col=c)
-print(pA,vp=v(1,1)); print(pB,vp=v(1,2)); print(pC,vp=v(2,1:2)); invisible(dev.off())
+# Variation in daily PurpleAir values predicted by scattering and particle volume, calculated and measured
+F <- rbindlist(lapply(c("pa","ch"),function(o) score(d,o,c("vtot","v05","mie","Ponly","fig5","Sonly","meas","measP","meas5","measS"),"primary"))); w(F,"figure_panel_c.csv")

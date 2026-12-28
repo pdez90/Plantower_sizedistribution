@@ -14,5 +14,5 @@ con<-file("london_test_log.txt","w"); sink(con,split=TRUE)
 S<-c("1_prepare_purpleair.R","2_prepare_uk_air.R","3_london_test.R","4_london_composition_calibration.R"); up<-file.exists("../aim1_composition/output/connect_days.csv","../ascent_purpleair/mechanism/primary_v3/output/K3_size_bins_all_hours.rds")
 if(!nzchar(Sys.getenv("ASCENT_PIPELINE"))&&all(up)) Sys.setenv(ASCENT_PIPELINE="..") # the main pipeline has been run in this repository
 if(nzchar(Sys.getenv("ASCENT_PIPELINE"))||all(file.exists("ascent_tables/ascent_daily.csv","ascent_tables/ascent_daily_first_humidity.csv"))) S<-c(S,"5_prepare_ascent.R","6_ascent_to_uk_and_attenuation.R") else cat("Steps 5 and 6 are left out: they need the ASCENT stages of the main pipeline, which use PurpleAir data that are not in the repository\n")
-S<-c(S,"7_attenuation_and_water_uptake.R","8_humidity_quality.R")
+S<-c(S,"7_attenuation_and_water_uptake.R","8_humidity_quality.R","npl_figure17_check.R")
 tryCatch(for(f in S) source(f),finally={sink(); close(con)})

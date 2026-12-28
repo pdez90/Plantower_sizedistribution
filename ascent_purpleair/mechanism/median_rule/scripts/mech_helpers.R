@@ -6,7 +6,7 @@ vol1 <- function(D) pi/6*D^3
 cs <- function(D,m=REF_INDEX) vapply(D,function(d) q_sca(pi*d/LAMBDA,m)*pi/4*d^2,0)
 # Table 1 sizing efficiency (50% of peak power), straight lines in log-log between the published points; 1 at and below 0.30 um
 eff_table1 <- function(D) exp(approx(log(c(.01,.30,.40,.70,1,2,10)),log(c(1,1,.724,.340,.135,.047,.010)),log(D),rule=2)$y)
-# Roll-off below 0.30 um read off Figure 5 (PMS5003 / ideal line). Checked by digitising the figure: 02b_digitise_figure5.R
+# Roll-off below 0.30 um read off Figure 5 (PMS5003 / ideal line). Checked against the traced figure in figure5_check/
 det_fig5 <- function(D) approx(c(.20,.22,.24,.25,.26,.28,.30),c(.01,.08,.30,.48,.70,.90,1),D,yleft=0,yright=1)$y
 det_fig7 <- detect_eff
 VER <- c(V1="Eq. 16, no roll-off",V2="Eq. 16, Figure 5 roll-off",V3="Table 1, Figure 5 roll-off",V4="Eq. 16, Figure 7 detection limit")

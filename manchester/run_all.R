@@ -3,14 +3,14 @@
 #   Rscript run_all.R <ZEN> <CEDA>         rebuilds those tables from the raw files first
 # ZEN  = folder holding ref.csv and sens.csv from Zenodo record 10775692 (QUANT)
 # CEDA = .../dap.ceda.ac.uk/badc/osca/data/manchester (OSCA archive: SMPS, FIDAS, ACSM, AE33, XACT, CPC folders)
-# Needs R with data.table, ggplot2 and patchwork; ncdf4 as well when rebuilding from the CEDA files.
+# Needs R with data.table; ncdf4 as well when rebuilding from the CEDA files.
 # The whole run takes roughly half an hour to an hour; the table of steps is in README.md.
 a <- commandArgs(trailingOnly = TRUE); rs <- file.path(R.home("bin"), "Rscript"); t0 <- Sys.time()
 step <- function(s, ...) { cat("\n=====", s, format(Sys.time(), "%H:%M:%S"), "\n"); if (system2(rs, c(s, ...)) != 0) stop(s, " failed") }
 if (length(a) >= 1) step("01_quant_purpleair_tables.R", shQuote(a[1]), ".")
 if (length(a) >= 2) for (s in c("02_ceda_hourly_sizes.R", "03_ceda_composition_daily.R", "04_ceda_counter_hourly.R")) step(s, shQuote(a[2]), ".")
-# These five share their objects, so they run in one R session, in this order.
-writeLines('for (f in c("manchester_main_tests.R", "manchester_ratio_and_simulation.R", "manchester_truncation_check.R", "manchester_added_checks.R", "manchester_figures.R")) { cat("\\n-----", f, "\\n"); source(f) }', ".run_main_group.R")
+# These four share their objects, so they run in one R session, in this order.
+writeLines('for (f in c("manchester_main_tests.R", "manchester_ratio_and_simulation.R", "manchester_truncation_check.R", "manchester_added_checks.R")) { cat("\\n-----", f, "\\n"); source(f) }', ".run_main_group.R")
 step(".run_main_group.R"); unlink(".run_main_group.R")
 # Each of these is self-contained. Order matters: the composition script reads a file the follow-up script saves,
 # and the ACSM script reads a file the composition script saves (both in the subfolder intermediate/).

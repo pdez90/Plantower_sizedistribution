@@ -124,7 +124,6 @@ IN<-rbindlist(c(lapply(names(SETS),function(nm) rbind(inc(SETS[[nm]],"a1","Figur
 P(IN[,.(sizes,response,days,R2_volume,R2_signal,R2_both,signal_added_to_volume,lo1,hi1,volume_added_to_signal,lo2,hi2)]); fwrite(IN,"manchester_signal_added_to_fine_volume.csv")
 
 # ---- part 8
-suppressMessages({library(ggplot2);library(patchwork)})
 mA<-complex(real=1.52,imaginary=.002); DA2<-mapfor(1.52,.002)(D0); Hx<-HF
 ct<-function(g,hd=FALSE){o<-sigrow(Hx$row,DA2*g,mA); x<-copy(Hx); x[,q:=o$S5]; dx<-x[,.(q=mean(q)),by=day]; dx<-merge(df[,.(day,mon,rh,rh2,temp)],dx,by="day"); dx[,q:=log(q)]; r2(lomo(dx,yf,c("q",met)),yf)}
 BB<-data.table(model=c("A. As reported, index 1.52","A2. Diameters converted to 1.52","A2 with no attenuation below 0.30 µm","A2 with all diameters × 1.32","A2 with humidity-dependent growth","Fine volume below 0.5 µm"),
@@ -132,39 +131,3 @@ BB<-data.table(model=c("A. As reported, index 1.52","A2. Diameters converted to 
 B2<-data.table(model=c("B. Daily index from composition","C. B with water uptake","D. C with black carbon absorption"),R2=c(r2(E$B_S5,log(dm$pa)),r2(E$C_S5,log(dm$pa)),r2(E$D_S5,log(dm$pa))),set="471 days with composition")
 BB<-rbind(BB,B2); print(BB[,.(model,R2=round(R2,3),set)]); fwrite(BB,"manchester_figure5_model_values.csv")
 print(RD[,.(median_ratio=round(median(N_030_040),2)),by=.(period=perf(day))])
-# Shows: figure5_composition_and_instruments.png: A, points over time, daily FIDAS/SMPS number ratio for 0.20-0.30, 0.30-0.40 and 0.40-0.56 um on a log axis, with documented dates as vertical lines. B, dot plot of R2 for nine predictors of PurpleAir, 0.77 to 0.98.
-# Methods:
-# 1. Hours with 45 or more valid FIDAS minutes and 9 or more SMPS scans; days with 12 or more such hours.
-# 2. Particle number in each size range was summed for each instrument and the daily FIDAS/SMPS ratio taken.
-# 3. Vertical lines mark dates read from the Manchester processing scripts and the ACSM report.
-# 4. Panel B: R2 for daily ln(PurpleAir) in calendar months left out, with humidity and temperature in every model.
-# 5. Models use the Figure 5 response; converted diameters assume white light collected near 90 degrees.
-L<-melt(RD[,.(day,`0.20 to 0.30 µm`=N_020_030,`0.30 to 0.40 µm`=N_030_040,`0.40 to 0.56 µm`=N_040_056)],id.vars="day")
-evd<-data.table(day=as.IDate(c("2020-05-26","2021-02-10","2021-06-24","2021-08-23","2021-09-16","2021-10-27","2021-11-10","2021-12-09")),lab=c("SMPS latex check","CPC comparison starts","SMPS latex checks","ACSM filament change","CPC comparison","CPC switch","SMPS interrupted","SMPS resumes"))
-pA<-ggplot(L,aes(day,value,colour=variable,shape=variable))+geom_hline(yintercept=1,colour="grey60",linewidth=.3)+geom_vline(data=evd,aes(xintercept=day),colour="grey35",linewidth=.3,linetype="22")+geom_point(size=.5,alpha=.6)+
-  geom_text(data=evd,aes(x=day,y=9,label=lab),inherit.aes=FALSE,angle=90,hjust=1,vjust=-.35,size=2.3,colour="grey25")+scale_y_log10(breaks=c(.1,.2,.5,1,2,5),limits=c(.08,9.5))+scale_colour_manual(values=c("#0072B2","#D55E00","#009E73"))+scale_shape_manual(values=c(16,17,15))+
-  scale_x_date(date_breaks="6 months",date_labels="%b %Y")+labs(x=NULL,y="FIDAS / SMPS particle number",colour=NULL,shape=NULL,title="The two instruments drift apart in steps of particle number")+guides(colour=guide_legend(override.aes=list(size=2,alpha=1)))+
-  theme_classic(base_size=9)+theme(legend.position="bottom",plot.title=element_text(size=9),axis.text=element_text(size=7),legend.text=element_text(size=8))
-BB[,model:=factor(model,levels=rev(model))]
-pB<-ggplot(BB,aes(R2,model,shape=set))+geom_vline(xintercept=seq(.75,1,.05),colour="grey90",linewidth=.3)+geom_point(size=2.2,colour="#0072B2")+geom_text(aes(label=sprintf("%.2f",R2)),hjust=-.4,size=2.5)+scale_shape_manual(values=c(16,17))+scale_x_continuous(limits=c(.75,1.02),breaks=seq(.75,1,.05))+
-  labs(x="R² for daily ln(PurpleAir), months left out",y=NULL,shape=NULL,title="Any upward shift in diameter lifts the model about as much as water uptake")+theme_classic(base_size=9)+theme(legend.position="bottom",plot.title=element_text(size=9),axis.text.y=element_text(size=8),axis.text.x=element_text(size=7),legend.text=element_text(size=8))
-tg<-theme(plot.tag=element_text(face="bold",size=10)); g<-(pA+tg)/(pB+tg)+plot_layout(heights=c(1.25,1))+plot_annotation(tag_levels="a")
-ggsave("figure5_composition_and_instruments.png",g,width=7.2,height=7,dpi=300); graphics.off()
-
-# ---- part 9
-# Shows: figure5_composition_and_instruments.png: A, points over time, daily FIDAS/SMPS number ratio for 0.20-0.30, 0.30-0.40 and 0.40-0.56 um on a log axis, with eight documented dates as numbered vertical lines. B, dot plot of R2 for nine predictors of PurpleAir, 0.77 to 0.98.
-# Changed: date labels replaced by numbers 1 to 8 above the lines; the key to the numbers goes in the caption.
-# Methods:
-# 1. Hours with 45 or more valid FIDAS minutes and 9 or more SMPS scans; days with 12 or more such hours.
-# 2. Particle number in each size range was summed for each instrument and the daily FIDAS/SMPS ratio taken.
-# 3. Vertical lines mark dates read from the Manchester processing scripts and the ACSM report.
-# 4. Panel B: R2 for daily ln(PurpleAir) in calendar months left out, with humidity and temperature in every model.
-# 5. Models use the Figure 5 response; converted diameters assume white light collected near 90 degrees.
-evd[,`:=`(num=as.character(1:8),xl=day+c(0,0,0,-12,10,-8,6,22))]
-pA<-ggplot(L,aes(day,value,colour=variable,shape=variable))+geom_hline(yintercept=1,colour="grey60",linewidth=.3)+geom_segment(data=evd,aes(x=day,xend=day,y=.08,yend=7),inherit.aes=FALSE,colour="grey35",linewidth=.3,linetype="22")+geom_point(size=.5,alpha=.6)+
-  geom_text(data=evd,aes(x=xl,y=9,label=num),inherit.aes=FALSE,size=2.6,colour="black")+scale_y_log10(breaks=c(.1,.2,.5,1,2,5),limits=c(.08,10))+scale_colour_manual(values=c("#0072B2","#D55E00","#009E73"))+scale_shape_manual(values=c(16,17,15))+
-  scale_x_date(date_breaks="6 months",date_labels="%b %Y")+labs(x=NULL,y="FIDAS / SMPS particle number",colour=NULL,shape=NULL,title="The two instruments drift apart in steps of particle number")+guides(colour=guide_legend(override.aes=list(size=2,alpha=1)))+
-  theme_classic(base_size=9)+theme(legend.position="bottom",plot.title=element_text(size=9),axis.text=element_text(size=7),legend.text=element_text(size=8))
-tg<-theme(plot.tag=element_text(face="bold",size=10)); g<-(pA+tg)/(pB+tg)+plot_layout(heights=c(1.25,1))+plot_annotation(tag_levels="a")
-ggsave("figure5_composition_and_instruments.png",g,width=7.2,height=7,dpi=300); graphics.off(); print(evd[,.(num,day,lab)])
-

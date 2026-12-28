@@ -18,7 +18,7 @@ It needs R with `data.table`, and takes about six minutes once the files are dow
 | 6 | `6_ascent_to_uk_and_attenuation.R` | steps 3 to 5 | `ascent_to_uk.csv`, `ascent_station_left_out.csv`, `small_particle_weight.csv`, `london_sulfate_check*.csv`, `london_epa_humidity_fault.csv` |
 | 7 | `7_attenuation_and_water_uptake.R` | steps 3 and 4 | `london_attenuation_and_water_uptake.csv` |
 | 8 | `8_humidity_quality.R` | steps 3 and 4 | `humidity_quality.csv`, `humidity_two_by_two.csv`, `humidity_quality_later_fault.csv` |
-| Check | `npl_figure17_check.R`, run separately after step 2 | step 2 | `npl_figure17_check.csv` |
+| Check | `npl_figure17_check.R`: monthly means against NPL Report ENV 43 | step 2 | `npl_figure17_check.csv` |
 
 ## Raw UK-AIR file (saved by hand)
 
@@ -41,8 +41,8 @@ The network's data can be revised, so a later download may differ slightly.
 
 ## Notes on the data
 
-- **Weather:** humidity and temperature come from PurpleAir PA5 alone, and the analysis ends on 31 December 2021. The other two humidity sensors read 100% for much of the time from June 2021 (PA2) and August 2021 (PA9), and PA5 does from January 2022. PM2.5 is still the median of the three monitors. The first version used the median humidity of the three, through March 2022. `LONDON_WEATHER=median Rscript run_all_london.R` repeats it. `london_attenuation_and_water_uptake_first_weather.csv` is step 7 from that version, with fixed intervals only.
-- **Manchester weather:** the median of the PurpleAirs without PA3, and without the humidity of PA5 and PA9 from July 2022. PA3's temperature averaged up to 17 °C above the outdoor sensor in some months, and its humidity followed the outdoor sensor poorly. `MANCHESTER_WEATHER=all` repeats the first version. `manchester_weather_old_new.csv` lists the results before and after.
+- **Weather:** humidity and temperature come from PurpleAir PA5 alone, and the analysis ends on 31 December 2021. The other two humidity sensors read 100% for much of the time from June 2021 (PA2) and August 2021 (PA9), and PA5 does from January 2022. PM2.5 is still the median of the three monitors.
+- **Manchester weather:** the median of the PurpleAirs without PA3, and without the humidity of PA5 and PA9 from July 2022. PA3's temperature averaged up to 17 °C above the outdoor sensor in some months, and its humidity followed the outdoor sensor poorly.
 - Step 8's independent weather is the AQMesh unit AQM389 in London (from QUANT, another low-cost instrument) and the station's outdoor sensor in Manchester.
 - Step 7 uses the dew point from PA5, an outdoor temperature 2.7 °C below the housing (Malings et al. 2020), and air at the laser 4.8 °C warmer than outdoors (Ouimette 2026).
 - UK-AIR times are the end of the hour (GMT). QUANT times are the start of the hour. Step 3 checks this against the reference PM2.5.

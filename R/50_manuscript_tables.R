@@ -15,7 +15,7 @@ R <- function(lab,x) c(lab,unname(x))
 S3 <- c("Rubidoux","LookRock","SouthDeKalb"); L3 <- c("Rubidoux","Look Rock","South DeKalb"); S4 <- c(S3,"LaCasa"); L4 <- c(L3,"Denver La Casa"); N4 <- c(L3,"La Casa"); S3M <- c(S3,"Mean")
 MOD <- c(M1="M1: baseline",M2="M2: modeled optical response",M3="M3: sulfate and nitrate fractions",M4="M4: both"); OLD <- c(M1="Weather",M2="+ size",M3="+ composition",M4="+ both")
 
-## Table S48: five stations. The numbers are those of version 6.6.3 of the paper; PAPER_NUMBERS.md lists the table of every file
+## Table S48: five stations. The numbers are those of version 6.7.2 of the paper; PAPER_NUMBERS.md lists the table of every file
 S5 <- c("Lawrenceville","LookRock","QueensCollege","Rubidoux","SouthDeKalb")
 if(!file.exists(file.path(A,"daily_input.csv"))) { stopifnot(file.exists(file.path(out,"si_stations.csv"))); cat("Table S48 left as released: it needs the daily PurpleAir values, which are not in the repository\n") } else {
 D <- rd(A,"daily_input.csv"); S5 <- c("Lawrenceville","LookRock","QueensCollege","Rubidoux","SouthDeKalb"); D$s_org <- 1-D$s_so4-D$s_no3; by <- function(f) sapply(S5,function(s) f(D[D$site==s,]))
