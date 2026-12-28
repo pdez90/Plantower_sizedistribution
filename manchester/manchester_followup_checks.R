@@ -109,7 +109,7 @@ P(rbindlist(lapply(1:9,function(j){z<-copy(sbd);z[,q:=log(pmax(get(paste0("b",j)
 for(lo in c(.1,.15,.2,.25,.3)){k<-Ds>=lo&Ds<.453; z<-daily(data.table(time=S1$time,n=45,q=as.vector(XS[,k]%*%(pi/6*Ds[k]^3)))[S1$n>=9])[day%in%x$day]; z[,q:=log(q)]; cat("SMPS volume",lo,"to 0.453: R2",round(r2(lomo(z,log(z$pa),c("q",met)),log(z$pa)),3),"\n")}
 # same bands from the FIDAS on the same days, for comparison
 ebf<-c(.15,.2,.25,.3,.35,.4,.453); fb<-data.table(time=F1$time,n=F1$n); for(j in 1:6){k<-D0>=ebf[j]&D0<ebf[j+1]; fb[[paste0("b",j)]]<-as.vector(XF[,k,drop=FALSE]%*%(pi/6*D0[k]^3))}
-fbd<-daily(fb)[day%in%x$day]; P(rbindlist(lapply(1:6,function(j){z<-copy(fbd);z[,q:=log(pmax(get(paste0("b",j)),1e-9))];e<-lomo(z,log(z$pa),c("q",met));data.table(fidas_from=ebf[j],to=ebf[j+1],R2=r2(e,log(z$pa)),cor_with_smps_band=cor(log(z$q+0),log(pmax(sbd[[paste0("b",j+3)]],1e-9))))})))
+fbd<-daily(fb)[day%in%x$day]; stopifnot(identical(fbd$day,sbd$day)); bc<-rbindlist(lapply(1:6,function(j){z<-copy(fbd);z[,q:=log(pmax(get(paste0("b",j)),1e-9))];e<-lomo(z,log(z$pa),c("q",met));data.table(fidas_from=ebf[j],to=ebf[j+1],R2=r2(e,log(z$pa)),cor_with_smps_band=cor(z$q,log(pmax(sbd[[paste0("b",j+3)]],1e-9))))})); stopifnot(is.finite(bc$cor_with_smps_band)); P(bc)
 
 # ---- part 5
 cat("FIDAS bins per decade:",round(1/mean(diff(log10(D0[1:60]))),2),"\n")

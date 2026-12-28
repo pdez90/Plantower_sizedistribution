@@ -147,7 +147,10 @@ h <- data.frame(site = h$site, days = h$days, change_made = c(EPA_checked = "US 
 out(h, "humidity_sensors")
 
 ## State of each table, shown on the site: "current", or "preliminary" for results under review, with the reason as the note. "preliminary" puts a mark beside every figure that uses the table.
-now <- function(k) format(as.Date(max(file.mtime(vapply(k, find_file, "")))), "%Y-%m-%d")
+## The dates come from tools/result_dates.csv, which holds the MD5 sum of every result file and the day on which its values last changed. File times are not used, because a new
+## copy of the repository resets them. A file whose content differs from the recorded sum gets the date of today (or DATE=YYYY-MM-DD) and is recorded again.
+RD <- read.csv("tools/result_dates.csv", colClasses = "character"); now <- function(k) { for (i in k) { m <- unname(tools::md5sum(find_file(i))); j <- match(i, RD$result)
+  if (is.na(j)) { RD[nrow(RD) + 1, ] <<- c(i, SRC[[i]][1], NA, NA); j <- nrow(RD) }; if (!identical(RD$md5[j], m)) { RD$md5[j] <<- m; RD$date[j] <<- Sys.getenv("DATE", format(Sys.Date())); cat("New values:", i, "\n") } }; max(RD$date[match(k, RD$result)]) }
 st <- function(table, about, state, k, note = "") data.frame(table, about, state, results_from = if (is.null(k)) "" else now(k), note)
 out(rbind(
   st("sites", "Measuring stations, daily PurpleAir/reference ratio and composition", "current", c("ratio", "mix")),
@@ -164,6 +167,7 @@ out(rbind(
   st("manchester_all_days", "Correcting the error at Manchester on all its days", "current", "man_all", "Exploratory"),
   st("corrections_elsewhere", "Corrections used at other places", "current", c("us_sites", "uk_swap", "us_to_uk"), "UK comparisons exploratory"),
   st("humidity_sensors", "Effect of faulty humidity sensors", "current", "humidity", "Severe fault at one site")), "status")
+write.csv(RD, "tools/result_dates.csv", row.names = FALSE)
 for (f in list.files("data", "csv$", full.names = TRUE)) { d <- read.csv(f, check.names = FALSE); bad <- grep("^(day|date|time|hour|month|sensor|monitor)$", names(d), value = TRUE)
   if (length(bad)) stop(f, " has a column that may hold daily or monitor data: ", bad); if (nrow(d) > 1000 && basename(f) != "outlines.csv") stop(f, " is longer than a summary table") }
 cat("Tables written:\n"); print(sapply(list.files("data", "csv$", full.names = TRUE), function(f) nrow(read.csv(f))))

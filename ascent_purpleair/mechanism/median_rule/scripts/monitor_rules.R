@@ -9,8 +9,8 @@ DES <- c(Rubidoux=sensor("M119"),LookRock=sensor("M168"),SouthDeKalb=sensor("M14
 AQS <- c(Rubidoux="06-065-8001",LookRock="47-009-0101",SouthDeKalb="13-089-0002",LaCasa="08-031-0026",QueensCollege="36-081-0124",Lawrenceville="42-003-0008"); OFF <- c(Rubidoux=-8,LookRock=-5,SouthDeKalb=-5,LaCasa=-7,QueensCollege=-5,Lawrenceville=-5)
 T0 <- as.POSIXct("2022-12-01",tz="UTC"); T1 <- as.POSIXct("2025-01-01",tz="UTC")
 source(file.path(OUT,"scripts/read_helpers.R")); source(file.path(OUT,"scripts/cached.R"))
-station_hours <- function() cached(MO("M_station_hours.rds"),c(file.path(OUT,"output",paste0(c("ascent_SMPS_L2","epa_88101_near","epa_88502_near","epa_RH_DP_near","epa_TEMP_near","ascent_ACSM_L2","ascent_AE33_L2","merged_hourly","purpleair_outdoor_5km_hourly"),".parquet")),Filter(file.exists,"private/sensor_key.csv")),
-  file.path(OUT,c("scripts/size_helpers.R","scripts/stations.R","scripts/read_helpers.R","mechanism/scripts/response_shared.R","mechanism/median_rule/scripts/monitor_rules.R")),make_station_hours)
+station_hours <- function() cached(MO("M_station_hours.rds"),c(file.path(OUT,"output",paste0(c("ascent_SMPS_L2","epa_88101_near","epa_88502_near","epa_RH_DP_near","epa_TEMP_near","ascent_ACSM_L2","ascent_AE33_L2","merged_hourly","purpleair_outdoor_5km_hourly"),".parquet")),sensor_key_file()),
+  file.path(OUT,c("scripts/size_helpers.R","scripts/stations.R","scripts/read_helpers.R","mechanism/median_rule/scripts/response_shared.R","mechanism/median_rule/scripts/response_curves.R","mechanism/median_rule/scripts/monitor_rules.R")),make_station_hours)
 make_station_hours <- function() {
   s <- rd("ascent_SMPS_L2.parquet",col_select=c("site","hour","qc_outcome","concentration_json"))[site%in%S6&hour>=T0&hour<T1]; kv <- strsplit(gsub('[{}" ]','',fifelse(is.na(s$concentration_json),"",s$concentration_json)),",")
   L <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv))[grepl(":",x,fixed=TRUE)]; L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d),v=suppressWarnings(as.numeric(v)))]; L <- complete_scans(L)[d<=798.7]; ds <- sort(unique(L$d)); um <- ds/1000
