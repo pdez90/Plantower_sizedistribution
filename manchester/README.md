@@ -28,7 +28,7 @@ Licences and citations for the data are in `DATA_SOURCES_AND_LICENCES.md`.
 | 10 | `manchester_period_boundary.R` | steps 1 and 2, step 3 table, `manchester_calibration_days.csv`, `manchester_pa_weather.csv` | `manchester_period_boundary.csv`, `manchester_day_counts.csv` |
 | 11 | `manchester_small_particle_weight.R` | steps 1 and 2 | `manchester_small_particle_weight.csv` |
 | 12 | `manchester_laser_humidity.R` | steps 1 to 3, `intermediate/mie_response.RData` (step 6), the shared set-up of step 7 | `manchester_laser_humidity.csv` |
-| 13 | `manchester_attenuation_and_growth.R` | steps 1 to 3, `manchester_pa_weather.csv`, `intermediate/mie_response.RData` (step 6), the shared set-up of step 7 | `manchester_attenuation_and_growth.csv` |
+| 13 | `manchester_attenuation_and_growth.R` | steps 1 to 3, `manchester_pa_weather.csv`, `intermediate/mie_response.RData` (step 6), the shared set-up of step 7 | `manchester_attenuation_and_growth.csv`. Needs `../R/refitted_rmse.R` |
 
 `06_compare_with_existing.R <new folder> <old folder>` compares two sets of the step 1 to 4 tables; it is a check, not part of the run.
 
@@ -40,7 +40,10 @@ Two files hold code that several steps share and are loaded with `source()`: `ma
 
 `manchester_calibration_refitted.R` writes `manchester_calibration_refitted.csv`: the results of the calibration analysis (569 days) with intervals from 2,000 resamples of weeks, with all models fitted again in each. The paper uses these intervals. Those in `manchester_calibration_replication.csv` keep the predictions fixed.
 
+`manchester_attenuation_and_growth.csv` has two intervals for every difference, from the same 2,000 resamples of weeks. In the columns ending in `_refit_lo` and `_refit_hi` all models are fitted again in every resample. The paper uses these. In those ending in `_fixed_lo` and `_fixed_hi` the predictions of the excluded months are kept, which makes the interval narrower.
+
 ## Checks
 
+- The SMPS files give the number concentration as dN/dlogD, so the scripts divide each bin by 64 to get the number of particles in it. The diameters have 64.01 bins per decade. In the provider's NetCDF file for August 2022 (8,608 scans), the sum of the bins divided by 64 equals the total number concentration given in the same file (ratio 1.000). The London files hold counts per bin and are not divided.
 - The whole analysis was run from the raw Zenodo and CEDA files on one computer in December 2026.
 

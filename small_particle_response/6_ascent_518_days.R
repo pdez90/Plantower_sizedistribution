@@ -8,8 +8,8 @@ site <- function(s0, weather) { x <- X[site == s0]
     x[, .(time = hour_start_utc, day = as.IDate(day), pa = pa_cf1_ug_m3, rh = housing_rh, temp = housing_temp_c, otemp = housing_temp_c-2.7, vraw = housing_rh*es(housing_temp_c))]   # housing 2.7 C above outdoor air
   M <- as.matrix(x[, ..bins]); ok <- complete.cases(h) & rowSums(is.na(M)) == 0; list(h = h[ok], X = M[ok, , drop = FALSE], D = D, kappa = KAP[[NM[[s0]]]]) }
 q <- CJ(site = names(NM), weather = c("outdoor", "housing, corrected"), growth = c(TRUE, FALSE), sorted = FALSE)
-R <- mclapply(seq_len(nrow(q)), function(i) { s <- site(q$site[i], q$weather[i]); d <- days(s); H <- hourly(s, 1, .01, if (q$growth[i]) list(k = s$kappa, dT = 4.8) else NULL); y <- log(d$pa); E <- lomo(base(d), daily(s, d, H), y, d$mon)
-  B <- boot(E, d$wk); v <- rms(E); b <- band(v[-(1:2)], B[, -(1:2)]); r <- r2(E, y); x <- v-v["B"]; at <- function(z) { j <- sprintf("%.3f", z); k <- B[, j]-B[, "B"]; c(x[[j]], quantile(k, c(.025, .975), names = FALSE)) }; m <- at(.25)
-  data.table(site = NM[[q$site[i]]], weather = q$weather[i], growth = q$growth[i], given_days = uniqueN(X[site == q$site[i], day]), days = nrow(d), best = GRID[b["best"]], lowest = GRID[b["first"]], highest = GRID[b["last"]], R2_figure5 = r["A"], R2_none = r["B"], R2_best = max(r[-(1:2)]), RMSE_0.25_minus_none = m[1], lo = m[2], hi = m[3]) }, mc.cores = 4)
+R <- mclapply(seq_len(nrow(q)), function(i) { s <- site(q$site[i], q$weather[i]); d <- days(s); H <- hourly(s, 1, .01, if (q$growth[i]) list(k = s$kappa, dT = 4.8) else NULL); y <- log(d$pa); Q <- daily(s, d, H); E <- lomo(base(d), Q, y, d$mon)
+  V <- boot2(d, Q, y); v <- rms(E); r <- r2(E, y)
+  data.table(site = NM[[q$site[i]]], weather = q$weather[i], growth = q$growth[i], given_days = uniqueN(X[site == q$site[i], day]), days = nrow(d), as.data.table(range2(v[-(1:2)], mids(V))), R2_figure5 = r["A"], R2_none = r["B"], R2_best = max(r[-(1:2)]), RMSE_0.25_minus_none = v[["0.250"]]-v[["B"]], as.data.table(lim2(V, function(B) B[, "0.250"]-B[, "B"]))) }, mc.cores = 4)
 bad <- vapply(R, inherits, TRUE, "try-error"); if (any(bad)) stop(R[[which(bad)[1]]])
 R <- rbindlist(R); fwrite(R[, lapply(.SD, function(v) if (is.double(v)) signif(v, 5) else v)], file.path(a[3], "ascent_518_days.csv")); options(width = 200); print(R[, lapply(.SD, function(v) if (is.double(v)) round(v, 3) else v)])

@@ -1,5 +1,6 @@
 # Step 3. Simulated sensors with a known midpoint, estimated with the method of step 2. Follows plan.md.
 # Rscript 3_recovery_test.R <sites.rds> <results folder>
+# The upper and lower bounds in the simulations keep the predictions of the excluded months fixed: fitting again in every resample of every simulated sensor would take days.
 a0 <- commandArgs(FALSE); HERE <- dirname(normalizePath(sub("^--file=", "", grep("^--file=", a0, value = TRUE)))); source(file.path(HERE, "functions.R"))
 a <- commandArgs(TRUE); S <- readRDS(a[1])$S; OUT <- a[2]; DD <- readRDS(file.path(dirname(a[1]), "days.rds"))$DD; NR <- 500; NBAND <- 200; NB <- 401; options(width = 220, datatable.print.nrows = 400)
 TRUTH <- c(`0.15` = "0.150", `0.20` = "0.200", `0.25` = "0.250", `0.30` = "0.300", none = "B")
@@ -17,7 +18,7 @@ one <- function(n) { s <- S[[n]]; d <- DD[[n]]; y <- log(d$pa); k <- s$kappa; g0
     R <- sqrt(colSums(SW)/length(y)); RL[[paste(cs, tr, sep = "|")]] <- R[, seq_len(NG)]/R[, NG+1]; R <- R[, seq_len(NG)]; est <- GRID[max.col(-R, "first")]
     bd <- vapply(seq_len(NBAND), function(r) { B <- sqrt((W %*% SW[, r, seq_len(NG)])/nW); D <- B-B[, which.min(R[r, ])]; ok <- which(apply(D, 2, function(v) sort(v, partial = 11)[11]) <= 0); GRID[range(ok)] }, numeric(2)); lw <- bd[1, ]; up <- bd[2, ]   # 11th of 401 = 2.5%
     tv <- suppressWarnings(as.numeric(tr)); ob <- obs[[if (cs %in% as_none) "none" else "growth"]]
-    out[[length(out)+1]] <- data.table(site = n, case = cs, true_midpoint = tr, days = nrow(d), noise_sd = sd(e), median_estimate = median(est), lo = quantile(est, .025), hi = quantile(est, .975), at_0.15 = mean(est <= .1501), at_or_below_0.20 = mean(est <= .2001), within_0.02 = if (is.na(tv)) NA_real_ else mean(abs(est-tv) <= .0201),
+    out[[length(out)+1]] <- data.table(site = n, case = cs, true_midpoint = tr, days = nrow(d), noise_sd = sd(e), median_estimate = median(est), lo = quantile(est, .025), hi = quantile(est, .975), at_or_below_0.15 = mean(est <= .1501), at_or_below_0.20 = mean(est <= .2001), within_0.02 = if (is.na(tv)) NA_real_ else mean(abs(est-tv) <= .0201),
       upper_bound_median = median(up), upper_bound_below_truth = if (is.na(tv)) NA_real_ else mean(up < tv-1e-6), upper_bound_none = mean(up > .3199), lower_bound_above_0.15 = mean(lw > .1501), observed_estimate = ob, as_low_as_observed = mean(est <= ob+1e-6)) }
   list(t = rbindlist(out), R = RL) }
 t0 <- Sys.time(); r <- mclapply(names(S), one, mc.cores = 4, mc.preschedule = FALSE); bad <- vapply(r, inherits, TRUE, "try-error"); if (any(bad)) stop(r[[which(bad)[1]]]); RR <- lapply(r, `[[`, "R"); r <- rbindlist(lapply(r, `[[`, "t")); print(Sys.time()-t0)

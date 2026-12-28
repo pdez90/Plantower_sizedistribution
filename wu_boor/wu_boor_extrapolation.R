@@ -72,7 +72,7 @@ cat("\nBest settings for C on all cities\n"); print(cbind(par[al$p[1:5]], al[1:5
 # (a) Function check: a distribution that really is one mode must be recovered. (b) Noise in each bin. (c) Rows whose sizes above
 # and below the cut came from different instruments and separate fits, against impactor rows where one set of modes covers both.
 q <- grid(.056, CUT); x <- extend_dist(counts(.lnm(q$D, .4, 2), q), q$lo, q$hi, "B1"); tt <- pnorm((log(c(.056, .81, 2.5)) - log(.4)) / log(2)); cat("\nFunction check, one true mode: missing", round(x$missing, 4), "true", round((tt[3] - tt[2]) / (tt[3] - tt[1]), 4), "\n")
-pc <- al$p[1]; nz <- rbindlist(lapply(c(0, .05, .1, .2), function(s) { z <- rbindlist(lapply(1:(if (s > 0) 5 else 1), function(rep) all_runs(noise = s, ps = pc)))
+pc <- al$p[1]; nz <- rbindlist(lapply(c(0, .05, .1, .2), function(s) { z <- rbindlist(lapply(1:(if (s > 0) 5 else 1), function(rep) { set.seed(100 + rep); all_runs(noise = s, ps = pc) }))
   z <- merge(z, truth[, .(id, city, t = miss)], by = "id"); z[, .(noise = s, mean_error = 100 * weighted.mean(abs(miss - t), wt(city)), flagged = 100 * mean(!ok)), by = method] }))
 cat("\nNoise in each of 32 bins per decade (C at its final settings, not held out)\n"); print(dcast(nz, method ~ noise, value.var = "mean_error")); fwrite(nz, "extrapolation_noise.csv")
 two <- u[table != 6 & !is.na(lo1) & lo2 >= 600 & lo2 <= 1000, id]; cmp <- H$p[, .(id, method, city, e = 100 * (miss - t_miss), src = fifelse(id %in% two, "separate fits meet at 0.6 to 1 um", fifelse(table == 6, "impactor, one set of modes", "other")))]

@@ -57,7 +57,7 @@ p3 <- ggplot(T, aes(pred, rmse, colour = pred)) + geom_jitter(width = 0.15, heig
 ggsave(file.path(out, "figure3.png"), p3, width = 7.2, height = 3.3, dpi = 400)
 
 # ---- Figure 4: small-particle response, growth and recovery simulations
-# Table S71 (Figure 4B). Reduction in RMSE when the attenuation is removed: A minus B without growth, C minus D after growth. Laser 4.8 C warmer than the air.
+# Table S71 (Figure 4B). Reduction in RMSE when the attenuation is removed: A minus B without growth, C minus D after growth. Laser 4.8 C warmer than the air. In every interval weeks were resampled and all models fitted again.
 g1 <- function(dataset, days, x, y) data.table(dataset, days, without_growth = -x[1], wg_lo = -x[3], wg_hi = -x[2], after_growth = -y[1], ag_lo = -y[3], ag_hi = -y[2])
 mg <- fread(file.path(root, "manchester/manchester_attenuation_and_growth.csv"))[predictors == "outdoor" & growth_humidity == "out4.8"]
 mn <- c("FIDAS converted to 1.52" = "Manchester, optical diameters", "SMPS alone, to 31 Aug 2020" = "Manchester, first period",
@@ -67,8 +67,8 @@ ag <- fread(file.path(root, "detection_humidity/two_by_two_differences.csv"))[ou
 stopifnot(names(mn) %in% mg$sizes, nrow(lg) == 1, nrow(ag) == 10)
 as3 <- function(w, k) { z <- ag[validation == w & comparison == k]; stopifnot(nrow(z) == 1); unlist(z[, .(est, lo, hi)]) }
 v <- rbind(rbindlist(lapply(names(mn), function(s) { z <- mg[sizes == s]; stopifnot(nrow(z) == 1)
-             g1(mn[[s]], z$days, unlist(z[, .(B_minus_A, B_minus_A_lo, B_minus_A_hi)]), unlist(z[, .(D_minus_C, D_minus_C_lo, D_minus_C_hi)])) })),
-           g1("London", lg$days, unlist(lg[, .(BA, BA_lo, BA_hi)]), unlist(lg[, .(DC, DC_lo, DC_hi)])),
+             g1(mn[[s]], z$days, unlist(z[, .(B_minus_A, B_minus_A_refit_lo, B_minus_A_refit_hi)]), unlist(z[, .(D_minus_C, D_minus_C_refit_lo, D_minus_C_refit_hi)])) })),
+           g1("London", lg$days, unlist(lg[, .(BA, BA_refit_lo, BA_refit_hi)]), unlist(lg[, .(DC, DC_refit_lo, DC_refit_hi)])),
            g1("ASCENT, three primary stations", 518, as3("excluded months", "B-A"), as3("excluded months", "D-C")),
            g1("ASCENT, excluded stations", 518, as3("new stations", "B-A"), as3("new stations", "D-C")))
 fwrite(v, file.path(out, "figure_4B_values.csv")); cat("Figure 4B, reduction in RMSE:\n"); print(v[, lapply(.SD, function(x) if (is.numeric(x)) round(x, 3) else x)])
@@ -95,8 +95,8 @@ pm[, g := factor(ifelse(growth, "Growth modeled", "No growth"), c("Growth modele
 cat("Figure 4C, lowest relative RMSE:\n"); print(pm[, .SD[which.min(relative_RMSE), .(D50, relative_RMSE = round(relative_RMSE, 3))], by = g])
 p4b <- ggplot(pm, aes(D50, relative_RMSE, colour = g, fill = g, linetype = g)) + geom_hline(yintercept = 1, linetype = 2, linewidth = 0.3) +
   geom_vline(xintercept = 0.25, colour = "grey50", linewidth = 0.3) +
-  geom_ribbon(aes(ymin = lo, ymax = hi), alpha = 0.15, colour = NA) + geom_line(linewidth = 0.6) +
-  annotate("text", x = 0.252, y = max(pm$hi), label = "Figure 5", hjust = 0, vjust = 1, size = 2.6, colour = "grey30") +
+  geom_ribbon(aes(ymin = refit_lo, ymax = refit_hi), alpha = 0.15, colour = NA) + geom_line(linewidth = 0.6) +
+  annotate("text", x = 0.252, y = max(pm$refit_hi), label = "Figure 5", hjust = 0, vjust = 1, size = 2.6, colour = "grey30") +
   scale_colour_manual(values = c("#0072B2", "#D55E00")) + scale_fill_manual(values = c("#0072B2", "#D55E00")) +
   labs(x = "Assumed threshold midpoint (µm)", y = "RMSE relative to no attenuation", title = "C  Assumed thresholds, six places") + th
 rc <- fread(file.path(root, "small_particle_response/results/recovery_test_all_places.csv"))[true_midpoint == "0.25" & analyst_models_growth == TRUE &
@@ -115,7 +115,7 @@ p4c <- ggplot(rc, aes(median_estimate, lab)) + geom_vline(xintercept = 0.25, col
   geom_pointrange(aes(xmin = lo, xmax = hi), size = 0.3, linewidth = 0.4) +
   geom_text(aes(x = 0.335, label = pct), size = 2.8, hjust = 1) +
   annotate("text", x = 0.335, y = 5.55, label = "at or below 0.20 µm", size = 2.5, hjust = 1) +
-  scale_x_continuous(limits = c(0.145, 0.335), breaks = c(0.15, 0.20, 0.25, 0.30)) + scale_y_discrete(expand = expansion(add = c(0.6, 0.9))) +
+  scale_x_continuous(limits = c(min(0.145, rc$lo - 0.005), 0.335), breaks = c(0.05, 0.10, 0.15, 0.20, 0.25, 0.30)) + scale_y_discrete(expand = expansion(add = c(0.6, 0.9))) +
   annotate("text", x = 0.252, y = 0.55, label = "true", size = 2.5, hjust = 0, colour = "grey30") +
   labs(x = "Estimated midpoint (µm)", y = NULL, title = "D  Recovery simulations") + th
 png(file.path(out, "figure4.png"), width = 7.2, height = 6.2, units = "in", res = 400)

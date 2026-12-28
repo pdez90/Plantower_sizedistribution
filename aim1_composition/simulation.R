@@ -2,8 +2,9 @@
 #   SIM_SIZING   sizing efficiency as a function of diameter       BIGC          share of volume above 0.81 um, median on the logit scale
 #   SIM_FITTED   fitted response from changed size and composition (NULL: response fitted to the real days)       SIM_BY_SITE   also return the MAE cut from size by site
 if(!exists("SIM_SIZING")) SIM_SIZING <- eff_table1; if(!exists("BIGC")) BIGC <- -1.5; if(!exists("SIM_FITTED")) SIM_FITTED <- NULL; if(!exists("SIM_BY_SITE")) SIM_BY_SITE <- FALSE
-S <- cbind(D$s_so4,D$s_no3); org <- pmax(0,1-S[,1]-S[,2]); vo <- cbind(org/1.4,S[,1]/1.77,S[,2]/1.72); vt <- rowSums(vo); aw <- pmin(D$rh,.9)
-COMP <- log(vt)+log(1+as.vector(vo%*%c(.1,.53,.67))/vt*aw/(1-aw))        # volume per mass (densities) and water uptake (kappa 0.10 organics, 0.53 sulfate, 0.67 nitrate)
+# Composition term. The shares are of the masses the instrument reports (organics, sulfate ion, nitrate ion), so sulfate and nitrate are first turned into ammonium sulfate (x 1.375) and ammonium nitrate (x 1.29), as in the optical model. vo = volume of each component per unit of dry mass
+S <- cbind(D$s_so4,D$s_no3); org <- pmax(0,1-S[,1]-S[,2]); ms <- cbind(org,1.375*S[,1],1.29*S[,2]); vo <- sweep(ms/rowSums(ms),2,c(1.4,1.77,1.72),`/`); vt <- rowSums(vo); aw <- pmin(D$rh,.9)
+COMP <- log(vt)+log(1+as.vector(vo%*%c(.1,.53,.67))/vt*aw/(1-aw))        # volume per mass (densities) and water uptake (kappa 0.10 organics, 0.53 ammonium sulfate, 0.67 ammonium nitrate)
 bx <- function(d) model.matrix(~ly+rh+I(rh^2)+tc+V3+s_so4+s_no3,d); XB <- bx(D); fs <- rep(NA_real_,N); RES <- fs; for(s in S3) { i <- IX[[s]]; b <- fit(XB[i,],D$lr[i]); fs[i] <- XB[i,]%*%b; RES[i] <- D$lr[i]-fs[i] }
 wa <- sqrt(1/as.vector(table(D$site)[D$site])); FC <- as.vector(XB%*%fit(XB*wa,D$lr*wa)); wid <- as.integer(factor(paste(D$site,D$week)))
 rel <- local({ v <- function(x) H$scatter(x)*SIM_SIZING(x)/(pi/6*x^3); dd <- exp(seq(log(.81),log(2.5),length.out=30)); mean(vapply(dd,v,0)) }); QQ <- rel/exp(D$V3); cat("\nResponse per volume of 0.81 to 2.5 um particles, relative to the measured range: median",round(median(QQ),2),"\nSensor noise (SD of log ratio left after weather, size and composition):",round(sapply(IX,function(i) sd(RES[i])),2),"\n")

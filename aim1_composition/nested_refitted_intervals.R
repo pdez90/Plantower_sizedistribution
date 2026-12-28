@@ -1,7 +1,7 @@
 # nested_refitted_intervals.R
 # Intervals for models M1 to M4 at the three ASCENT stations in which every resample also refits the models. Months are left out in turn.
 # Two outcomes: the share of the variation in ln(PurpleAir/reference) that is explained (bias R2), and the error of the calibrated PM2.5 (MAE).
-# paper_followups.R gives intervals with the fitted models held fixed for both outcomes, and refitted ones for the MAE only.
+# paper_followups.R gives the changes from M1 with both kinds of interval, fitted models held fixed and refitted, for months and for stations excluded.
 # Run from the main folder after connect_size_composition.R: Rscript aim1_composition/nested_refitted_intervals.R
 # Each resample draws whole weeks with replacement within each station. Every model is then fitted again without each month in turn and scored on that month's drawn days.
 suppressPackageStartupMessages(library(data.table)); NB <- 2000; O <- "aim1_composition/output/"; S <- c("Rubidoux","LookRock","SouthDeKalb"); M <- paste0("M",1:4)

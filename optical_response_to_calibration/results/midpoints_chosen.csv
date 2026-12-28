@@ -1,13 +1,13 @@
 place,test,midpoint_E,midpoint_E0
-London,"local, months excluded",0.150 none,none
-Manchester,"local, months excluded",0.150 0.155 0.165 0.170 0.175 0.180 0.185 0.190 0.195 0.200,0.150 0.155 0.160 0.170 none
-Rubidoux,"local, months excluded",0.150 0.155 0.160 none,0.150 none
-Look Rock,"local, months excluded",0.155 0.165 0.170 0.175 0.180 0.185,0.150 0.155 0.160
-South DeKalb,"local, months excluded",0.150 0.165 0.170 0.175 0.180,0.150 0.160
-ASCENT: other two stations to Rubidoux,transfer,0.170,0.150
-ASCENT: other two stations to Look Rock,transfer,0.165,0.150
-ASCENT: other two stations to South DeKalb,transfer,0.160,0.150
-ASCENT to London,transfer,0.165,0.150
-ASCENT to Manchester,transfer,0.165,0.150
-Manchester to London,transfer,0.180,0.150
-London to Manchester,transfer,0.150,none
+London,"local, months excluded",0.125 0.130 0.135 0.140 0.145,0.095 0.100 0.105 0.110 0.115
+Manchester,"local, months excluded",0.150 0.155 0.170 0.175 0.180 0.185 0.190 0.195 0.200,0.085 0.090 0.100 0.105 0.115 0.120 0.130 0.135 0.140 0.145 0.150 0.155 0.160 0.170
+Rubidoux,"local, months excluded",0.105 0.135 0.145 0.150 0.155 0.160,0.070 0.100 0.110 0.115 0.120 0.125
+Look Rock,"local, months excluded",0.170 0.175 0.180 0.185 0.190,0.145 0.150 0.155 0.160
+South DeKalb,"local, months excluded",0.145 0.165 0.170 0.175 0.180,0.120 0.140 0.145 0.150 0.160
+ASCENT: other two stations to Rubidoux,transfer,0.170,0.145
+ASCENT: other two stations to Look Rock,transfer,0.165,0.135
+ASCENT: other two stations to South DeKalb,transfer,0.165,0.135
+ASCENT to London,transfer,0.170,0.140
+ASCENT to Manchester,transfer,0.170,0.140
+Manchester to London,transfer,0.180,0.140
+London to Manchester,transfer,0.135,0.105

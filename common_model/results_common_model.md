@@ -1,10 +1,10 @@
 # The same physical model evaluation at Manchester, London and four US stations
 
-Exploratory. The plan was written first (`plan_common_model.md`). Same rules everywhere: SMPS alone (0.017 to 0.60 um), refractive index 1.52 + 0.002i, daily means, outcome ln(PurpleAir PM2.5), RH, RH squared and temperature from the PurpleAir housing, excluded calendar months. Humidity after the correction of failed sensors. Denver La Casa has 112 days in six months.
+Exploratory. The plan was written first (`plan_common_model.md`). Same rules everywhere: SMPS alone (0.017 to 0.60 um), refractive index 1.52 + 0.002i, daily means, outcome ln(PurpleAir PM2.5), RH, RH squared and temperature from the PurpleAir housing, excluded calendar months. Humidity after the correction of failed sensors. Intervals in Tables 1c and 1d come from 2,000 resamples of weeks in which all models are fitted again (columns `_refit_lo` and `_refit_hi` of `common_local.csv`). The columns `_fixed_lo` and `_fixed_hi` keep the predictions of the excluded months, as in the plan. They are narrower, and with them the Figure 5 model was also clearly better than total volume at South DeKalb and in two Manchester periods. Denver La Casa has 112 days in six months.
 
 ## Answer to the three possibilities
 1. **Fitted locally, the model works everywhere.** The Figure 5 model explained 69 to 95% of the variation in excluded months. Weather alone explained almost nothing except at Rubidoux (24%). The two lowest values are Manchester from September 2020 to August 2021 (69%) and Look Rock (76%), where total volume was no better (70% and 78%).
-2. **It adds to total volume at some sites.** The Figure 5 model had a clearly lower error than total volume at South DeKalb, La Casa and in two of the three Manchester periods. Without attenuation the error was clearly lower at London and Rubidoux too. With growth at the laser as well, it was also lower at Look Rock.
+2. **It adds to total volume at some sites.** The Figure 5 model had a clearly lower error than total volume only at La Casa. At South DeKalb and in two of the three Manchester periods the error was also lower, but the interval includes zero. Without attenuation the error was clearly lower at London, Rubidoux, South DeKalb, La Casa and in the same two Manchester periods. At Look Rock no version was clearly better, with or without growth at the laser.
 3. **Coefficients do not carry over in level.** Applied unchanged to another site, predictions were off by 0.66 on average on the log scale (about a factor of two). Total volume has the same error (0.63), so this is not specific to the optical model. The Manchester SMPS, whose level changed twice, gives the largest errors. Among the four US stations the average is 0.26 for the Figure 5 model and 0.32 for total volume.
 4. **The shape carries over better when weather terms are left out, but this rests mostly on London.** After removing the mean error, the Figure 5 model alone came within 1.25 times the local error in 25 of 30 pairs, and was clearly better than total volume in 16. With RH and temperature it did so in 7 of 30. The average error rose from 0.34 to 0.40 with weather terms, a difference of 0.06 (0.05, 0.10). Without London the difference is 0.02 (0.00, 0.07), and without La Casa 0.08 (0.06, 0.11). Coefficients fitted at London are what do badly elsewhere (Table 3).
 5. **Growth at the laser helps transfer without weather terms.** It lowered the average error from 0.34 to 0.31, by 0.03 (0.02, 0.04), in 29 of 30 pairs and whichever site was left out.
@@ -43,27 +43,27 @@ Not tested: whether the differences between sites are larger than differences be
 
 | Site | Volume below 0.5 um | Figure 5 model | No attenuation | Figure 5 with water at laser RH | No attenuation, water at laser RH |
 |---|---|---|---|---|---|
-| Manchester, to Aug 2020 | 0.002 (-0.002, 0.006) | -0.038 (-0.075, -0.001) | -0.049 (-0.075, -0.023) | -0.056 (-0.089, -0.025) | -0.054 (-0.078, -0.031) |
-| Manchester, Sep 2020 to 23 Aug 2021 | -0.003 (-0.007, 0.000) | 0.011 (-0.027, 0.048) | -0.004 (-0.030, 0.021) | 0.002 (-0.031, 0.034) | -0.007 (-0.029, 0.015) |
-| Manchester, from 24 Aug 2021 | 0.002 (-0.002, 0.006) | -0.031 (-0.054, -0.007) | -0.038 (-0.051, -0.023) | -0.039 (-0.058, -0.017) | -0.037 (-0.049, -0.023) |
-| London | 0.003 (0.000, 0.006) | -0.012 (-0.032, 0.008) | -0.032 (-0.048, -0.016) | -0.028 (-0.046, -0.009) | -0.038 (-0.053, -0.024) |
-| Rubidoux | 0.020 (0.014, 0.028) | -0.021 (-0.045, 0.004) | -0.041 (-0.055, -0.025) | -0.034 (-0.053, -0.011) | -0.046 (-0.059, -0.032) |
-| Look Rock | -0.001 (-0.005, 0.004) | 0.014 (-0.020, 0.047) | -0.015 (-0.041, 0.007) | -0.014 (-0.044, 0.016) | -0.027 (-0.049, -0.006) |
-| South DeKalb | 0.003 (0.000, 0.007) | -0.033 (-0.059, -0.008) | -0.056 (-0.072, -0.038) | -0.047 (-0.067, -0.026) | -0.055 (-0.067, -0.041) |
-| Denver La Casa | -0.002 (-0.008, 0.006) | -0.107 (-0.146, -0.072) | -0.119 (-0.156, -0.085) | -0.118 (-0.156, -0.083) | -0.122 (-0.160, -0.090) |
+| Manchester, to Aug 2020 | 0.002 (-0.003, 0.008) | -0.038 (-0.096, 0.008) | -0.049 (-0.090, -0.019) | -0.056 (-0.110, -0.017) | -0.054 (-0.093, -0.027) |
+| Manchester, Sep 2020 to 23 Aug 2021 | -0.003 (-0.008, 0.001) | 0.011 (-0.036, 0.057) | -0.004 (-0.036, 0.028) | 0.002 (-0.039, 0.043) | -0.007 (-0.035, 0.021) |
+| Manchester, from 24 Aug 2021 | 0.002 (-0.003, 0.007) | -0.031 (-0.068, 0.018) | -0.038 (-0.065, -0.009) | -0.039 (-0.074, 0.005) | -0.037 (-0.062, -0.012) |
+| London | 0.0034 (-0.0001, 0.0072) | -0.012 (-0.037, 0.011) | -0.032 (-0.052, -0.015) | -0.028 (-0.052, -0.006) | -0.038 (-0.057, -0.023) |
+| Rubidoux | 0.020 (0.014, 0.032) | -0.021 (-0.053, 0.012) | -0.041 (-0.061, -0.021) | -0.034 (-0.060, -0.006) | -0.046 (-0.065, -0.029) |
+| Look Rock | -0.001 (-0.006, 0.005) | 0.014 (-0.029, 0.059) | -0.015 (-0.046, 0.013) | -0.014 (-0.053, 0.028) | -0.027 (-0.055, 0.001) |
+| South DeKalb | 0.003 (-0.001, 0.008) | -0.033 (-0.068, 0.003) | -0.056 (-0.081, -0.031) | -0.047 (-0.076, -0.016) | -0.055 (-0.074, -0.035) |
+| Denver La Casa | -0.002 (-0.016, 0.014) | -0.107 (-0.215, -0.032) | -0.119 (-0.216, -0.061) | -0.118 (-0.229, -0.047) | -0.122 (-0.220, -0.066) |
 
 ## Table 1d. RMSE minus the Figure 5 model
 
 | Site | No attenuation | Figure 5 with water at laser RH | No attenuation, water at laser RH |
 |---|---|---|---|
-| Manchester, to Aug 2020 | -0.011 (-0.025, 0.003) | -0.018 (-0.028, -0.008) | -0.016 (-0.035, 0.003) |
-| Manchester, Sep 2020 to 23 Aug 2021 | -0.015 (-0.028, -0.002) | -0.009 (-0.015, -0.003) | -0.018 (-0.034, -0.001) |
-| Manchester, from 24 Aug 2021 | -0.007 (-0.020, 0.006) | -0.008 (-0.016, 0.000) | -0.006 (-0.022, 0.009) |
-| London | -0.020 (-0.026, -0.013) | -0.016 (-0.020, -0.012) | -0.027 (-0.036, -0.018) |
-| Rubidoux | -0.019 (-0.031, -0.008) | -0.013 (-0.018, -0.007) | -0.025 (-0.040, -0.010) |
-| Look Rock | -0.029 (-0.042, -0.017) | -0.028 (-0.040, -0.015) | -0.041 (-0.059, -0.023) |
-| South DeKalb | -0.023 (-0.033, -0.012) | -0.013 (-0.020, -0.006) | -0.021 (-0.036, -0.005) |
-| Denver La Casa | -0.011 (-0.026, 0.001) | -0.011 (-0.017, -0.005) | -0.015 (-0.033, -0.000) |
+| Manchester, to Aug 2020 | -0.011 (-0.029, 0.011) | -0.018 (-0.031, -0.006) | -0.016 (-0.041, 0.012) |
+| Manchester, Sep 2020 to 23 Aug 2021 | -0.0148 (-0.0329, -0.0002) | -0.009 (-0.017, -0.002) | -0.018 (-0.041, 0.001) |
+| Manchester, from 24 Aug 2021 | -0.007 (-0.030, 0.009) | -0.008 (-0.020, 0.002) | -0.006 (-0.035, 0.015) |
+| London | -0.020 (-0.028, -0.012) | -0.016 (-0.021, -0.011) | -0.027 (-0.037, -0.016) |
+| Rubidoux | -0.019 (-0.036, -0.005) | -0.013 (-0.021, -0.007) | -0.025 (-0.047, -0.007) |
+| Look Rock | -0.029 (-0.047, -0.014) | -0.028 (-0.045, -0.016) | -0.041 (-0.066, -0.020) |
+| South DeKalb | -0.023 (-0.038, -0.009) | -0.013 (-0.023, -0.004) | -0.021 (-0.043, -0.001) |
+| Denver La Casa | -0.011 (-0.044, 0.013) | -0.011 (-0.025, -0.004) | -0.015 (-0.051, 0.013) |
 
 ## Table 2a. Coefficients of one site applied to another, average of 30 site pairs
 

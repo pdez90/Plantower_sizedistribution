@@ -33,16 +33,16 @@ tb <- c(.10, .15, .20, .22, .24, .25, .26, .28, .30, .35, .40, .50, .60, .70, .8
 RT <- data.table(D = tb, scat = amb$scattering(tb), size = eff_table1(tb), det = det_fig5(tb))[, `:=`(prim = scat * size * det, sz3 = eff_eq16(D))][, `:=`(alt = scat * sz3, mec = prim / 1.77)]
 fwrite(RT, "response_function_table.csv"); print(RT[, lapply(.SD, signif, 3)])
 
-## Figure S1
-CC <- fread("fu_C_paired_intervals.csv"); g <- copy(CC)[, `:=`(m = factor(MM[added], MM), y = 5 - match(site, c(S3, "Mean")))][, y := y + c(.24, 0, -.24)[as.integer(m)]]
-pan <- function(q, t, xl, lim, ttl, br = waiver()) { dd <- g[question == q & test == t]; off <- dd[lo < lim[1]]; on <- dd[lo >= lim[1]]
+## Figure S1. A to D: intervals with all models fitted again in every resample of weeks
+CC <- fread("fu_C_paired_intervals.csv")[, `:=`(lo = refit_lo, hi = refit_hi)]; g <- copy(CC)[, `:=`(m = factor(MM[added], MM), y = 5 - match(site, c(S3, "Mean")))][, y := y + c(.24, 0, -.24)[as.integer(m)]]
+pan <- function(q, t, xl, lim, ttl, br = waiver()) { dd <- g[question == q & test == t]; off <- dd[lo < lim[1]]; on <- dd[lo >= lim[1]]; stopifnot(on$hi <= lim[2])
   p <- ggplot(on, aes(change, y, colour = m, shape = m)) + annotate("rect", xmin = -Inf, xmax = Inf, ymin = .5, ymax = 1.5, fill = "grey93") + geom_vline(xintercept = 0, colour = "grey45", linewidth = .4) + geom_linerange(aes(xmin = lo, xmax = hi), linewidth = .6) + geom_point(size = 1.8) +
     scale_colour_manual(values = CO, drop = FALSE) + scale_shape_manual(values = SHP, drop = FALSE) + scale_y_continuous(breaks = 4:1, labels = NM, limits = c(.5, 4.5), expand = c(0, 0)) + scale_x_continuous(limits = lim, expand = expansion(mult = .03), breaks = br, labels = mn) + labs(x = xl, y = NULL, title = ttl, colour = NULL, shape = NULL) + TH
   if (nrow(off)) p <- p + geom_segment(data = off, aes(x = lim[1] + .1 * diff(lim), xend = lim[1], yend = y), arrow = arrow(length = unit(1.6, "mm")), linewidth = .6, show.legend = FALSE) + geom_text(data = off, aes(x = lim[1] + .12 * diff(lim), label = gsub("-", "\u2212", sprintf("%.1f (%.1f, %.1f)", change, lo, hi))), hjust = 0, size = 2.8, show.legend = FALSE)
   p }
 Mh <- "Months held out"; Sh <- "Site held out"
-P3 <- list(pan("Explain", Mh, "Increase in predictive R\u00b2 relative to M1", c(-.05, .33), "A  Measurement bias, months excluded"), pan("Explain", Sh, "Increase in predictive R\u00b2 relative to M1", c(-4.1, .6), "B  Measurement bias, stations excluded"),
-  pan("Calibrate", Mh, paste("Reduction in MAE relative to M1", mu3), c(-.23, .12), "C  Calibration, temporal transferability"), pan("Calibrate", Sh, paste("Reduction in MAE relative to M1", mu3), c(-1.15, .15), "D  Calibration, geographic transferability"))
+P3 <- list(pan("Explain", Mh, "Increase in predictive R\u00b2 relative to M1", c(-.13, .42), "A  Measurement bias, months excluded"), pan("Explain", Sh, "Increase in predictive R\u00b2 relative to M1", c(-5, .65), "B  Measurement bias, stations excluded"),
+  pan("Calibrate", Mh, paste("Reduction in MAE relative to M1", mu3), c(-.51, .16), "C  Calibration, temporal transferability"), pan("Calibrate", Sh, paste("Reduction in MAE relative to M1", mu3), c(-1.15, .22), "D  Calibration, geographic transferability"))
 leg <- function(p) { x <- ggplotGrob(p); x$grobs[[which(grepl("guide-box", x$layout$name) & !vapply(x$grobs, inherits, NA, "zeroGrob"))[1]]] }
 gt <- lapply(P3, function(p) ggplotGrob(p + theme(legend.position = "none"))); wd <- do.call(unit.pmax, lapply(gt, `[[`, "widths")); gt <- lapply(gt, function(a) { a$widths <- wd; a })
 ## Figure S1E, F and Figure S3: both analyses on the log error scale
@@ -80,6 +80,6 @@ b <- ggplot(j, aes(u, change, colour = y, shape = y)) + geom_hline(yintercept = 
 m <- melt(w[, .(city, Volume = 100 * miss_v, Signal = 100 * (1 - seen))], id.vars = "city"); set.seed(1)
 c3 <- ggplot(m, aes(variable, value)) + geom_boxplot(outlier.shape = NA, width = .5, colour = BL, fill = "#C9DDF0") + geom_jitter(width = .12, size = .9, alpha = .6) + scale_x_discrete(labels = c("Particle\nvolume", "Modeled\nsignal")) + scale_y_continuous(limits = c(0, 65), expand = c(0, 0)) + labs(x = NULL, y = "Fraction above 0.81 \u00b5m (%)", title = "B") + T2
 d4 <- ggplot(w, aes(main_cut, main_full)) + geom_abline(linetype = "22", colour = "grey45") + geom_point(size = 1.3, colour = BL) + scale_x_log10(limits = c(.35, 3.6), breaks = c(.5, 1, 2, 3)) + scale_y_log10(limits = c(.35, 3.6), breaks = c(.5, 1, 2, 3)) + note(.37, 3.2, sprintf("R\u00b2 = %.2f", r2(w$main_cut, w$main_full))) + labs(x = "R, truncated at 0.81 \u00b5m (\u00b5m\u207b\u00b9)", y = "R, all sizes to 2.5 \u00b5m (\u00b5m\u207b\u00b9)", title = "C") + T2
-sc <- function(x, y, xl, yl, t) ggplot(data.table(x = 100 * (1 - x), y), aes(x, y)) + geom_point(size = 1.3, colour = BL) + scale_y_log10(limits = c(.35, 4.5), breaks = c(.5, 1, 2, 4)) + scale_x_continuous(limits = c(0, 66)) + note(64, 4.1, sprintf("R\u00b2 = %.2f", r2(x, y)), 1) + labs(x = xl, y = yl, title = t) + T2
+sc <- function(x, y, xl, yl, t) ggplot(data.table(x = 100 * (1 - x), y), aes(x, y)) + geom_point(size = 1.3, colour = BL) + scale_y_log10(limits = c(.35, 4.5), breaks = c(.5, 1, 2, 4)) + scale_x_continuous(limits = c(0, 66)) + note(64, 4.1, sprintf("R\u00b2 = %.2f", cor(1 - x, log(y))^2), 1) + labs(x = xl, y = yl, title = t) + T2
 e <- sc(w$keep25, w$from25, "Volume fraction above 1 \u00b5m (%), from 0.25 \u00b5m", "R, 0.25-2.5 \u00b5m (\u00b5m\u207b\u00b9)", "D"); f <- sc(w$keep1, w$main_full, "Volume fraction above 1 \u00b5m (%), from 0.056 \u00b5m", "R, 0.056-2.5 \u00b5m (\u00b5m\u207b\u00b9)", "E")
 save("figureS4.png", list(b, c3, d4, e, f), 7.2, 5.8, rbind(c(1, 1, 2, 2, 3, 3), c(4, 4, 4, 5, 5, 5)), NULL, c(1.1, 1))

@@ -3,7 +3,9 @@
 # Laser humidity: outdoor temperature + 4.8 C (3.2 C as sensitivity) with the dew point kept (Ouimette 2026, Sensors 26, 7353).
 # Run from this folder after manchester_followup_checks.R: Rscript manchester_attenuation_and_growth.R
 # Reads the hourly tables, manchester_composition_daily.csv, manchester_pa_weather.csv and intermediate/mie_response.RData.
-# Writes manchester_attenuation_and_growth.csv
+# Writes manchester_attenuation_and_growth.csv. Two 95% intervals for every difference, from the same 2,000 resamples of weeks. *_refit_lo and *_refit_hi: the four models fitted again in every resample; the paper uses these.
+#   *_fixed_lo and *_fixed_hi: predictions of the excluded months kept fixed; narrower, for comparison. See ../R/refitted_rmse.R.
+source("../R/refitted_rmse.R")
 source("manchester_shared_composition.R")   # data, optics, mapfor(), sigrow(), lomo()
 kmed <- median(K$kappa); cat("fixed kappa", round(kmed, 3), "\n"); mA <- complex(real = 1.52, imaginary = .002)
 es <- function(t) 6.112 * exp(17.62 * t / (243.12 + t))                                   # Magnus, hPa, t in C
@@ -27,13 +29,14 @@ dayagg <- function(Hc, vars) { d <- Hc[complete.cases(Hc[, ..vars]), c(.(nh = .N
 two_by_two <- function(Hc, lab, v, pred) { vars <- c("pa", "rh", "temp", if (pred == "PurpleAir") c("pa_rh", "pa_temp"), "att_none", "noatt_none", paste0(c("att_", "noatt_", "gf_"), v))
   d <- dayagg(Hc, vars); y <- log(d$pa); xs <- if (pred == "PurpleAir") c("pa_rh", "pa_rh2", "pa_temp") else met
   E <- sapply(c(A = "att_none", B = "noatt_none", C = paste0("att_", v), D = paste0("noatt_", v)), function(s) { x <- copy(d); x[, q := log(get(s))]; lomo(x, y, c("q", xs)) })
-  w <- wkdraw(d); R <- function(j) apply(E[j, , drop = FALSE], 2, rm)
+  S4 <- c(A = "att_none", B = "noatt_none", C = paste0("att_", v), D = paste0("noatt_", v)); Q <- log(as.matrix(d[, ..S4])); colnames(Q) <- names(S4)
+  R <- refitted_rmse(cbind(1, as.matrix(d[, ..xs])), Q, y, d$mon, d$wk, week_draws(d$wk, 2000, 1)); r0 <- apply(E, 2, rm); stopifnot(abs(R$est - r0) < 1e-9)
   f <- list(B_minus_A = function(r) r["B"] - r["A"], C_minus_A = function(r) r["C"] - r["A"], D_minus_B = function(r) r["D"] - r["B"], D_minus_C = function(r) r["D"] - r["C"], interaction = function(r) (r["D"] - r["C"]) - (r["B"] - r["A"]))
-  bt <- vapply(w, function(j) { r <- R(j); vapply(f, function(g) g(r), 0) }, numeric(length(f))); r0 <- R(seq_len(nrow(d)))
+  bt <- lapply(R[c("refit", "fixed")], function(M) apply(M, 1, function(r) vapply(f, function(g) unname(g(r)), 0)))
   out <- data.table(sizes = lab, predictors = pred, growth_humidity = v, days = nrow(d), months = uniqueN(d$mon), median_hourly_gf = median(Hc[day %in% d$day][[paste0("gf_", v)]], na.rm = TRUE))
   for (m in colnames(E)) { out[[paste0("R2_", m)]] <- r2(E[, m], y); out[[paste0("RMSE_", m)]] <- r0[[m]] }
-  for (i in seq_along(f)) { out[[names(f)[i]]] <- f[[i]](r0); out[[paste0(names(f)[i], "_lo")]] <- quantile(bt[i, ], .025); out[[paste0(names(f)[i], "_hi")]] <- quantile(bt[i, ], .975) }
-  out }
+  for (i in seq_along(f)) { out[[names(f)[i]]] <- f[[i]](r0); for (k in names(bt)) out[, (paste0(names(f)[i], "_", k, c("_lo", "_hi"))) := as.list(q95r(bt[[k]][i, ]))] }
+  out[, resamples_not_fitted := R$failed]; out }
 runset <- function(Hc, lab) rbind(two_by_two(Hc, lab, "out4.8", "outdoor"), two_by_two(Hc, lab, "out3.2", "outdoor"),
   two_by_two(Hc, lab, "pa_rh", "PurpleAir"), two_by_two(Hc, lab, "pa_dew4.8", "PurpleAir"), two_by_two(Hc, lab, "out4.8", "PurpleAir"))
 DA2 <- mapfor(1.52, .002)(D0); XH <- XF[H$row, , drop = FALSE]

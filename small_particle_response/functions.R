@@ -1,6 +1,7 @@
 # Shared functions: optics, response curves, daily signals, month-by-month prediction, week resampling.
-suppressMessages({library(data.table); library(parallel)}); setDTthreads(1)
-LO <- .0165; HI <- .6045; GRID <- seq(.15, .32, by = .005); M0 <- complex(real = 1.52, imaginary = .002); NW <- 1.33
+# Every interval of an observed difference comes in two kinds, from the same 2,000 resamples of weeks. refit: all models fitted again in every resample (the paper uses these); fixed: predictions of the excluded months kept, for comparison. See ../R/refitted_rmse.R.
+suppressMessages({library(data.table); library(parallel)}); setDTthreads(1); source(file.path(HERE, "../R/refitted_rmse.R")); NBOOT <- 2000   # HERE: this folder, set by the script that loads this file
+LO <- .0165; HI <- .6045; GRID <- seq(.05, .32, by = .005); M0 <- complex(real = 1.52, imaginary = .002); NW <- 1.33
 qsca <- function(D, m = M0, lam = .657) vapply(D, function(d) {
   x <- pi*d/lam; mx <- m*x; N <- as.integer(x+4*x^(1/3)+2); nd <- as.integer(max(N, Mod(mx))+16)
   L <- complex(nd+1); for (n in nd:1) L[n] <- n/mx-1/(L[n+1]+n/mx)
@@ -42,6 +43,13 @@ lomo <- function(Z, Q, y, mon, slope1 = FALSE) { E <- Q; ms <- split(seq_along(y
     for (i in ms) { x <- X[i, , drop = FALSE]; b <- solve(XX-crossprod(x), Xy-crossprod(x, yy[i])); E[i, j] <- yy[i]-x %*% b } }; E }
 rms <- function(E) sqrt(colMeans(E^2)); r2 <- function(E, y) 1-colSums(E^2)/sum((y-mean(y))^2)
 wkw <- function(wk, B, seed = 1) { set.seed(seed); n <- length(unique(wk)); t(rmultinom(B, n, rep(1, n))) }                # resampling weights, B x weeks
-boot <- function(E, wk, B = 5000, seed = 1) { W <- wkw(wk, B, seed); s <- rowsum(E^2, wk); sqrt((W %*% s)/as.vector(W %*% rowsum(rep(1, length(wk)), wk))) }
+# resampled RMSE of every column of Q (ln signal) for the days d, both kinds; mix: midpoints chosen earlier, one column of Q per month; slope1: slope of ln signal fixed at 1
+boot2 <- function(d, Q, y, seed = 1, mix = NULL, slope1 = FALSE) { W <- wkw(d$wk, NBOOT, seed); Z <- cbind(1, base(d)); if (!slope1) return(refitted_rmse(Z, Q, y, d$mon, d$wk, W, mix = mix))
+  L <- lapply(seq_len(ncol(Q)), function(j) refitted_rmse(Z, Q[, j, drop = FALSE], y-Q[, j], d$mon, d$wk, W, none = TRUE)); o <- lapply(c(fixed = "fixed", refit = "refit"), function(k) { M <- sapply(L, function(l) l[[k]][, "none"]); colnames(M) <- colnames(Q); M }); o$est <- setNames(sapply(L, function(l) l$est[["none"]]), colnames(Q)); o$failed <- max(sapply(L, `[[`, "failed")); o }
+# limits of both kinds for a function of the resampled RMSE: refit_lo, refit_hi, fixed_lo, fixed_hi
+lim2 <- function(V, f) { r <- q95r(f(V$refit)); x <- q95r(f(V$fixed)); list(refit_lo = r[1], refit_hi = r[2], fixed_lo = x[1], fixed_hi = x[2]) }
 # midpoints not distinguishable from the best: lower 2.5% limit of (RMSE - best RMSE) is at or below zero
-band <- function(r, B) { b <- unname(which.min(r)); lo <- apply(B-B[, b], 2, quantile, .025, names = FALSE); ok <- lo <= 0; c(best = b, first = min(which(ok)), last = max(which(ok))) }
+band <- function(r, B) { b <- unname(which.min(r)); lo <- apply(B-B[, b], 2, quantile, .025, names = FALSE, na.rm = TRUE); ok <- lo <= 0; c(best = b, first = min(which(ok)), last = max(which(ok))) }
+# the same for both kinds: best, and lowest and highest midpoint of the range. r: RMSE by midpoint; V: list with refit and fixed, midpoints only
+range2 <- function(r, V) { a <- band(r, V$refit); b <- band(r, V$fixed); list(best = GRID[a["best"]], lowest_refit = GRID[a["first"]], highest_refit = GRID[a["last"]], lowest_fixed = GRID[b["first"]], highest_fixed = GRID[b["last"]]) }
+mids <- function(V) lapply(V[c("refit", "fixed")], function(M) M[, -(1:2)])

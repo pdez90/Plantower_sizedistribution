@@ -1,0 +1,9 @@
+# Test of R/refitted_rmse.R against ordinary least squares, one resample at a time, on simulated data. Run from the main folder: Rscript tests/test_refitted_rmse.R
+source("R/refitted_rmse.R"); set.seed(3); n <- 150; day <- 1:n; week <- (day-1) %/% 7; month <- (day-1) %/% 30; rh <- runif(n, 20, 95); q <- rnorm(n, 5); Q <- cbind(a = q, b = q+rnorm(n, 0, .3), c = rnorm(n)); Z <- cbind(1, rh, rh^2, rnorm(n, 15, 6)); y <- as.vector(1+.8*q+.004*rh+rnorm(max(week)+1, 0, .2)[week+1]+rnorm(n, 0, .1))
+w <- runif(n, .5, 2); W <- week_draws(week, 40, 9); mix <- list(m = c(1, 2, 3, 2, 1)); X <- c(lapply(1:3, function(j) cbind(Z, Q[, j])), list(Z)); names(X) <- c("a", "b", "c", "none")
+slow <- function(k, E = NULL, v) { e <- if (is.null(E)) sapply(X, function(x) { e <- numeric(n); for (m in unique(month)) { i <- rep(which(month != m), k[month != m]); te <- month == m; if (any(k[te] > 0)) e[te] <- y[te]-x[te, ] %*% lm.wfit(x[i, ], y[i], v[i])$coefficients }; e }) else E
+  e <- cbind(e, m = e[cbind(1:n, mix$m[month+1])]); list(e = e, r = sqrt(colSums(k*v*e^2)/sum(k*v))) }
+for (weighted in c(FALSE, TRUE)) { v <- if (weighted) w else rep(1, n); r <- refitted_rmse(Z, Q, y, month, week, W, if (weighted) w, none = TRUE, mix = mix); e0 <- slow(rep(1, n), v = v); stopifnot(max(abs(r$est-e0$r)) < 1e-9, r$failed == 0)
+  F <- t(apply(W, 1, function(b) slow(b[week+1], e0$e[, 1:4], v)$r)); R <- t(apply(W, 1, function(b) slow(b[week+1], v = v)$r)); cat(if (weighted) "weighted:" else "unweighted:", "largest difference, predictions fixed", signif(max(abs(F-r$fixed)), 2), ", refitted", signif(max(abs(R-r$refit)), 2), "\n"); stopifnot(max(abs(F-r$fixed)) < 1e-9, max(abs(R-r$refit)) < 1e-8) }
+set.seed(5); g <- split(seq_len(n), week); a <- t(replicate(30, tabulate(unlist(g[sample.int(length(g), replace = TRUE)]), n))); stopifnot(all(a == week_draws(week, 30, 5)[, week+1]))
+cat("refitted_rmse.R agrees with ordinary least squares\n")

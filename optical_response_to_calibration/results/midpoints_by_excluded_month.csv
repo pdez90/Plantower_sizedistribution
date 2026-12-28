@@ -1,79 +1,79 @@
 site,excluded_month,E,E0
-London,2020-03,0.15,
-London,2020-04,0.15,
-London,2020-05,0.15,
-London,2020-06,,
-London,2020-07,0.15,
-London,2020-08,0.15,
-London,2020-09,0.15,
-London,2020-10,0.15,
-London,2020-11,0.15,
-London,2020-12,0.15,
-London,2021-01,0.15,
-London,2021-06,0.15,
-London,2021-07,0.15,
-London,2021-08,0.15,
-London,2021-09,0.15,
-London,2021-10,0.15,
-London,2021-11,0.15,
-London,2021-12,0.15,
-Manchester,2019-12,0.18,0.15
-Manchester,2020-01,0.175,0.15
-Manchester,2020-02,0.19,0.155
-Manchester,2020-03,0.18,0.15
-Manchester,2020-04,0.175,
+London,2020-03,0.145,0.115
+London,2020-04,0.13,0.105
+London,2020-05,0.135,0.1
+London,2020-06,0.125,0.095
+London,2020-07,0.13,0.095
+London,2020-08,0.135,0.11
+London,2020-09,0.135,0.1
+London,2020-10,0.135,0.105
+London,2020-11,0.135,0.105
+London,2020-12,0.14,0.11
+London,2021-01,0.135,0.105
+London,2021-06,0.145,0.115
+London,2021-07,0.14,0.11
+London,2021-08,0.14,0.11
+London,2021-09,0.14,0.11
+London,2021-10,0.135,0.105
+London,2021-11,0.13,0.1
+London,2021-12,0.13,0.1
+Manchester,2019-12,0.18,0.13
+Manchester,2020-01,0.18,0.12
+Manchester,2020-02,0.195,0.16
+Manchester,2020-03,0.18,0.135
+Manchester,2020-04,0.18,0.105
 Manchester,2020-05,0.19,0.155
-Manchester,2020-06,0.175,0.15
-Manchester,2020-08,0.165,
+Manchester,2020-06,0.175,0.115
+Manchester,2020-08,0.17,0.085
 Manchester,2020-09,0.2,0.17
-Manchester,2020-10,0.18,0.15
+Manchester,2020-10,0.18,0.14
 Manchester,2020-11,0.195,0.16
 Manchester,2020-12,0.185,0.15
 Manchester,2021-01,0.185,0.15
-Manchester,2021-02,0.17,
-Manchester,2021-03,0.175,0.15
-Manchester,2021-04,0.19,0.15
-Manchester,2021-05,0.15,
-Manchester,2021-06,0.185,0.15
-Manchester,2021-07,0.165,
-Manchester,2021-08,0.19,0.16
-Manchester,2021-09,0.175,0.15
-Manchester,2021-10,0.15,
-Manchester,2021-11,0.155,
-Manchester,2022-02,0.175,
-Rubidoux,2023-10,0.16,0.15
-Rubidoux,2023-11,0.15,
-Rubidoux,2023-12,0.15,
-Rubidoux,2024-01,0.15,
-Rubidoux,2024-02,0.15,
-Rubidoux,2024-03,,
-Rubidoux,2024-09,0.15,
-Rubidoux,2024-10,0.16,0.15
-Rubidoux,2024-12,0.155,0.15
-Look Rock,2023-11,0.17,0.15
-Look Rock,2023-12,0.17,0.15
-Look Rock,2024-01,0.155,0.15
-Look Rock,2024-03,0.175,0.15
+Manchester,2021-02,0.175,0.105
+Manchester,2021-03,0.18,0.14
+Manchester,2021-04,0.195,0.155
+Manchester,2021-05,0.15,0.09
+Manchester,2021-06,0.185,0.145
+Manchester,2021-07,0.17,0.1
+Manchester,2021-08,0.195,0.16
+Manchester,2021-09,0.18,0.13
+Manchester,2021-10,0.15,0.09
+Manchester,2021-11,0.155,0.085
+Manchester,2022-02,0.175,0.1
+Rubidoux,2023-10,0.16,0.12
+Rubidoux,2023-11,0.145,0.115
+Rubidoux,2023-12,0.145,0.11
+Rubidoux,2024-01,0.135,0.1
+Rubidoux,2024-02,0.15,0.115
+Rubidoux,2024-03,0.105,0.07
+Rubidoux,2024-09,0.155,0.115
+Rubidoux,2024-10,0.16,0.125
+Rubidoux,2024-12,0.155,0.115
+Look Rock,2023-11,0.18,0.155
+Look Rock,2023-12,0.18,0.155
+Look Rock,2024-01,0.17,0.145
+Look Rock,2024-03,0.18,0.155
 Look Rock,2024-04,0.185,0.16
-Look Rock,2024-05,0.165,0.15
-Look Rock,2024-07,0.175,0.15
-Look Rock,2024-08,0.17,0.15
-Look Rock,2024-09,0.17,0.15
-Look Rock,2024-10,0.165,0.15
-Look Rock,2024-11,0.18,0.155
-Look Rock,2024-12,0.175,0.15
-South DeKalb,2023-09,0.17,0.15
-South DeKalb,2023-10,0.17,0.15
-South DeKalb,2023-11,0.165,0.15
-South DeKalb,2023-12,0.17,0.15
-South DeKalb,2024-01,0.165,0.15
-South DeKalb,2024-02,0.17,0.15
+Look Rock,2024-05,0.175,0.15
+Look Rock,2024-07,0.18,0.155
+Look Rock,2024-08,0.18,0.155
+Look Rock,2024-09,0.18,0.155
+Look Rock,2024-10,0.18,0.155
+Look Rock,2024-11,0.19,0.16
+Look Rock,2024-12,0.18,0.155
+South DeKalb,2023-09,0.165,0.14
+South DeKalb,2023-10,0.17,0.145
+South DeKalb,2023-11,0.165,0.14
+South DeKalb,2023-12,0.17,0.145
+South DeKalb,2024-01,0.165,0.14
+South DeKalb,2024-02,0.17,0.145
 South DeKalb,2024-04,0.18,0.16
-South DeKalb,2024-05,0.165,0.15
-South DeKalb,2024-06,0.165,0.15
-South DeKalb,2024-07,0.175,0.15
+South DeKalb,2024-05,0.165,0.14
+South DeKalb,2024-06,0.165,0.14
+South DeKalb,2024-07,0.17,0.15
 South DeKalb,2024-08,0.175,0.15
-South DeKalb,2024-09,0.17,0.15
-South DeKalb,2024-10,0.15,0.15
-South DeKalb,2024-11,0.17,0.15
+South DeKalb,2024-09,0.17,0.145
+South DeKalb,2024-10,0.145,0.12
+South DeKalb,2024-11,0.17,0.145
 South DeKalb,2024-12,0.175,0.15

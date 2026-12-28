@@ -1,481 +1,481 @@
 site,case,true_midpoint,observed,median,lo,hi,at_or_below_0.20,at_or_below_0.18,as_low_as_observed
-London,noise only,0.25,0.15,0.25,0.205,0.285,0.018,0,0
-London,noise only,0.20,0.15,0.2,0.15,0.24,0.524,0.294,0.104
-London,noise only,none,0.15,0.15,0.15,0.19,0.988,0.948,0.798
-London,"E: index 1.48, threshold in diameter",0.25,0.15,0.2525,0.207375,0.29,0.016,0,0
-London,"E: index 1.48, threshold in diameter",0.20,0.15,0.2,0.15,0.24,0.516,0.292,0.106
-London,"E: index 1.48, threshold in diameter",none,0.15,0.15,0.15,0.19,0.986,0.95,0.798
-London,"E: index 1.60, threshold in diameter",0.25,0.15,0.25,0.205,0.28,0.02,0,0
-London,"E: index 1.60, threshold in diameter",0.20,0.15,0.2,0.15,0.235,0.554,0.296,0.104
-London,"E: index 1.60, threshold in diameter",none,0.15,0.15,0.15,0.19,0.99,0.946,0.786
-London,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.15,0.24,0.197375,0.27,0.056,0.006,0.002
-London,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.15,0.185,0.15,0.225,0.772,0.462,0.16
-London,"E: index 1.60 + 0.07i, threshold in diameter",none,0.15,0.15,0.15,0.17,1,0.992,0.924
-London,"E: daily composition index, threshold in diameter",0.25,0.15,0.255,0.215,0.29,0.008,0,0
-London,"E: daily composition index, threshold in diameter",0.20,0.15,0.21,0.15,0.247625,0.382,0.146,0.03
-London,"E: daily composition index, threshold in diameter",none,0.15,0.15,0.15,0.205,0.968,0.848,0.608
-London,"E: index 1.48, threshold in light",0.25,0.15,0.27,0.227375,0.305,0.004,0,0
-London,"E: index 1.48, threshold in light",0.20,0.15,0.215,0.15,0.252625,0.342,0.134,0.036
-London,"E: index 1.48, threshold in light",none,0.15,0.15,0.15,0.19,0.986,0.95,0.798
-London,"E: index 1.60, threshold in light",0.25,0.15,0.245,0.205,0.28,0.02,0.002,0
-London,"E: index 1.60, threshold in light",0.20,0.15,0.2,0.15,0.235,0.562,0.308,0.11
-London,"E: index 1.60, threshold in light",none,0.15,0.15,0.15,0.19,0.99,0.946,0.786
-London,"E: index 1.60 + 0.07i, threshold in light",0.25,0.15,0.24,0.2,0.272625,0.046,0.006,0
-London,"E: index 1.60 + 0.07i, threshold in light",0.20,0.15,0.185,0.15,0.225,0.778,0.462,0.158
-London,"E: index 1.60 + 0.07i, threshold in light",none,0.15,0.15,0.15,0.17,1,0.992,0.924
-London,"E: daily composition index, threshold in light",0.25,0.15,0.265,0.225,0.3,0,0,0
-London,"E: daily composition index, threshold in light",0.20,0.15,0.22,0.17,0.255,0.276,0.076,0.01
-London,"E: daily composition index, threshold in light",none,0.15,0.15,0.15,0.205,0.968,0.848,0.608
-London,"Combined, justified size errors",0.25,0.15,0.245,0.19,0.285,0.048,0.01,0
-London,"Combined, justified size errors",0.20,0.15,0.19,0.15,0.235,0.678,0.41,0.158
-London,"Combined, justified size errors",none,0.15,0.15,0.15,0.18,0.998,0.986,0.89
-London,"Combined, wide size errors (+-10% everywhere)",0.25,0.15,0.2425,0.187375,0.305,0.098,0.018,0
-London,"Combined, wide size errors (+-10% everywhere)",0.20,0.15,0.19,0.15,0.255,0.638,0.432,0.206
-London,"Combined, wide size errors (+-10% everywhere)",none,0.15,0.15,0.15,0.195,0.984,0.954,0.87
-London,Final: instrument-specific size errors,0.25,0.15,0.25,0.2,0.3,0.036,0.004,0
-London,Final: instrument-specific size errors,0.20,0.15,0.2,0.15,0.247625,0.57,0.31,0.104
-London,Final: instrument-specific size errors,none,0.15,0.15,0.15,0.19,0.988,0.96,0.852
-London,"Final: same, 0.90-1.10 at Manchester",0.25,0.15,0.25,0.2,0.3,0.036,0.004,0
-London,"Final: same, 0.90-1.10 at Manchester",0.20,0.15,0.2,0.15,0.247625,0.57,0.31,0.104
-London,"Final: same, 0.90-1.10 at Manchester",none,0.15,0.15,0.15,0.19,0.988,0.96,0.852
-London,Final: every instrument at its upper end,0.25,0.15,0.23,0.182375,0.265,0.108,0.026,0.006
-London,Final: every instrument at its upper end,0.20,0.15,0.175,0.15,0.22,0.882,0.608,0.266
-London,Final: every instrument at its upper end,none,0.15,0.15,0.15,0.165,1,0.992,0.938
-London,"Final: common error, true/reported 1.00",0.25,0.15,0.245,0.195,0.28,0.044,0.004,0.002
-London,"Final: common error, true/reported 1.00",0.20,0.15,0.19,0.15,0.23,0.716,0.404,0.132
-London,"Final: common error, true/reported 1.00",none,0.15,0.15,0.15,0.175,0.998,0.982,0.904
-London,"Final: common error, true/reported 1.03",0.25,0.15,0.23,0.182375,0.265,0.108,0.026,0.006
-London,"Final: common error, true/reported 1.03",0.20,0.15,0.175,0.15,0.22,0.882,0.608,0.266
-London,"Final: common error, true/reported 1.03",none,0.15,0.15,0.15,0.165,1,0.992,0.938
-London,"Final: common error, true/reported 1.05",0.25,0.15,0.225,0.172375,0.255,0.18,0.054,0.01
-London,"Final: common error, true/reported 1.05",0.20,0.15,0.165,0.15,0.21,0.93,0.748,0.34
-London,"Final: common error, true/reported 1.05",none,0.15,0.15,0.15,0.155,1,0.996,0.962
-London,"Final: common error, true/reported 1.08",0.25,0.15,0.21,0.152375,0.245,0.338,0.112,0.026
-London,"Final: common error, true/reported 1.08",0.20,0.15,0.15,0.15,0.2,0.978,0.884,0.536
-London,"Final: common error, true/reported 1.08",none,0.15,0.15,0.15,0.15,1,1,0.99
-London,"Final: common error, true/reported 1.10",0.25,0.15,0.205,0.15,0.235,0.468,0.192,0.05
-London,"Final: common error, true/reported 1.10",0.20,0.15,0.15,0.15,0.195,0.992,0.924,0.648
-London,"Final: common error, true/reported 1.10",none,0.15,0.15,0.15,0.15,1,1,0.99
-London,"Final: common error, true/reported 1.15",0.25,0.15,0.185,0.15,0.22,0.828,0.482,0.142
-London,"Final: common error, true/reported 1.15",0.20,0.15,0.15,0.15,0.18,1,0.992,0.862
-London,"Final: common error, true/reported 1.15",none,0.15,0.15,0.15,0.15,1,1,1
+London,noise only,0.25,0.135,0.25,0.205,0.285,0.018,0,0
+London,noise only,0.20,0.135,0.2,0.05,0.24,0.524,0.294,0.07
+London,noise only,none,0.135,0.065,0.05,0.19,0.988,0.95,0.728
+London,"E: index 1.48, threshold in diameter",0.25,0.135,0.2525,0.207375,0.29,0.016,0,0
+London,"E: index 1.48, threshold in diameter",0.20,0.135,0.2,0.05,0.24,0.516,0.292,0.07
+London,"E: index 1.48, threshold in diameter",none,0.135,0.065,0.05,0.19,0.986,0.952,0.73
+London,"E: index 1.60, threshold in diameter",0.25,0.135,0.25,0.205,0.28,0.02,0,0
+London,"E: index 1.60, threshold in diameter",0.20,0.135,0.2,0.05,0.235,0.554,0.296,0.066
+London,"E: index 1.60, threshold in diameter",none,0.135,0.0775,0.05,0.19,0.99,0.946,0.718
+London,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.135,0.24,0.197375,0.27,0.056,0.006,0
+London,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.135,0.185,0.05,0.225,0.772,0.462,0.116
+London,"E: index 1.60 + 0.07i, threshold in diameter",none,0.135,0.05,0.05,0.17,1,0.992,0.848
+London,"E: daily composition index, threshold in diameter",0.25,0.135,0.255,0.215,0.29,0.008,0,0
+London,"E: daily composition index, threshold in diameter",0.20,0.135,0.21,0.14475,0.247625,0.382,0.148,0.024
+London,"E: daily composition index, threshold in diameter",none,0.135,0.14,0.05,0.205,0.968,0.848,0.472
+London,"E: index 1.48, threshold in light",0.25,0.135,0.27,0.227375,0.305,0.004,0,0
+London,"E: index 1.48, threshold in light",0.20,0.135,0.215,0.05,0.252625,0.342,0.136,0.032
+London,"E: index 1.48, threshold in light",none,0.135,0.065,0.05,0.19,0.986,0.952,0.73
+London,"E: index 1.60, threshold in light",0.25,0.135,0.245,0.205,0.28,0.02,0.002,0
+London,"E: index 1.60, threshold in light",0.20,0.135,0.2,0.05,0.235,0.562,0.308,0.07
+London,"E: index 1.60, threshold in light",none,0.135,0.0775,0.05,0.19,0.99,0.946,0.718
+London,"E: index 1.60 + 0.07i, threshold in light",0.25,0.135,0.24,0.2,0.272625,0.046,0.006,0
+London,"E: index 1.60 + 0.07i, threshold in light",0.20,0.135,0.185,0.05,0.225,0.778,0.462,0.12
+London,"E: index 1.60 + 0.07i, threshold in light",none,0.135,0.05,0.05,0.17,1,0.992,0.848
+London,"E: daily composition index, threshold in light",0.25,0.135,0.265,0.225,0.3,0,0,0
+London,"E: daily composition index, threshold in light",0.20,0.135,0.22,0.17,0.255,0.276,0.076,0.01
+London,"E: daily composition index, threshold in light",none,0.135,0.14,0.05,0.205,0.968,0.848,0.472
+London,"Combined, justified size errors",0.25,0.135,0.245,0.19,0.285,0.048,0.01,0
+London,"Combined, justified size errors",0.20,0.135,0.19,0.05,0.235,0.678,0.41,0.102
+London,"Combined, justified size errors",none,0.135,0.05,0.05,0.18,0.998,0.986,0.836
+London,"Combined, wide size errors (+-10% everywhere)",0.25,0.135,0.2425,0.187375,0.305,0.098,0.018,0
+London,"Combined, wide size errors (+-10% everywhere)",0.20,0.135,0.19,0.05,0.255,0.638,0.432,0.146
+London,"Combined, wide size errors (+-10% everywhere)",none,0.135,0.05,0.05,0.192625,0.986,0.956,0.808
+London,Final: instrument-specific size errors,0.25,0.135,0.25,0.2,0.3,0.036,0.004,0
+London,Final: instrument-specific size errors,0.20,0.135,0.2,0.05,0.247625,0.57,0.31,0.076
+London,Final: instrument-specific size errors,none,0.135,0.05,0.05,0.19,0.988,0.96,0.786
+London,"Final: same, 0.90-1.10 at Manchester",0.25,0.135,0.25,0.2,0.3,0.036,0.004,0
+London,"Final: same, 0.90-1.10 at Manchester",0.20,0.135,0.2,0.05,0.247625,0.57,0.31,0.076
+London,"Final: same, 0.90-1.10 at Manchester",none,0.135,0.05,0.05,0.19,0.988,0.96,0.786
+London,Final: every instrument at its upper end,0.25,0.135,0.23,0.182375,0.265,0.108,0.026,0.004
+London,Final: every instrument at its upper end,0.20,0.135,0.175,0.05,0.22,0.882,0.608,0.178
+London,Final: every instrument at its upper end,none,0.135,0.05,0.05,0.165,1,0.992,0.888
+London,"Final: common error, true/reported 1.00",0.25,0.135,0.245,0.195,0.28,0.044,0.004,0.002
+London,"Final: common error, true/reported 1.00",0.20,0.135,0.19,0.05,0.23,0.716,0.404,0.1
+London,"Final: common error, true/reported 1.00",none,0.135,0.05,0.05,0.175,0.998,0.982,0.842
+London,"Final: common error, true/reported 1.03",0.25,0.135,0.23,0.182375,0.265,0.108,0.026,0.004
+London,"Final: common error, true/reported 1.03",0.20,0.135,0.175,0.05,0.22,0.882,0.608,0.178
+London,"Final: common error, true/reported 1.03",none,0.135,0.05,0.05,0.165,1,0.992,0.888
+London,"Final: common error, true/reported 1.05",0.25,0.135,0.225,0.17,0.255,0.18,0.054,0.01
+London,"Final: common error, true/reported 1.05",0.20,0.135,0.165,0.05,0.21,0.93,0.748,0.236
+London,"Final: common error, true/reported 1.05",none,0.135,0.05,0.05,0.155,1,0.996,0.914
+London,"Final: common error, true/reported 1.08",0.25,0.135,0.21,0.15,0.245,0.338,0.112,0.018
+London,"Final: common error, true/reported 1.08",0.20,0.135,0.15,0.05,0.2,0.978,0.884,0.37
+London,"Final: common error, true/reported 1.08",none,0.135,0.05,0.05,0.142625,1,1,0.964
+London,"Final: common error, true/reported 1.10",0.25,0.135,0.205,0.1245,0.235,0.468,0.192,0.032
+London,"Final: common error, true/reported 1.10",0.20,0.135,0.14,0.05,0.195,0.992,0.924,0.492
+London,"Final: common error, true/reported 1.10",none,0.135,0.05,0.05,0.135,1,1,0.982
+London,"Final: common error, true/reported 1.15",0.25,0.135,0.185,0.05,0.22,0.828,0.482,0.082
+London,"Final: common error, true/reported 1.15",0.20,0.135,0.11,0.05,0.18,1,0.992,0.734
+London,"Final: common error, true/reported 1.15",none,0.135,0.05,0.05,0.115,1,1,0.996
 "Manchester, to Aug 2020",noise only,0.25,0.21,0.25,0.18,0.305,0.072,0.032,0.13
-"Manchester, to Aug 2020",noise only,0.20,0.21,0.2,0.15,0.265,0.51,0.376,0.616
-"Manchester, to Aug 2020",noise only,none,0.21,0.15,0.15,0.242625,0.834,0.726,0.884
+"Manchester, to Aug 2020",noise only,0.20,0.21,0.2,0.05,0.265,0.512,0.378,0.618
+"Manchester, to Aug 2020",noise only,none,0.21,0.095,0.05,0.242625,0.834,0.732,0.884
 "Manchester, to Aug 2020","E: index 1.48, threshold in diameter",0.25,0.21,0.25,0.18,0.305,0.07,0.032,0.126
-"Manchester, to Aug 2020","E: index 1.48, threshold in diameter",0.20,0.21,0.2,0.15,0.267625,0.504,0.372,0.61
-"Manchester, to Aug 2020","E: index 1.48, threshold in diameter",none,0.21,0.15,0.15,0.245,0.834,0.728,0.884
+"Manchester, to Aug 2020","E: index 1.48, threshold in diameter",0.20,0.21,0.2,0.05,0.267625,0.506,0.374,0.612
+"Manchester, to Aug 2020","E: index 1.48, threshold in diameter",none,0.21,0.095,0.05,0.245,0.834,0.732,0.884
 "Manchester, to Aug 2020","E: index 1.60, threshold in diameter",0.25,0.21,0.25,0.18,0.3,0.074,0.03,0.134
-"Manchester, to Aug 2020","E: index 1.60, threshold in diameter",0.20,0.21,0.2,0.15,0.265,0.51,0.372,0.622
-"Manchester, to Aug 2020","E: index 1.60, threshold in diameter",none,0.21,0.15,0.15,0.24,0.832,0.718,0.882
+"Manchester, to Aug 2020","E: index 1.60, threshold in diameter",0.20,0.21,0.2,0.05,0.265,0.51,0.372,0.622
+"Manchester, to Aug 2020","E: index 1.60, threshold in diameter",none,0.21,0.1025,0.05,0.24,0.832,0.724,0.882
 "Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in diameter",0.25,0.21,0.24,0.17,0.292625,0.126,0.052,0.19
-"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in diameter",0.20,0.21,0.185,0.15,0.25,0.622,0.468,0.724
-"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in diameter",none,0.21,0.15,0.15,0.227625,0.898,0.812,0.932
+"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in diameter",0.20,0.21,0.185,0.05,0.25,0.622,0.468,0.724
+"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in diameter",none,0.21,0.08,0.05,0.227625,0.898,0.814,0.932
 "Manchester, to Aug 2020","E: daily composition index, threshold in diameter",0.25,0.21,0.24,0.177375,0.29,0.09,0.034,0.154
-"Manchester, to Aug 2020","E: daily composition index, threshold in diameter",0.20,0.21,0.195,0.15,0.25,0.596,0.42,0.686
-"Manchester, to Aug 2020","E: daily composition index, threshold in diameter",none,0.21,0.15,0.15,0.23,0.892,0.792,0.928
-"Manchester, to Aug 2020","E: index 1.48, threshold in light",0.25,0.21,0.27,0.207375,0.32,0.024,0.004,0.03
-"Manchester, to Aug 2020","E: index 1.48, threshold in light",0.20,0.21,0.215,0.15,0.28,0.408,0.274,0.486
-"Manchester, to Aug 2020","E: index 1.48, threshold in light",none,0.21,0.15,0.15,0.245,0.834,0.728,0.884
+"Manchester, to Aug 2020","E: daily composition index, threshold in diameter",0.20,0.21,0.195,0.05,0.25,0.596,0.42,0.686
+"Manchester, to Aug 2020","E: daily composition index, threshold in diameter",none,0.21,0.0875,0.05,0.23,0.892,0.796,0.928
+"Manchester, to Aug 2020","E: index 1.48, threshold in light",0.25,0.21,0.27,0.207375,0.32,0.024,0.006,0.03
+"Manchester, to Aug 2020","E: index 1.48, threshold in light",0.20,0.21,0.215,0.05,0.28,0.408,0.274,0.486
+"Manchester, to Aug 2020","E: index 1.48, threshold in light",none,0.21,0.095,0.05,0.245,0.834,0.732,0.884
 "Manchester, to Aug 2020","E: index 1.60, threshold in light",0.25,0.21,0.245,0.175,0.3,0.102,0.042,0.15
-"Manchester, to Aug 2020","E: index 1.60, threshold in light",0.20,0.21,0.2,0.15,0.265,0.524,0.39,0.624
-"Manchester, to Aug 2020","E: index 1.60, threshold in light",none,0.21,0.15,0.15,0.24,0.832,0.718,0.882
+"Manchester, to Aug 2020","E: index 1.60, threshold in light",0.20,0.21,0.2,0.05,0.265,0.526,0.392,0.626
+"Manchester, to Aug 2020","E: index 1.60, threshold in light",none,0.21,0.1025,0.05,0.24,0.832,0.724,0.882
 "Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in light",0.25,0.21,0.24,0.167375,0.292625,0.132,0.05,0.19
-"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in light",0.20,0.21,0.185,0.15,0.25,0.624,0.47,0.732
-"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in light",none,0.21,0.15,0.15,0.227625,0.898,0.812,0.932
+"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in light",0.20,0.21,0.185,0.05,0.25,0.624,0.47,0.732
+"Manchester, to Aug 2020","E: index 1.60 + 0.07i, threshold in light",none,0.21,0.08,0.05,0.227625,0.898,0.814,0.932
 "Manchester, to Aug 2020","E: daily composition index, threshold in light",0.25,0.21,0.25,0.192375,0.297625,0.042,0.01,0.084
-"Manchester, to Aug 2020","E: daily composition index, threshold in light",0.20,0.21,0.2,0.15,0.255,0.542,0.37,0.644
-"Manchester, to Aug 2020","E: daily composition index, threshold in light",none,0.21,0.15,0.15,0.23,0.892,0.792,0.928
+"Manchester, to Aug 2020","E: daily composition index, threshold in light",0.20,0.21,0.2,0.05,0.255,0.542,0.37,0.644
+"Manchester, to Aug 2020","E: daily composition index, threshold in light",none,0.21,0.0875,0.05,0.23,0.892,0.796,0.928
 "Manchester, to Aug 2020","Combined, justified size errors",0.25,0.21,0.245,0.17,0.295,0.11,0.05,0.178
-"Manchester, to Aug 2020","Combined, justified size errors",0.20,0.21,0.19,0.15,0.255,0.588,0.448,0.692
-"Manchester, to Aug 2020","Combined, justified size errors",none,0.21,0.15,0.15,0.23,0.896,0.79,0.924
+"Manchester, to Aug 2020","Combined, justified size errors",0.20,0.21,0.19,0.05,0.255,0.588,0.45,0.692
+"Manchester, to Aug 2020","Combined, justified size errors",none,0.21,0.07,0.05,0.23,0.896,0.796,0.924
 "Manchester, to Aug 2020","Combined, wide size errors (+-10% everywhere)",0.25,0.21,0.245,0.155,0.315,0.12,0.066,0.19
-"Manchester, to Aug 2020","Combined, wide size errors (+-10% everywhere)",0.20,0.21,0.195,0.15,0.27,0.586,0.438,0.686
-"Manchester, to Aug 2020","Combined, wide size errors (+-10% everywhere)",none,0.21,0.15,0.15,0.235,0.884,0.796,0.916
+"Manchester, to Aug 2020","Combined, wide size errors (+-10% everywhere)",0.20,0.21,0.195,0.05,0.27,0.586,0.438,0.686
+"Manchester, to Aug 2020","Combined, wide size errors (+-10% everywhere)",none,0.21,0.07,0.05,0.235,0.884,0.8,0.916
 "Manchester, to Aug 2020",Final: instrument-specific size errors,0.25,0.21,0.25,0.172375,0.305,0.104,0.042,0.15
-"Manchester, to Aug 2020",Final: instrument-specific size errors,0.20,0.21,0.195,0.15,0.26,0.552,0.384,0.64
-"Manchester, to Aug 2020",Final: instrument-specific size errors,none,0.21,0.15,0.15,0.237625,0.874,0.766,0.914
-"Manchester, to Aug 2020","Final: same, 0.90-1.10 at Manchester",0.25,0.21,0.245,0.15,0.307625,0.154,0.084,0.216
-"Manchester, to Aug 2020","Final: same, 0.90-1.10 at Manchester",0.20,0.21,0.19,0.15,0.262625,0.602,0.474,0.676
-"Manchester, to Aug 2020","Final: same, 0.90-1.10 at Manchester",none,0.21,0.15,0.15,0.232625,0.89,0.776,0.926
-"Manchester, to Aug 2020",Final: every instrument at its upper end,0.25,0.21,0.23,0.15,0.285,0.198,0.096,0.296
-"Manchester, to Aug 2020",Final: every instrument at its upper end,0.20,0.21,0.18,0.15,0.247625,0.684,0.536,0.78
-"Manchester, to Aug 2020",Final: every instrument at its upper end,none,0.21,0.15,0.15,0.23,0.908,0.822,0.944
+"Manchester, to Aug 2020",Final: instrument-specific size errors,0.20,0.21,0.195,0.05,0.26,0.552,0.388,0.64
+"Manchester, to Aug 2020",Final: instrument-specific size errors,none,0.21,0.0775,0.05,0.235,0.876,0.772,0.916
+"Manchester, to Aug 2020","Final: same, 0.90-1.10 at Manchester",0.25,0.21,0.245,0.142375,0.307625,0.154,0.084,0.216
+"Manchester, to Aug 2020","Final: same, 0.90-1.10 at Manchester",0.20,0.21,0.19,0.05,0.262625,0.602,0.476,0.676
+"Manchester, to Aug 2020","Final: same, 0.90-1.10 at Manchester",none,0.21,0.075,0.05,0.232625,0.89,0.778,0.926
+"Manchester, to Aug 2020",Final: every instrument at its upper end,0.25,0.21,0.23,0.14,0.285,0.198,0.098,0.296
+"Manchester, to Aug 2020",Final: every instrument at its upper end,0.20,0.21,0.175,0.05,0.247625,0.684,0.538,0.78
+"Manchester, to Aug 2020",Final: every instrument at its upper end,none,0.21,0.055,0.05,0.23,0.908,0.828,0.944
 "Manchester, to Aug 2020","Final: common error, true/reported 1.00",0.25,0.21,0.24,0.172375,0.295,0.11,0.052,0.188
-"Manchester, to Aug 2020","Final: common error, true/reported 1.00",0.20,0.21,0.19,0.15,0.26,0.602,0.434,0.688
-"Manchester, to Aug 2020","Final: common error, true/reported 1.00",none,0.21,0.15,0.15,0.235,0.882,0.792,0.92
-"Manchester, to Aug 2020","Final: common error, true/reported 1.03",0.25,0.21,0.23,0.15,0.285,0.198,0.096,0.296
-"Manchester, to Aug 2020","Final: common error, true/reported 1.03",0.20,0.21,0.18,0.15,0.247625,0.684,0.536,0.78
-"Manchester, to Aug 2020","Final: common error, true/reported 1.03",none,0.21,0.15,0.15,0.23,0.908,0.822,0.944
-"Manchester, to Aug 2020","Final: common error, true/reported 1.05",0.25,0.21,0.225,0.15,0.275,0.28,0.15,0.358
-"Manchester, to Aug 2020","Final: common error, true/reported 1.05",0.20,0.21,0.17,0.15,0.242625,0.736,0.59,0.826
-"Manchester, to Aug 2020","Final: common error, true/reported 1.05",none,0.21,0.15,0.15,0.227625,0.92,0.842,0.952
-"Manchester, to Aug 2020","Final: common error, true/reported 1.08",0.25,0.21,0.215,0.15,0.265,0.382,0.21,0.484
-"Manchester, to Aug 2020","Final: common error, true/reported 1.08",0.20,0.21,0.155,0.15,0.235,0.804,0.656,0.872
-"Manchester, to Aug 2020","Final: common error, true/reported 1.08",none,0.21,0.15,0.15,0.225,0.94,0.874,0.96
-"Manchester, to Aug 2020","Final: common error, true/reported 1.10",0.25,0.21,0.205,0.15,0.26,0.462,0.288,0.568
-"Manchester, to Aug 2020","Final: common error, true/reported 1.10",0.20,0.21,0.15,0.15,0.232625,0.842,0.696,0.908
-"Manchester, to Aug 2020","Final: common error, true/reported 1.10",none,0.21,0.15,0.15,0.217625,0.946,0.882,0.964
-"Manchester, to Aug 2020","Final: common error, true/reported 1.15",0.25,0.21,0.19,0.15,0.245,0.644,0.446,0.758
-"Manchester, to Aug 2020","Final: common error, true/reported 1.15",0.20,0.21,0.15,0.15,0.225,0.906,0.776,0.954
-"Manchester, to Aug 2020","Final: common error, true/reported 1.15",none,0.21,0.15,0.15,0.21,0.96,0.91,0.978
-"Manchester, Sep 2020 to 23 Aug 2021",noise only,0.25,0.15,0.255,0.15,0.32,0.296,0.264,0.232
-"Manchester, Sep 2020 to 23 Aug 2021",noise only,0.20,0.15,0.21,0.15,0.32,0.476,0.422,0.352
-"Manchester, Sep 2020 to 23 Aug 2021",noise only,none,0.15,0.15,0.15,0.32,0.636,0.584,0.526
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in diameter",0.25,0.15,0.255,0.15,0.32,0.292,0.262,0.23
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in diameter",0.20,0.15,0.21,0.15,0.32,0.474,0.422,0.348
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in diameter",none,0.15,0.15,0.15,0.32,0.632,0.58,0.526
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in diameter",0.25,0.15,0.25,0.15,0.32,0.302,0.262,0.23
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in diameter",0.20,0.15,0.2075,0.15,0.32,0.478,0.424,0.352
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in diameter",none,0.15,0.15,0.15,0.32,0.636,0.582,0.518
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.25,0.15,0.245,0.15,0.32,0.336,0.288,0.248
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.20,0.15,0.195,0.15,0.32,0.53,0.452,0.388
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",none,0.15,0.15,0.15,0.315,0.718,0.658,0.574
-"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in diameter",0.25,0.15,0.25,0.15,0.32,0.296,0.258,0.218
-"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in diameter",0.20,0.15,0.205,0.15,0.32,0.49,0.426,0.348
-"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in diameter",none,0.15,0.15,0.15,0.32,0.682,0.624,0.548
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in light",0.25,0.15,0.27,0.15,0.32,0.236,0.212,0.192
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in light",0.20,0.15,0.22,0.15,0.32,0.442,0.378,0.324
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in light",none,0.15,0.15,0.15,0.32,0.632,0.58,0.526
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in light",0.25,0.15,0.25,0.15,0.32,0.304,0.264,0.232
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in light",0.20,0.15,0.21,0.15,0.32,0.478,0.422,0.348
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in light",none,0.15,0.15,0.15,0.32,0.636,0.582,0.518
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.25,0.15,0.245,0.15,0.32,0.332,0.282,0.24
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.20,0.15,0.195,0.15,0.32,0.526,0.446,0.384
-"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in light",none,0.15,0.15,0.15,0.315,0.718,0.658,0.574
-"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in light",0.25,0.15,0.255,0.15,0.32,0.26,0.236,0.202
-"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in light",0.20,0.15,0.21,0.15,0.32,0.476,0.418,0.342
-"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in light",none,0.15,0.15,0.15,0.32,0.682,0.624,0.548
-"Manchester, Sep 2020 to 23 Aug 2021","Combined, justified size errors",0.25,0.15,0.245,0.15,0.32,0.312,0.272,0.236
-"Manchester, Sep 2020 to 23 Aug 2021","Combined, justified size errors",0.20,0.15,0.2,0.15,0.32,0.512,0.462,0.386
-"Manchester, Sep 2020 to 23 Aug 2021","Combined, justified size errors",none,0.15,0.15,0.15,0.32,0.696,0.648,0.58
-"Manchester, Sep 2020 to 23 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.25,0.15,0.25,0.15,0.32,0.306,0.272,0.232
-"Manchester, Sep 2020 to 23 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.20,0.15,0.195,0.15,0.32,0.53,0.456,0.388
-"Manchester, Sep 2020 to 23 Aug 2021","Combined, wide size errors (+-10% everywhere)",none,0.15,0.15,0.15,0.32,0.698,0.646,0.596
-"Manchester, Sep 2020 to 23 Aug 2021",Final: instrument-specific size errors,0.25,0.15,0.255,0.15,0.32,0.304,0.266,0.234
-"Manchester, Sep 2020 to 23 Aug 2021",Final: instrument-specific size errors,0.20,0.15,0.205,0.15,0.32,0.494,0.444,0.374
-"Manchester, Sep 2020 to 23 Aug 2021",Final: instrument-specific size errors,none,0.15,0.15,0.15,0.32,0.672,0.624,0.56
-"Manchester, Sep 2020 to 23 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.25,0.15,0.245,0.15,0.32,0.33,0.296,0.244
-"Manchester, Sep 2020 to 23 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.20,0.15,0.1975,0.15,0.32,0.518,0.454,0.39
-"Manchester, Sep 2020 to 23 Aug 2021","Final: same, 0.90-1.10 at Manchester",none,0.15,0.15,0.15,0.32,0.702,0.64,0.564
-"Manchester, Sep 2020 to 23 Aug 2021",Final: every instrument at its upper end,0.25,0.15,0.24,0.15,0.32,0.362,0.312,0.262
-"Manchester, Sep 2020 to 23 Aug 2021",Final: every instrument at its upper end,0.20,0.15,0.185,0.15,0.32,0.552,0.496,0.422
-"Manchester, Sep 2020 to 23 Aug 2021",Final: every instrument at its upper end,none,0.15,0.15,0.15,0.317625,0.728,0.676,0.608
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.00",0.25,0.15,0.25,0.15,0.32,0.322,0.276,0.242
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.00",0.20,0.15,0.195,0.15,0.32,0.514,0.452,0.392
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.00",none,0.15,0.15,0.15,0.32,0.706,0.644,0.574
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.03",0.25,0.15,0.24,0.15,0.32,0.362,0.312,0.262
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.03",0.20,0.15,0.185,0.15,0.32,0.552,0.496,0.422
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.03",none,0.15,0.15,0.15,0.317625,0.728,0.676,0.608
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.05",0.25,0.15,0.23,0.15,0.32,0.386,0.344,0.276
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.05",0.20,0.15,0.18,0.15,0.32,0.578,0.512,0.442
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.05",none,0.15,0.15,0.15,0.312625,0.756,0.684,0.626
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.08",0.25,0.15,0.22,0.15,0.32,0.438,0.37,0.312
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.08",0.20,0.15,0.1675,0.15,0.312625,0.626,0.546,0.464
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.08",none,0.15,0.15,0.15,0.302625,0.786,0.724,0.654
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.10",0.25,0.15,0.215,0.15,0.32,0.466,0.394,0.336
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.10",0.20,0.15,0.16,0.15,0.307625,0.648,0.568,0.49
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.10",none,0.15,0.15,0.15,0.287625,0.8,0.746,0.67
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.15",0.25,0.15,0.195,0.15,0.315,0.528,0.466,0.398
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.15",0.20,0.15,0.15,0.15,0.295,0.724,0.634,0.54
-"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.15",none,0.15,0.15,0.15,0.27,0.858,0.788,0.712
-"Manchester, from 24 Aug 2021",noise only,0.25,0.16,0.25,0.15,0.315,0.138,0.072,0.04
-"Manchester, from 24 Aug 2021",noise only,0.20,0.16,0.2,0.15,0.277625,0.524,0.374,0.248
-"Manchester, from 24 Aug 2021",noise only,none,0.16,0.15,0.15,0.247625,0.892,0.816,0.704
-"Manchester, from 24 Aug 2021","E: index 1.48, threshold in diameter",0.25,0.16,0.25,0.15,0.317625,0.136,0.074,0.044
-"Manchester, from 24 Aug 2021","E: index 1.48, threshold in diameter",0.20,0.16,0.2,0.15,0.277625,0.514,0.372,0.26
-"Manchester, from 24 Aug 2021","E: index 1.48, threshold in diameter",none,0.16,0.15,0.15,0.247625,0.892,0.816,0.712
+"Manchester, to Aug 2020","Final: common error, true/reported 1.00",0.20,0.21,0.19,0.05,0.26,0.602,0.434,0.688
+"Manchester, to Aug 2020","Final: common error, true/reported 1.00",none,0.21,0.07,0.05,0.235,0.882,0.794,0.92
+"Manchester, to Aug 2020","Final: common error, true/reported 1.03",0.25,0.21,0.23,0.14,0.285,0.198,0.098,0.296
+"Manchester, to Aug 2020","Final: common error, true/reported 1.03",0.20,0.21,0.175,0.05,0.247625,0.684,0.538,0.78
+"Manchester, to Aug 2020","Final: common error, true/reported 1.03",none,0.21,0.055,0.05,0.23,0.908,0.828,0.944
+"Manchester, to Aug 2020","Final: common error, true/reported 1.05",0.25,0.21,0.225,0.125,0.275,0.28,0.15,0.358
+"Manchester, to Aug 2020","Final: common error, true/reported 1.05",0.20,0.21,0.17,0.05,0.242625,0.736,0.592,0.826
+"Manchester, to Aug 2020","Final: common error, true/reported 1.05",none,0.21,0.05,0.05,0.227625,0.92,0.846,0.952
+"Manchester, to Aug 2020","Final: common error, true/reported 1.08",0.25,0.21,0.215,0.065,0.265,0.382,0.21,0.484
+"Manchester, to Aug 2020","Final: common error, true/reported 1.08",0.20,0.21,0.155,0.05,0.235,0.804,0.658,0.872
+"Manchester, to Aug 2020","Final: common error, true/reported 1.08",none,0.21,0.05,0.05,0.225,0.94,0.874,0.96
+"Manchester, to Aug 2020","Final: common error, true/reported 1.10",0.25,0.21,0.205,0.05,0.26,0.462,0.288,0.568
+"Manchester, to Aug 2020","Final: common error, true/reported 1.10",0.20,0.21,0.145,0.05,0.232625,0.842,0.696,0.908
+"Manchester, to Aug 2020","Final: common error, true/reported 1.10",none,0.21,0.05,0.05,0.217625,0.946,0.884,0.964
+"Manchester, to Aug 2020","Final: common error, true/reported 1.15",0.25,0.21,0.19,0.05,0.245,0.644,0.446,0.758
+"Manchester, to Aug 2020","Final: common error, true/reported 1.15",0.20,0.21,0.115,0.05,0.225,0.906,0.776,0.954
+"Manchester, to Aug 2020","Final: common error, true/reported 1.15",none,0.21,0.05,0.05,0.21,0.96,0.912,0.978
+"Manchester, Sep 2020 to 23 Aug 2021",noise only,0.25,0.075,0.255,0.05,0.32,0.296,0.264,0.174
+"Manchester, Sep 2020 to 23 Aug 2021",noise only,0.20,0.075,0.21,0.05,0.32,0.476,0.424,0.256
+"Manchester, Sep 2020 to 23 Aug 2021",noise only,none,0.075,0.135,0.05,0.32,0.638,0.588,0.408
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in diameter",0.25,0.075,0.255,0.05,0.32,0.294,0.264,0.176
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in diameter",0.20,0.075,0.21,0.05,0.32,0.474,0.424,0.258
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in diameter",none,0.075,0.135,0.05,0.32,0.634,0.586,0.406
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in diameter",0.25,0.075,0.25,0.05,0.32,0.304,0.264,0.174
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in diameter",0.20,0.075,0.2075,0.05,0.32,0.478,0.426,0.254
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in diameter",none,0.075,0.14,0.05,0.32,0.638,0.586,0.402
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.25,0.075,0.245,0.05,0.32,0.336,0.288,0.18
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.20,0.075,0.195,0.05,0.32,0.53,0.454,0.278
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",none,0.075,0.1,0.05,0.315,0.718,0.662,0.458
+"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in diameter",0.25,0.075,0.25,0.05,0.32,0.298,0.262,0.15
+"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in diameter",0.20,0.075,0.205,0.05,0.32,0.49,0.426,0.24
+"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in diameter",none,0.075,0.12,0.05,0.32,0.682,0.624,0.418
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in light",0.25,0.075,0.27,0.05,0.32,0.242,0.222,0.146
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in light",0.20,0.075,0.22,0.05,0.32,0.444,0.38,0.23
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.48, threshold in light",none,0.075,0.135,0.05,0.32,0.634,0.586,0.406
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in light",0.25,0.075,0.25,0.05,0.32,0.306,0.266,0.17
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in light",0.20,0.075,0.21,0.05,0.32,0.478,0.424,0.254
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60, threshold in light",none,0.075,0.14,0.05,0.32,0.638,0.586,0.402
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.25,0.075,0.245,0.05,0.32,0.332,0.282,0.172
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.20,0.075,0.195,0.05,0.32,0.528,0.45,0.272
+"Manchester, Sep 2020 to 23 Aug 2021","E: index 1.60 + 0.07i, threshold in light",none,0.075,0.1,0.05,0.315,0.718,0.662,0.458
+"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in light",0.25,0.075,0.255,0.05,0.32,0.26,0.236,0.138
+"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in light",0.20,0.075,0.21,0.05,0.32,0.476,0.418,0.23
+"Manchester, Sep 2020 to 23 Aug 2021","E: daily composition index, threshold in light",none,0.075,0.12,0.05,0.32,0.682,0.624,0.418
+"Manchester, Sep 2020 to 23 Aug 2021","Combined, justified size errors",0.25,0.075,0.245,0.05,0.32,0.314,0.276,0.18
+"Manchester, Sep 2020 to 23 Aug 2021","Combined, justified size errors",0.20,0.075,0.2,0.05,0.32,0.512,0.462,0.278
+"Manchester, Sep 2020 to 23 Aug 2021","Combined, justified size errors",none,0.075,0.0975,0.05,0.32,0.696,0.65,0.454
+"Manchester, Sep 2020 to 23 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.25,0.075,0.25,0.05,0.32,0.31,0.278,0.174
+"Manchester, Sep 2020 to 23 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.20,0.075,0.195,0.05,0.32,0.53,0.458,0.276
+"Manchester, Sep 2020 to 23 Aug 2021","Combined, wide size errors (+-10% everywhere)",none,0.075,0.09,0.05,0.32,0.7,0.65,0.476
+"Manchester, Sep 2020 to 23 Aug 2021",Final: instrument-specific size errors,0.25,0.075,0.255,0.05,0.32,0.306,0.268,0.174
+"Manchester, Sep 2020 to 23 Aug 2021",Final: instrument-specific size errors,0.20,0.075,0.205,0.05,0.32,0.494,0.446,0.266
+"Manchester, Sep 2020 to 23 Aug 2021",Final: instrument-specific size errors,none,0.075,0.1025,0.05,0.32,0.674,0.63,0.452
+"Manchester, Sep 2020 to 23 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.25,0.075,0.245,0.05,0.32,0.33,0.296,0.176
+"Manchester, Sep 2020 to 23 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.20,0.075,0.195,0.05,0.32,0.52,0.456,0.286
+"Manchester, Sep 2020 to 23 Aug 2021","Final: same, 0.90-1.10 at Manchester",none,0.075,0.095,0.05,0.32,0.704,0.646,0.468
+"Manchester, Sep 2020 to 23 Aug 2021",Final: every instrument at its upper end,0.25,0.075,0.24,0.05,0.32,0.364,0.316,0.194
+"Manchester, Sep 2020 to 23 Aug 2021",Final: every instrument at its upper end,0.20,0.075,0.185,0.05,0.32,0.552,0.496,0.308
+"Manchester, Sep 2020 to 23 Aug 2021",Final: every instrument at its upper end,none,0.075,0.0775,0.05,0.317625,0.728,0.676,0.5
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.00",0.25,0.075,0.25,0.05,0.32,0.326,0.28,0.176
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.00",0.20,0.075,0.195,0.05,0.32,0.514,0.458,0.288
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.00",none,0.075,0.095,0.05,0.32,0.708,0.652,0.466
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.03",0.25,0.075,0.24,0.05,0.32,0.364,0.316,0.194
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.03",0.20,0.075,0.185,0.05,0.32,0.552,0.496,0.308
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.03",none,0.075,0.0775,0.05,0.317625,0.728,0.676,0.5
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.05",0.25,0.075,0.23,0.05,0.32,0.388,0.348,0.202
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.05",0.20,0.075,0.18,0.05,0.32,0.578,0.512,0.324
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.05",none,0.075,0.07,0.05,0.312625,0.76,0.688,0.514
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.08",0.25,0.075,0.22,0.05,0.32,0.438,0.37,0.22
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.08",0.20,0.075,0.165,0.05,0.312625,0.628,0.548,0.346
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.08",none,0.075,0.06,0.05,0.302625,0.786,0.724,0.544
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.10",0.25,0.075,0.21,0.05,0.32,0.47,0.4,0.236
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.10",0.20,0.075,0.16,0.05,0.307625,0.648,0.568,0.35
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.10",none,0.075,0.055,0.05,0.287625,0.8,0.746,0.558
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.15",0.25,0.075,0.19,0.05,0.315,0.53,0.47,0.278
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.15",0.20,0.075,0.13,0.05,0.295,0.724,0.634,0.4
+"Manchester, Sep 2020 to 23 Aug 2021","Final: common error, true/reported 1.15",none,0.075,0.05,0.05,0.27,0.858,0.79,0.596
+"Manchester, from 24 Aug 2021",noise only,0.25,0.16,0.25,0.13975,0.315,0.138,0.074,0.042
+"Manchester, from 24 Aug 2021",noise only,0.20,0.16,0.2,0.05,0.277625,0.526,0.38,0.26
+"Manchester, from 24 Aug 2021",noise only,none,0.16,0.11,0.05,0.247625,0.894,0.824,0.716
+"Manchester, from 24 Aug 2021","E: index 1.48, threshold in diameter",0.25,0.16,0.25,0.137125,0.317625,0.136,0.074,0.046
+"Manchester, from 24 Aug 2021","E: index 1.48, threshold in diameter",0.20,0.16,0.2,0.05,0.277625,0.52,0.382,0.272
+"Manchester, from 24 Aug 2021","E: index 1.48, threshold in diameter",none,0.16,0.1025,0.05,0.247625,0.896,0.826,0.726
 "Manchester, from 24 Aug 2021","E: index 1.60, threshold in diameter",0.25,0.16,0.245,0.15,0.31,0.142,0.072,0.036
-"Manchester, from 24 Aug 2021","E: index 1.60, threshold in diameter",0.20,0.16,0.2,0.15,0.27,0.528,0.368,0.24
-"Manchester, from 24 Aug 2021","E: index 1.60, threshold in diameter",none,0.16,0.15,0.15,0.24,0.89,0.806,0.692
-"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.25,0.16,0.24,0.15,0.3,0.196,0.088,0.044
-"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.20,0.16,0.185,0.15,0.255,0.67,0.466,0.32
-"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",none,0.16,0.15,0.15,0.207625,0.97,0.92,0.828
+"Manchester, from 24 Aug 2021","E: index 1.60, threshold in diameter",0.20,0.16,0.2,0.05,0.27,0.532,0.378,0.25
+"Manchester, from 24 Aug 2021","E: index 1.60, threshold in diameter",none,0.16,0.12,0.05,0.24,0.892,0.814,0.706
+"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.25,0.16,0.24,0.147375,0.3,0.196,0.088,0.044
+"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",0.20,0.16,0.185,0.05,0.255,0.67,0.472,0.326
+"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in diameter",none,0.16,0.075,0.05,0.205,0.972,0.924,0.834
 "Manchester, from 24 Aug 2021","E: daily composition index, threshold in diameter",0.25,0.16,0.24,0.16,0.302625,0.16,0.072,0.028
-"Manchester, from 24 Aug 2021","E: daily composition index, threshold in diameter",0.20,0.16,0.195,0.15,0.26,0.59,0.41,0.26
-"Manchester, from 24 Aug 2021","E: daily composition index, threshold in diameter",none,0.16,0.15,0.15,0.22,0.944,0.88,0.758
-"Manchester, from 24 Aug 2021","E: index 1.48, threshold in light",0.25,0.16,0.27,0.17475,0.32,0.066,0.034,0.016
-"Manchester, from 24 Aug 2021","E: index 1.48, threshold in light",0.20,0.16,0.215,0.15,0.29,0.408,0.28,0.176
-"Manchester, from 24 Aug 2021","E: index 1.48, threshold in light",none,0.16,0.15,0.15,0.247625,0.892,0.816,0.712
+"Manchester, from 24 Aug 2021","E: daily composition index, threshold in diameter",0.20,0.16,0.195,0.05,0.26,0.59,0.412,0.264
+"Manchester, from 24 Aug 2021","E: daily composition index, threshold in diameter",none,0.16,0.11,0.05,0.22,0.948,0.886,0.768
+"Manchester, from 24 Aug 2021","E: index 1.48, threshold in light",0.25,0.16,0.27,0.17,0.32,0.068,0.036,0.018
+"Manchester, from 24 Aug 2021","E: index 1.48, threshold in light",0.20,0.16,0.215,0.05,0.29,0.412,0.286,0.182
+"Manchester, from 24 Aug 2021","E: index 1.48, threshold in light",none,0.16,0.1025,0.05,0.247625,0.896,0.826,0.726
 "Manchester, from 24 Aug 2021","E: index 1.60, threshold in light",0.25,0.16,0.245,0.15,0.31,0.148,0.074,0.036
-"Manchester, from 24 Aug 2021","E: index 1.60, threshold in light",0.20,0.16,0.2,0.15,0.27,0.534,0.382,0.244
-"Manchester, from 24 Aug 2021","E: index 1.60, threshold in light",none,0.16,0.15,0.15,0.24,0.89,0.806,0.692
-"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.25,0.16,0.24,0.15,0.3,0.184,0.08,0.042
-"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.20,0.16,0.185,0.15,0.255,0.67,0.466,0.32
-"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in light",none,0.16,0.15,0.15,0.207625,0.97,0.92,0.828
+"Manchester, from 24 Aug 2021","E: index 1.60, threshold in light",0.20,0.16,0.2,0.05,0.27,0.538,0.388,0.25
+"Manchester, from 24 Aug 2021","E: index 1.60, threshold in light",none,0.16,0.12,0.05,0.24,0.892,0.814,0.706
+"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.25,0.16,0.24,0.147375,0.3,0.184,0.08,0.042
+"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in light",0.20,0.16,0.185,0.05,0.255,0.67,0.472,0.326
+"Manchester, from 24 Aug 2021","E: index 1.60 + 0.07i, threshold in light",none,0.16,0.075,0.05,0.205,0.972,0.924,0.834
 "Manchester, from 24 Aug 2021","E: daily composition index, threshold in light",0.25,0.16,0.25,0.175,0.31,0.104,0.042,0.016
-"Manchester, from 24 Aug 2021","E: daily composition index, threshold in light",0.20,0.16,0.2,0.15,0.265,0.516,0.344,0.204
-"Manchester, from 24 Aug 2021","E: daily composition index, threshold in light",none,0.16,0.15,0.15,0.22,0.944,0.88,0.758
-"Manchester, from 24 Aug 2021","Combined, justified size errors",0.25,0.16,0.245,0.15,0.315,0.186,0.09,0.036
-"Manchester, from 24 Aug 2021","Combined, justified size errors",0.20,0.16,0.19,0.15,0.267625,0.616,0.45,0.32
-"Manchester, from 24 Aug 2021","Combined, justified size errors",none,0.16,0.15,0.15,0.22,0.958,0.894,0.818
-"Manchester, from 24 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.25,0.16,0.245,0.15,0.32,0.2,0.106,0.046
-"Manchester, from 24 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.20,0.16,0.185,0.15,0.28,0.618,0.484,0.346
-"Manchester, from 24 Aug 2021","Combined, wide size errors (+-10% everywhere)",none,0.16,0.15,0.15,0.23,0.932,0.878,0.81
-"Manchester, from 24 Aug 2021",Final: instrument-specific size errors,0.25,0.16,0.25,0.15,0.315,0.154,0.076,0.04
-"Manchester, from 24 Aug 2021",Final: instrument-specific size errors,0.20,0.16,0.195,0.15,0.275,0.566,0.424,0.288
-"Manchester, from 24 Aug 2021",Final: instrument-specific size errors,none,0.16,0.15,0.15,0.222625,0.936,0.878,0.768
-"Manchester, from 24 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.25,0.16,0.24,0.15,0.32,0.21,0.108,0.068
-"Manchester, from 24 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.20,0.16,0.185,0.15,0.28,0.618,0.48,0.36
-"Manchester, from 24 Aug 2021","Final: same, 0.90-1.10 at Manchester",none,0.16,0.15,0.15,0.225,0.938,0.89,0.804
-"Manchester, from 24 Aug 2021",Final: every instrument at its upper end,0.25,0.16,0.23,0.15,0.295,0.24,0.144,0.062
-"Manchester, from 24 Aug 2021",Final: every instrument at its upper end,0.20,0.16,0.175,0.15,0.245,0.746,0.566,0.4
-"Manchester, from 24 Aug 2021",Final: every instrument at its upper end,none,0.16,0.15,0.15,0.202625,0.974,0.942,0.88
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.00",0.25,0.16,0.245,0.15,0.305,0.178,0.088,0.044
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.00",0.20,0.16,0.19,0.15,0.26,0.624,0.454,0.318
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.00",none,0.16,0.15,0.15,0.217625,0.964,0.916,0.818
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.03",0.25,0.16,0.23,0.15,0.295,0.24,0.144,0.062
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.03",0.20,0.16,0.175,0.15,0.245,0.746,0.566,0.4
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.03",none,0.16,0.15,0.15,0.202625,0.974,0.942,0.88
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.05",0.25,0.16,0.2225,0.15,0.285,0.32,0.172,0.086
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.05",0.20,0.16,0.165,0.15,0.237625,0.818,0.63,0.474
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.05",none,0.16,0.15,0.15,0.185,0.984,0.968,0.914
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.08",0.25,0.16,0.21,0.15,0.27,0.412,0.24,0.144
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.08",0.20,0.16,0.15,0.15,0.222625,0.904,0.768,0.596
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.08",none,0.16,0.15,0.15,0.175,0.992,0.982,0.95
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.10",0.25,0.16,0.205,0.15,0.262625,0.484,0.308,0.194
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.10",0.20,0.16,0.15,0.15,0.215,0.944,0.84,0.656
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.10",none,0.16,0.15,0.15,0.165,0.996,0.988,0.962
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.15",0.25,0.16,0.185,0.15,0.245,0.708,0.484,0.324
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.15",0.20,0.16,0.15,0.15,0.19,0.984,0.942,0.838
-"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.15",none,0.16,0.15,0.15,0.155,0.998,0.994,0.978
-Rubidoux,noise only,0.25,0.175,0.25,0.15,0.32,0.156,0.072,0.06
-Rubidoux,noise only,0.20,0.175,0.205,0.15,0.295,0.496,0.378,0.336
-Rubidoux,noise only,none,0.175,0.15,0.15,0.26,0.76,0.686,0.658
-Rubidoux,"E: index 1.48, threshold in diameter",0.25,0.175,0.255,0.15,0.32,0.148,0.064,0.056
-Rubidoux,"E: index 1.48, threshold in diameter",0.20,0.175,0.205,0.15,0.3,0.484,0.35,0.318
-Rubidoux,"E: index 1.48, threshold in diameter",none,0.175,0.15,0.15,0.265,0.748,0.662,0.644
-Rubidoux,"E: index 1.60, threshold in diameter",0.25,0.175,0.25,0.15,0.32,0.162,0.086,0.072
-Rubidoux,"E: index 1.60, threshold in diameter",0.20,0.175,0.2,0.15,0.29,0.516,0.406,0.378
-Rubidoux,"E: index 1.60, threshold in diameter",none,0.175,0.15,0.15,0.25,0.782,0.702,0.666
-Rubidoux,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.175,0.235,0.15,0.31,0.244,0.14,0.124
-Rubidoux,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.175,0.175,0.15,0.27,0.606,0.524,0.508
-Rubidoux,"E: index 1.60 + 0.07i, threshold in diameter",none,0.175,0.15,0.15,0.215,0.942,0.864,0.83
-Rubidoux,"E: daily composition index, threshold in diameter",0.25,0.175,0.26,0.15475,0.32,0.096,0.038,0.036
-Rubidoux,"E: daily composition index, threshold in diameter",0.20,0.175,0.2125,0.15,0.305,0.438,0.284,0.244
-Rubidoux,"E: daily composition index, threshold in diameter",none,0.175,0.15,0.15,0.265,0.714,0.638,0.616
-Rubidoux,"E: index 1.48, threshold in light",0.25,0.175,0.27,0.177375,0.32,0.066,0.034,0.026
-Rubidoux,"E: index 1.48, threshold in light",0.20,0.175,0.22,0.15,0.31,0.392,0.26,0.234
-Rubidoux,"E: index 1.48, threshold in light",none,0.175,0.15,0.15,0.265,0.748,0.662,0.644
-Rubidoux,"E: index 1.60, threshold in light",0.25,0.175,0.245,0.15,0.32,0.174,0.1,0.084
-Rubidoux,"E: index 1.60, threshold in light",0.20,0.175,0.1975,0.15,0.29,0.524,0.418,0.388
-Rubidoux,"E: index 1.60, threshold in light",none,0.175,0.15,0.15,0.25,0.782,0.702,0.666
-Rubidoux,"E: index 1.60 + 0.07i, threshold in light",0.25,0.175,0.235,0.15,0.31,0.242,0.138,0.118
-Rubidoux,"E: index 1.60 + 0.07i, threshold in light",0.20,0.175,0.175,0.15,0.27,0.612,0.526,0.512
-Rubidoux,"E: index 1.60 + 0.07i, threshold in light",none,0.175,0.15,0.15,0.215,0.942,0.864,0.83
-Rubidoux,"E: daily composition index, threshold in light",0.25,0.175,0.27,0.182375,0.32,0.056,0.026,0.024
-Rubidoux,"E: daily composition index, threshold in light",0.20,0.175,0.22,0.15,0.31,0.384,0.236,0.214
-Rubidoux,"E: daily composition index, threshold in light",none,0.175,0.15,0.15,0.265,0.714,0.638,0.616
-Rubidoux,"Combined, justified size errors",0.25,0.175,0.265,0.15,0.32,0.11,0.068,0.06
-Rubidoux,"Combined, justified size errors",0.20,0.175,0.215,0.15,0.312625,0.42,0.304,0.284
-Rubidoux,"Combined, justified size errors",none,0.175,0.15,0.15,0.267625,0.77,0.692,0.674
-Rubidoux,"Combined, wide size errors (+-10% everywhere)",0.25,0.175,0.25,0.15,0.32,0.222,0.126,0.114
-Rubidoux,"Combined, wide size errors (+-10% everywhere)",0.20,0.175,0.195,0.15,0.295,0.53,0.446,0.418
-Rubidoux,"Combined, wide size errors (+-10% everywhere)",none,0.175,0.15,0.15,0.25,0.878,0.794,0.774
-Rubidoux,Final: instrument-specific size errors,0.25,0.175,0.255,0.15,0.32,0.134,0.082,0.066
-Rubidoux,Final: instrument-specific size errors,0.20,0.175,0.2,0.15,0.3,0.504,0.414,0.388
-Rubidoux,Final: instrument-specific size errors,none,0.175,0.15,0.15,0.255,0.828,0.724,0.702
-Rubidoux,"Final: same, 0.90-1.10 at Manchester",0.25,0.175,0.255,0.15,0.32,0.134,0.082,0.066
-Rubidoux,"Final: same, 0.90-1.10 at Manchester",0.20,0.175,0.2,0.15,0.3,0.504,0.414,0.388
-Rubidoux,"Final: same, 0.90-1.10 at Manchester",none,0.175,0.15,0.15,0.255,0.828,0.724,0.702
-Rubidoux,Final: every instrument at its upper end,0.25,0.175,0.23,0.15,0.31,0.306,0.188,0.168
-Rubidoux,Final: every instrument at its upper end,0.20,0.175,0.165,0.15,0.27,0.634,0.544,0.532
-Rubidoux,Final: every instrument at its upper end,none,0.175,0.15,0.15,0.22,0.948,0.866,0.85
-Rubidoux,"Final: common error, true/reported 1.00",0.25,0.175,0.24,0.15,0.317625,0.204,0.112,0.1
-Rubidoux,"Final: common error, true/reported 1.00",0.20,0.175,0.185,0.15,0.285,0.554,0.486,0.464
-Rubidoux,"Final: common error, true/reported 1.00",none,0.175,0.15,0.15,0.235,0.88,0.81,0.784
-Rubidoux,"Final: common error, true/reported 1.03",0.25,0.175,0.23,0.15,0.31,0.306,0.188,0.168
-Rubidoux,"Final: common error, true/reported 1.03",0.20,0.175,0.165,0.15,0.27,0.634,0.544,0.532
-Rubidoux,"Final: common error, true/reported 1.03",none,0.175,0.15,0.15,0.22,0.948,0.866,0.85
-Rubidoux,"Final: common error, true/reported 1.05",0.25,0.175,0.22,0.15,0.3,0.386,0.24,0.216
-Rubidoux,"Final: common error, true/reported 1.05",0.20,0.175,0.155,0.15,0.265,0.714,0.586,0.556
-Rubidoux,"Final: common error, true/reported 1.05",none,0.175,0.15,0.15,0.21,0.962,0.918,0.892
-Rubidoux,"Final: common error, true/reported 1.08",0.25,0.175,0.205,0.15,0.29,0.494,0.366,0.334
-Rubidoux,"Final: common error, true/reported 1.08",0.20,0.175,0.15,0.15,0.25,0.808,0.686,0.658
-Rubidoux,"Final: common error, true/reported 1.08",none,0.175,0.15,0.15,0.192625,0.988,0.958,0.944
-Rubidoux,"Final: common error, true/reported 1.10",0.25,0.175,0.195,0.15,0.285,0.526,0.446,0.422
-Rubidoux,"Final: common error, true/reported 1.10",0.20,0.175,0.15,0.15,0.235,0.858,0.766,0.736
-Rubidoux,"Final: common error, true/reported 1.10",none,0.175,0.15,0.15,0.182625,0.996,0.974,0.968
-Rubidoux,"Final: common error, true/reported 1.15",0.25,0.175,0.1625,0.15,0.265,0.67,0.55,0.538
-Rubidoux,"Final: common error, true/reported 1.15",0.20,0.175,0.15,0.15,0.205,0.966,0.902,0.882
-Rubidoux,"Final: common error, true/reported 1.15",none,0.175,0.15,0.15,0.167625,1,0.996,0.988
-Look Rock,noise only,0.25,0.165,0.245,0.15,0.32,0.19,0.108,0.076
-Look Rock,noise only,0.20,0.165,0.2,0.15,0.32,0.534,0.348,0.272
-Look Rock,noise only,none,0.165,0.15,0.15,0.297625,0.822,0.702,0.596
-Look Rock,"E: index 1.48, threshold in diameter",0.25,0.165,0.245,0.15,0.32,0.186,0.108,0.076
-Look Rock,"E: index 1.48, threshold in diameter",0.20,0.165,0.2,0.15,0.32,0.53,0.342,0.264
-Look Rock,"E: index 1.48, threshold in diameter",none,0.165,0.15,0.15,0.297625,0.82,0.698,0.594
-Look Rock,"E: index 1.60, threshold in diameter",0.25,0.165,0.245,0.15,0.32,0.19,0.11,0.074
-Look Rock,"E: index 1.60, threshold in diameter",0.20,0.165,0.2,0.15,0.32,0.538,0.342,0.27
-Look Rock,"E: index 1.60, threshold in diameter",none,0.165,0.15,0.15,0.297625,0.822,0.698,0.594
-Look Rock,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.165,0.235,0.15,0.32,0.228,0.126,0.086
-Look Rock,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.165,0.19,0.15,0.305,0.612,0.418,0.316
-Look Rock,"E: index 1.60 + 0.07i, threshold in diameter",none,0.165,0.15,0.15,0.245,0.918,0.816,0.704
-Look Rock,"E: daily composition index, threshold in diameter",0.25,0.165,0.245,0.15,0.32,0.166,0.088,0.068
-Look Rock,"E: daily composition index, threshold in diameter",0.20,0.165,0.2,0.15,0.32,0.516,0.326,0.248
-Look Rock,"E: daily composition index, threshold in diameter",none,0.165,0.15,0.15,0.29525,0.82,0.69,0.588
-Look Rock,"E: index 1.48, threshold in light",0.25,0.165,0.265,0.15,0.32,0.122,0.076,0.06
-Look Rock,"E: index 1.48, threshold in light",0.20,0.165,0.21,0.15,0.32,0.438,0.276,0.202
-Look Rock,"E: index 1.48, threshold in light",none,0.165,0.15,0.15,0.297625,0.82,0.698,0.594
-Look Rock,"E: index 1.60, threshold in light",0.25,0.165,0.24,0.15,0.32,0.22,0.126,0.086
-Look Rock,"E: index 1.60, threshold in light",0.20,0.165,0.195,0.15,0.32,0.558,0.374,0.288
-Look Rock,"E: index 1.60, threshold in light",none,0.165,0.15,0.15,0.297625,0.822,0.698,0.594
-Look Rock,"E: index 1.60 + 0.07i, threshold in light",0.25,0.165,0.235,0.15,0.32,0.23,0.13,0.086
-Look Rock,"E: index 1.60 + 0.07i, threshold in light",0.20,0.165,0.19,0.15,0.302625,0.628,0.432,0.332
-Look Rock,"E: index 1.60 + 0.07i, threshold in light",none,0.165,0.15,0.15,0.245,0.918,0.816,0.704
-Look Rock,"E: daily composition index, threshold in light",0.25,0.165,0.255,0.15,0.32,0.128,0.08,0.062
-Look Rock,"E: daily composition index, threshold in light",0.20,0.165,0.205,0.15,0.32,0.46,0.282,0.2
-Look Rock,"E: daily composition index, threshold in light",none,0.165,0.15,0.15,0.29525,0.82,0.69,0.588
-Look Rock,"Combined, justified size errors",0.25,0.165,0.255,0.15,0.32,0.144,0.092,0.052
-Look Rock,"Combined, justified size errors",0.20,0.165,0.21,0.15,0.32,0.446,0.272,0.212
-Look Rock,"Combined, justified size errors",none,0.165,0.15,0.15,0.305,0.806,0.694,0.592
-Look Rock,"Combined, wide size errors (+-10% everywhere)",0.25,0.165,0.24,0.15,0.32,0.234,0.126,0.09
-Look Rock,"Combined, wide size errors (+-10% everywhere)",0.20,0.165,0.195,0.15,0.315,0.576,0.404,0.316
-Look Rock,"Combined, wide size errors (+-10% everywhere)",none,0.165,0.15,0.15,0.287625,0.888,0.79,0.666
-Look Rock,Final: instrument-specific size errors,0.25,0.165,0.2475,0.15,0.32,0.184,0.106,0.072
-Look Rock,Final: instrument-specific size errors,0.20,0.165,0.2,0.15,0.32,0.534,0.344,0.27
-Look Rock,Final: instrument-specific size errors,none,0.165,0.15,0.15,0.29,0.85,0.73,0.628
-Look Rock,"Final: same, 0.90-1.10 at Manchester",0.25,0.165,0.2475,0.15,0.32,0.184,0.106,0.072
-Look Rock,"Final: same, 0.90-1.10 at Manchester",0.20,0.165,0.2,0.15,0.32,0.534,0.344,0.27
-Look Rock,"Final: same, 0.90-1.10 at Manchester",none,0.165,0.15,0.15,0.29,0.85,0.73,0.628
-Look Rock,Final: every instrument at its upper end,0.25,0.165,0.23,0.15,0.32,0.268,0.154,0.102
-Look Rock,Final: every instrument at its upper end,0.20,0.165,0.185,0.15,0.295,0.674,0.478,0.368
-Look Rock,Final: every instrument at its upper end,none,0.165,0.15,0.15,0.23,0.924,0.83,0.722
-Look Rock,"Final: common error, true/reported 1.00",0.25,0.165,0.24,0.15,0.32,0.208,0.114,0.078
-Look Rock,"Final: common error, true/reported 1.00",0.20,0.165,0.195,0.15,0.305,0.584,0.402,0.304
-Look Rock,"Final: common error, true/reported 1.00",none,0.165,0.15,0.15,0.277625,0.888,0.78,0.664
-Look Rock,"Final: common error, true/reported 1.03",0.25,0.165,0.23,0.15,0.32,0.268,0.154,0.102
-Look Rock,"Final: common error, true/reported 1.03",0.20,0.165,0.185,0.15,0.295,0.674,0.478,0.368
-Look Rock,"Final: common error, true/reported 1.03",none,0.165,0.15,0.15,0.23,0.924,0.83,0.722
-Look Rock,"Final: common error, true/reported 1.05",0.25,0.165,0.225,0.15,0.32,0.324,0.176,0.124
-Look Rock,"Final: common error, true/reported 1.05",0.20,0.165,0.18,0.15,0.29,0.734,0.542,0.406
-Look Rock,"Final: common error, true/reported 1.05",none,0.165,0.15,0.15,0.22,0.95,0.866,0.76
-Look Rock,"Final: common error, true/reported 1.08",0.25,0.165,0.215,0.15,0.31525,0.386,0.204,0.15
-Look Rock,"Final: common error, true/reported 1.08",0.20,0.165,0.17,0.15,0.277625,0.794,0.614,0.486
-Look Rock,"Final: common error, true/reported 1.08",none,0.165,0.15,0.15,0.205,0.958,0.902,0.802
-Look Rock,"Final: common error, true/reported 1.10",0.25,0.165,0.205,0.15,0.307625,0.462,0.254,0.178
-Look Rock,"Final: common error, true/reported 1.10",0.20,0.165,0.165,0.15,0.27,0.836,0.66,0.53
-Look Rock,"Final: common error, true/reported 1.10",none,0.165,0.15,0.15,0.2,0.978,0.93,0.828
-Look Rock,"Final: common error, true/reported 1.15",0.25,0.165,0.1925,0.15,0.292625,0.612,0.394,0.298
-Look Rock,"Final: common error, true/reported 1.15",0.20,0.165,0.15,0.15,0.222625,0.928,0.798,0.646
-Look Rock,"Final: common error, true/reported 1.15",none,0.165,0.15,0.15,0.19,0.992,0.956,0.89
+"Manchester, from 24 Aug 2021","E: daily composition index, threshold in light",0.20,0.16,0.2,0.05,0.265,0.518,0.348,0.212
+"Manchester, from 24 Aug 2021","E: daily composition index, threshold in light",none,0.16,0.11,0.05,0.22,0.948,0.886,0.768
+"Manchester, from 24 Aug 2021","Combined, justified size errors",0.25,0.16,0.245,0.13,0.315,0.188,0.092,0.038
+"Manchester, from 24 Aug 2021","Combined, justified size errors",0.20,0.16,0.19,0.05,0.267625,0.62,0.454,0.326
+"Manchester, from 24 Aug 2021","Combined, justified size errors",none,0.16,0.05,0.05,0.22,0.958,0.898,0.826
+"Manchester, from 24 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.25,0.16,0.245,0.0837500000000001,0.32,0.202,0.108,0.048
+"Manchester, from 24 Aug 2021","Combined, wide size errors (+-10% everywhere)",0.20,0.16,0.185,0.05,0.28,0.622,0.49,0.352
+"Manchester, from 24 Aug 2021","Combined, wide size errors (+-10% everywhere)",none,0.16,0.05,0.05,0.222625,0.94,0.89,0.824
+"Manchester, from 24 Aug 2021",Final: instrument-specific size errors,0.25,0.16,0.25,0.137375,0.315,0.154,0.076,0.042
+"Manchester, from 24 Aug 2021",Final: instrument-specific size errors,0.20,0.16,0.195,0.05,0.275,0.568,0.43,0.296
+"Manchester, from 24 Aug 2021",Final: instrument-specific size errors,none,0.16,0.065,0.05,0.222625,0.936,0.878,0.774
+"Manchester, from 24 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.25,0.16,0.24,0.11975,0.32,0.214,0.114,0.074
+"Manchester, from 24 Aug 2021","Final: same, 0.90-1.10 at Manchester",0.20,0.16,0.185,0.05,0.28,0.618,0.488,0.368
+"Manchester, from 24 Aug 2021","Final: same, 0.90-1.10 at Manchester",none,0.16,0.05,0.05,0.225,0.938,0.892,0.816
+"Manchester, from 24 Aug 2021",Final: every instrument at its upper end,0.25,0.16,0.23,0.05,0.295,0.24,0.144,0.064
+"Manchester, from 24 Aug 2021",Final: every instrument at its upper end,0.20,0.16,0.175,0.05,0.245,0.748,0.568,0.404
+"Manchester, from 24 Aug 2021",Final: every instrument at its upper end,none,0.16,0.05,0.05,0.19,0.98,0.948,0.888
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.00",0.25,0.16,0.245,0.0930000000000001,0.305,0.178,0.09,0.046
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.00",0.20,0.16,0.19,0.05,0.26,0.624,0.458,0.328
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.00",none,0.16,0.05,0.05,0.217625,0.964,0.918,0.822
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.03",0.25,0.16,0.23,0.05,0.295,0.24,0.144,0.064
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.03",0.20,0.16,0.175,0.05,0.245,0.748,0.568,0.404
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.03",none,0.16,0.05,0.05,0.19,0.98,0.948,0.888
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.05",0.25,0.16,0.2225,0.05,0.285,0.32,0.176,0.09
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.05",0.20,0.16,0.165,0.05,0.237625,0.82,0.636,0.486
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.05",none,0.16,0.05,0.05,0.185,0.986,0.97,0.916
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.08",0.25,0.16,0.21,0.05,0.27,0.412,0.242,0.152
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.08",0.20,0.16,0.15,0.05,0.222625,0.904,0.77,0.6
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.08",none,0.16,0.05,0.05,0.172625,0.994,0.984,0.952
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.10",0.25,0.16,0.205,0.05,0.262625,0.488,0.312,0.2
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.10",0.20,0.16,0.14,0.05,0.215,0.944,0.84,0.666
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.10",none,0.16,0.05,0.05,0.165,0.996,0.988,0.966
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.15",0.25,0.16,0.185,0.05,0.245,0.708,0.488,0.328
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.15",0.20,0.16,0.1175,0.05,0.19,0.984,0.942,0.838
+"Manchester, from 24 Aug 2021","Final: common error, true/reported 1.15",none,0.16,0.05,0.05,0.155,1,0.998,0.982
+Rubidoux,noise only,0.25,0.175,0.25,0.05,0.32,0.158,0.082,0.074
+Rubidoux,noise only,0.20,0.175,0.205,0.05,0.295,0.498,0.39,0.352
+Rubidoux,noise only,none,0.175,0.0975,0.05,0.26,0.76,0.686,0.658
+Rubidoux,"E: index 1.48, threshold in diameter",0.25,0.175,0.255,0.05,0.32,0.152,0.078,0.072
+Rubidoux,"E: index 1.48, threshold in diameter",0.20,0.175,0.205,0.05,0.3,0.486,0.364,0.338
+Rubidoux,"E: index 1.48, threshold in diameter",none,0.175,0.1025,0.05,0.265,0.748,0.662,0.644
+Rubidoux,"E: index 1.60, threshold in diameter",0.25,0.175,0.25,0.05,0.32,0.164,0.096,0.086
+Rubidoux,"E: index 1.60, threshold in diameter",0.20,0.175,0.2,0.05,0.29,0.516,0.414,0.398
+Rubidoux,"E: index 1.60, threshold in diameter",none,0.175,0.0925,0.05,0.25,0.782,0.702,0.666
+Rubidoux,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.175,0.235,0.05,0.31,0.246,0.15,0.142
+Rubidoux,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.175,0.175,0.05,0.27,0.606,0.524,0.51
+Rubidoux,"E: index 1.60 + 0.07i, threshold in diameter",none,0.175,0.0525,0.05,0.215,0.942,0.864,0.83
+Rubidoux,"E: daily composition index, threshold in diameter",0.25,0.175,0.26,0.05475,0.32,0.096,0.042,0.04
+Rubidoux,"E: daily composition index, threshold in diameter",0.20,0.175,0.2125,0.05,0.305,0.438,0.298,0.266
+Rubidoux,"E: daily composition index, threshold in diameter",none,0.175,0.12,0.05,0.265,0.714,0.638,0.616
+Rubidoux,"E: index 1.48, threshold in light",0.25,0.175,0.27,0.05,0.32,0.066,0.042,0.038
+Rubidoux,"E: index 1.48, threshold in light",0.20,0.175,0.22,0.05,0.31,0.392,0.272,0.256
+Rubidoux,"E: index 1.48, threshold in light",none,0.175,0.1025,0.05,0.265,0.748,0.662,0.644
+Rubidoux,"E: index 1.60, threshold in light",0.25,0.175,0.245,0.05,0.32,0.178,0.108,0.096
+Rubidoux,"E: index 1.60, threshold in light",0.20,0.175,0.1975,0.05,0.29,0.524,0.428,0.404
+Rubidoux,"E: index 1.60, threshold in light",none,0.175,0.0925,0.05,0.25,0.782,0.702,0.666
+Rubidoux,"E: index 1.60 + 0.07i, threshold in light",0.25,0.175,0.235,0.05,0.31,0.244,0.146,0.134
+Rubidoux,"E: index 1.60 + 0.07i, threshold in light",0.20,0.175,0.175,0.05,0.27,0.612,0.526,0.514
+Rubidoux,"E: index 1.60 + 0.07i, threshold in light",none,0.175,0.0525,0.05,0.215,0.942,0.864,0.83
+Rubidoux,"E: daily composition index, threshold in light",0.25,0.175,0.27,0.16475,0.32,0.058,0.032,0.03
+Rubidoux,"E: daily composition index, threshold in light",0.20,0.175,0.22,0.05,0.31,0.384,0.238,0.22
+Rubidoux,"E: daily composition index, threshold in light",none,0.175,0.12,0.05,0.265,0.714,0.638,0.616
+Rubidoux,"Combined, justified size errors",0.25,0.175,0.265,0.05,0.32,0.114,0.076,0.072
+Rubidoux,"Combined, justified size errors",0.20,0.175,0.215,0.05,0.312625,0.42,0.312,0.296
+Rubidoux,"Combined, justified size errors",none,0.175,0.1,0.05,0.267625,0.77,0.692,0.674
+Rubidoux,"Combined, wide size errors (+-10% everywhere)",0.25,0.175,0.25,0.05,0.32,0.224,0.132,0.122
+Rubidoux,"Combined, wide size errors (+-10% everywhere)",0.20,0.175,0.195,0.05,0.295,0.532,0.452,0.43
+Rubidoux,"Combined, wide size errors (+-10% everywhere)",none,0.175,0.075,0.05,0.25,0.878,0.794,0.776
+Rubidoux,Final: instrument-specific size errors,0.25,0.175,0.255,0.05,0.32,0.136,0.09,0.08
+Rubidoux,Final: instrument-specific size errors,0.20,0.175,0.2,0.05,0.3,0.504,0.418,0.394
+Rubidoux,Final: instrument-specific size errors,none,0.175,0.09,0.05,0.255,0.828,0.726,0.704
+Rubidoux,"Final: same, 0.90-1.10 at Manchester",0.25,0.175,0.255,0.05,0.32,0.136,0.09,0.08
+Rubidoux,"Final: same, 0.90-1.10 at Manchester",0.20,0.175,0.2,0.05,0.3,0.504,0.418,0.394
+Rubidoux,"Final: same, 0.90-1.10 at Manchester",none,0.175,0.09,0.05,0.255,0.828,0.726,0.704
+Rubidoux,Final: every instrument at its upper end,0.25,0.175,0.23,0.05,0.31,0.306,0.2,0.188
+Rubidoux,Final: every instrument at its upper end,0.20,0.175,0.165,0.05,0.27,0.634,0.546,0.536
+Rubidoux,Final: every instrument at its upper end,none,0.175,0.05,0.05,0.22,0.948,0.866,0.85
+Rubidoux,"Final: common error, true/reported 1.00",0.25,0.175,0.24,0.05,0.317625,0.206,0.124,0.122
+Rubidoux,"Final: common error, true/reported 1.00",0.20,0.175,0.185,0.05,0.285,0.554,0.488,0.47
+Rubidoux,"Final: common error, true/reported 1.00",none,0.175,0.075,0.05,0.235,0.88,0.81,0.784
+Rubidoux,"Final: common error, true/reported 1.03",0.25,0.175,0.23,0.05,0.31,0.306,0.2,0.188
+Rubidoux,"Final: common error, true/reported 1.03",0.20,0.175,0.165,0.05,0.27,0.634,0.546,0.536
+Rubidoux,"Final: common error, true/reported 1.03",none,0.175,0.05,0.05,0.22,0.948,0.866,0.85
+Rubidoux,"Final: common error, true/reported 1.05",0.25,0.175,0.22,0.05,0.3,0.388,0.244,0.228
+Rubidoux,"Final: common error, true/reported 1.05",0.20,0.175,0.15,0.05,0.265,0.714,0.586,0.556
+Rubidoux,"Final: common error, true/reported 1.05",none,0.175,0.05,0.05,0.21,0.962,0.918,0.892
+Rubidoux,"Final: common error, true/reported 1.08",0.25,0.175,0.205,0.05,0.29,0.494,0.378,0.352
+Rubidoux,"Final: common error, true/reported 1.08",0.20,0.175,0.1275,0.05,0.25,0.808,0.686,0.658
+Rubidoux,"Final: common error, true/reported 1.08",none,0.175,0.05,0.05,0.192625,0.988,0.958,0.944
+Rubidoux,"Final: common error, true/reported 1.10",0.25,0.175,0.195,0.05,0.285,0.526,0.45,0.428
+Rubidoux,"Final: common error, true/reported 1.10",0.20,0.175,0.1075,0.05,0.235,0.858,0.766,0.736
+Rubidoux,"Final: common error, true/reported 1.10",none,0.175,0.05,0.05,0.182625,0.996,0.974,0.968
+Rubidoux,"Final: common error, true/reported 1.15",0.25,0.175,0.16,0.05,0.265,0.67,0.55,0.538
+Rubidoux,"Final: common error, true/reported 1.15",0.20,0.175,0.0625,0.05,0.205,0.966,0.902,0.882
+Rubidoux,"Final: common error, true/reported 1.15",none,0.175,0.05,0.05,0.167625,1,0.996,0.988
+Look Rock,noise only,0.25,0.165,0.245,0.05,0.32,0.192,0.11,0.08
+Look Rock,noise only,0.20,0.165,0.2,0.05,0.32,0.538,0.352,0.276
+Look Rock,noise only,none,0.165,0.145,0.05,0.297625,0.828,0.712,0.606
+Look Rock,"E: index 1.48, threshold in diameter",0.25,0.165,0.245,0.05,0.32,0.188,0.11,0.08
+Look Rock,"E: index 1.48, threshold in diameter",0.20,0.165,0.2,0.05,0.32,0.538,0.35,0.272
+Look Rock,"E: index 1.48, threshold in diameter",none,0.165,0.145,0.05,0.297625,0.828,0.71,0.606
+Look Rock,"E: index 1.60, threshold in diameter",0.25,0.165,0.245,0.05,0.32,0.192,0.112,0.078
+Look Rock,"E: index 1.60, threshold in diameter",0.20,0.165,0.2,0.05,0.32,0.542,0.348,0.276
+Look Rock,"E: index 1.60, threshold in diameter",none,0.165,0.145,0.05,0.29525,0.828,0.708,0.604
+Look Rock,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.165,0.235,0.05,0.32,0.228,0.126,0.086
+Look Rock,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.165,0.19,0.05,0.305,0.616,0.422,0.32
+Look Rock,"E: index 1.60 + 0.07i, threshold in diameter",none,0.165,0.115,0.05,0.245,0.918,0.816,0.706
+Look Rock,"E: daily composition index, threshold in diameter",0.25,0.165,0.245,0.05,0.32,0.166,0.09,0.07
+Look Rock,"E: daily composition index, threshold in diameter",0.20,0.165,0.2,0.05,0.32,0.528,0.338,0.26
+Look Rock,"E: daily composition index, threshold in diameter",none,0.165,0.15,0.05,0.29525,0.828,0.698,0.596
+Look Rock,"E: index 1.48, threshold in light",0.25,0.165,0.265,0.05,0.32,0.126,0.08,0.064
+Look Rock,"E: index 1.48, threshold in light",0.20,0.165,0.21,0.05,0.32,0.442,0.28,0.206
+Look Rock,"E: index 1.48, threshold in light",none,0.165,0.145,0.05,0.297625,0.828,0.71,0.606
+Look Rock,"E: index 1.60, threshold in light",0.25,0.165,0.24,0.05,0.32,0.222,0.128,0.088
+Look Rock,"E: index 1.60, threshold in light",0.20,0.165,0.195,0.05,0.32,0.566,0.382,0.3
+Look Rock,"E: index 1.60, threshold in light",none,0.165,0.145,0.05,0.29525,0.828,0.708,0.604
+Look Rock,"E: index 1.60 + 0.07i, threshold in light",0.25,0.165,0.235,0.05,0.32,0.23,0.13,0.086
+Look Rock,"E: index 1.60 + 0.07i, threshold in light",0.20,0.165,0.185,0.05,0.302625,0.634,0.44,0.34
+Look Rock,"E: index 1.60 + 0.07i, threshold in light",none,0.165,0.115,0.05,0.245,0.918,0.816,0.706
+Look Rock,"E: daily composition index, threshold in light",0.25,0.165,0.255,0.05,0.32,0.128,0.08,0.062
+Look Rock,"E: daily composition index, threshold in light",0.20,0.165,0.205,0.05,0.32,0.464,0.288,0.206
+Look Rock,"E: daily composition index, threshold in light",none,0.165,0.15,0.05,0.29525,0.828,0.698,0.596
+Look Rock,"Combined, justified size errors",0.25,0.165,0.255,0.05,0.32,0.146,0.094,0.056
+Look Rock,"Combined, justified size errors",0.20,0.165,0.21,0.05,0.32,0.45,0.276,0.216
+Look Rock,"Combined, justified size errors",none,0.165,0.145,0.05,0.305,0.81,0.698,0.596
+Look Rock,"Combined, wide size errors (+-10% everywhere)",0.25,0.165,0.24,0.05,0.32,0.236,0.13,0.094
+Look Rock,"Combined, wide size errors (+-10% everywhere)",0.20,0.165,0.195,0.05,0.315,0.578,0.408,0.32
+Look Rock,"Combined, wide size errors (+-10% everywhere)",none,0.165,0.125,0.05,0.287625,0.888,0.794,0.67
+Look Rock,Final: instrument-specific size errors,0.25,0.165,0.245,0.05,0.32,0.188,0.11,0.08
+Look Rock,Final: instrument-specific size errors,0.20,0.165,0.2,0.05,0.32,0.54,0.35,0.278
+Look Rock,Final: instrument-specific size errors,none,0.165,0.1425,0.05,0.29,0.85,0.73,0.63
+Look Rock,"Final: same, 0.90-1.10 at Manchester",0.25,0.165,0.245,0.05,0.32,0.188,0.11,0.08
+Look Rock,"Final: same, 0.90-1.10 at Manchester",0.20,0.165,0.2,0.05,0.32,0.54,0.35,0.278
+Look Rock,"Final: same, 0.90-1.10 at Manchester",none,0.165,0.1425,0.05,0.29,0.85,0.73,0.63
+Look Rock,Final: every instrument at its upper end,0.25,0.165,0.23,0.05,0.32,0.272,0.158,0.108
+Look Rock,Final: every instrument at its upper end,0.20,0.165,0.185,0.05,0.295,0.68,0.486,0.376
+Look Rock,Final: every instrument at its upper end,none,0.165,0.115,0.05,0.227625,0.926,0.832,0.726
+Look Rock,"Final: common error, true/reported 1.00",0.25,0.165,0.24,0.05,0.32,0.21,0.118,0.082
+Look Rock,"Final: common error, true/reported 1.00",0.20,0.165,0.195,0.05,0.305,0.592,0.41,0.312
+Look Rock,"Final: common error, true/reported 1.00",none,0.165,0.125,0.05,0.27025,0.892,0.784,0.668
+Look Rock,"Final: common error, true/reported 1.03",0.25,0.165,0.23,0.05,0.32,0.272,0.158,0.108
+Look Rock,"Final: common error, true/reported 1.03",0.20,0.165,0.185,0.05,0.295,0.68,0.486,0.376
+Look Rock,"Final: common error, true/reported 1.03",none,0.165,0.115,0.05,0.227625,0.926,0.832,0.726
+Look Rock,"Final: common error, true/reported 1.05",0.25,0.165,0.225,0.05,0.32,0.324,0.176,0.124
+Look Rock,"Final: common error, true/reported 1.05",0.20,0.165,0.18,0.05,0.29,0.736,0.546,0.41
+Look Rock,"Final: common error, true/reported 1.05",none,0.165,0.1025,0.05,0.22,0.95,0.866,0.76
+Look Rock,"Final: common error, true/reported 1.08",0.25,0.165,0.21,0.05,0.31525,0.392,0.21,0.156
+Look Rock,"Final: common error, true/reported 1.08",0.20,0.165,0.17,0.05,0.277625,0.794,0.614,0.486
+Look Rock,"Final: common error, true/reported 1.08",none,0.165,0.0925,0.05,0.205,0.96,0.904,0.804
+Look Rock,"Final: common error, true/reported 1.10",0.25,0.165,0.205,0.05,0.307625,0.466,0.26,0.188
+Look Rock,"Final: common error, true/reported 1.10",0.20,0.165,0.165,0.05,0.267625,0.842,0.666,0.538
+Look Rock,"Final: common error, true/reported 1.10",none,0.165,0.085,0.05,0.2,0.98,0.932,0.83
+Look Rock,"Final: common error, true/reported 1.15",0.25,0.165,0.19,0.05,0.292625,0.612,0.396,0.3
+Look Rock,"Final: common error, true/reported 1.15",0.20,0.165,0.145,0.05,0.222625,0.928,0.798,0.646
+Look Rock,"Final: common error, true/reported 1.15",none,0.165,0.075,0.05,0.19,0.992,0.956,0.89
 South DeKalb,noise only,0.25,0.175,0.25,0.177375,0.3,0.064,0.032,0.026
-South DeKalb,noise only,0.20,0.175,0.2,0.15,0.255,0.548,0.332,0.29
-South DeKalb,noise only,none,0.175,0.15,0.15,0.205,0.964,0.882,0.858
+South DeKalb,noise only,0.20,0.175,0.2,0.05,0.255,0.548,0.332,0.29
+South DeKalb,noise only,none,0.175,0.09,0.05,0.205,0.966,0.884,0.86
 South DeKalb,"E: index 1.48, threshold in diameter",0.25,0.175,0.25,0.175,0.305,0.064,0.034,0.03
-South DeKalb,"E: index 1.48, threshold in diameter",0.20,0.175,0.195,0.15,0.255,0.574,0.362,0.32
-South DeKalb,"E: index 1.48, threshold in diameter",none,0.175,0.15,0.15,0.205,0.966,0.904,0.87
+South DeKalb,"E: index 1.48, threshold in diameter",0.20,0.175,0.195,0.05,0.255,0.574,0.362,0.32
+South DeKalb,"E: index 1.48, threshold in diameter",none,0.175,0.0625,0.05,0.205,0.968,0.906,0.872
 South DeKalb,"E: index 1.60, threshold in diameter",0.25,0.175,0.245,0.18,0.295,0.064,0.028,0.024
-South DeKalb,"E: index 1.60, threshold in diameter",0.20,0.175,0.2,0.15,0.25,0.532,0.312,0.256
-South DeKalb,"E: index 1.60, threshold in diameter",none,0.175,0.15,0.15,0.207625,0.958,0.868,0.836
+South DeKalb,"E: index 1.60, threshold in diameter",0.20,0.175,0.2,0.05,0.25,0.532,0.312,0.256
+South DeKalb,"E: index 1.60, threshold in diameter",none,0.175,0.11,0.05,0.207625,0.958,0.868,0.836
 South DeKalb,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.175,0.2375,0.17475,0.285,0.088,0.032,0.026
-South DeKalb,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.175,0.185,0.15,0.235,0.744,0.448,0.396
-South DeKalb,"E: index 1.60 + 0.07i, threshold in diameter",none,0.175,0.15,0.15,0.19,0.998,0.964,0.95
+South DeKalb,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.175,0.185,0.05,0.235,0.744,0.448,0.396
+South DeKalb,"E: index 1.60 + 0.07i, threshold in diameter",none,0.175,0.055,0.05,0.19,0.998,0.964,0.95
 South DeKalb,"E: daily composition index, threshold in diameter",0.25,0.175,0.245,0.195,0.29,0.04,0.016,0.006
-South DeKalb,"E: daily composition index, threshold in diameter",0.20,0.175,0.2,0.15,0.245,0.524,0.256,0.204
-South DeKalb,"E: daily composition index, threshold in diameter",none,0.175,0.15,0.15,0.2,0.976,0.894,0.85
+South DeKalb,"E: daily composition index, threshold in diameter",0.20,0.175,0.2,0.117375,0.245,0.524,0.256,0.204
+South DeKalb,"E: daily composition index, threshold in diameter",none,0.175,0.115,0.05,0.2,0.976,0.894,0.85
 South DeKalb,"E: index 1.48, threshold in light",0.25,0.175,0.265,0.19,0.32,0.034,0.01,0.008
-South DeKalb,"E: index 1.48, threshold in light",0.20,0.175,0.21,0.15,0.267625,0.406,0.2,0.174
-South DeKalb,"E: index 1.48, threshold in light",none,0.175,0.15,0.15,0.205,0.966,0.904,0.87
+South DeKalb,"E: index 1.48, threshold in light",0.20,0.175,0.21,0.05,0.267625,0.406,0.2,0.174
+South DeKalb,"E: index 1.48, threshold in light",none,0.175,0.0625,0.05,0.205,0.968,0.906,0.872
 South DeKalb,"E: index 1.60, threshold in light",0.25,0.175,0.245,0.18,0.295,0.066,0.028,0.022
-South DeKalb,"E: index 1.60, threshold in light",0.20,0.175,0.2,0.15,0.25,0.536,0.312,0.258
-South DeKalb,"E: index 1.60, threshold in light",none,0.175,0.15,0.15,0.207625,0.958,0.868,0.836
+South DeKalb,"E: index 1.60, threshold in light",0.20,0.175,0.2,0.05,0.25,0.536,0.312,0.258
+South DeKalb,"E: index 1.60, threshold in light",none,0.175,0.11,0.05,0.207625,0.958,0.868,0.836
 South DeKalb,"E: index 1.60 + 0.07i, threshold in light",0.25,0.175,0.24,0.177375,0.285,0.08,0.028,0.026
-South DeKalb,"E: index 1.60 + 0.07i, threshold in light",0.20,0.175,0.185,0.15,0.235,0.742,0.44,0.388
-South DeKalb,"E: index 1.60 + 0.07i, threshold in light",none,0.175,0.15,0.15,0.19,0.998,0.964,0.95
+South DeKalb,"E: index 1.60 + 0.07i, threshold in light",0.20,0.175,0.185,0.05,0.235,0.742,0.44,0.388
+South DeKalb,"E: index 1.60 + 0.07i, threshold in light",none,0.175,0.055,0.05,0.19,0.998,0.964,0.95
 South DeKalb,"E: daily composition index, threshold in light",0.25,0.175,0.255,0.2,0.305,0.028,0.002,0
-South DeKalb,"E: daily composition index, threshold in light",0.20,0.175,0.21,0.15,0.255,0.432,0.18,0.132
-South DeKalb,"E: daily composition index, threshold in light",none,0.175,0.15,0.15,0.2,0.976,0.894,0.85
+South DeKalb,"E: daily composition index, threshold in light",0.20,0.175,0.21,0.135,0.255,0.432,0.18,0.132
+South DeKalb,"E: daily composition index, threshold in light",none,0.175,0.115,0.05,0.2,0.976,0.894,0.85
 South DeKalb,"Combined, justified size errors",0.25,0.175,0.26,0.17,0.32,0.086,0.048,0.036
-South DeKalb,"Combined, justified size errors",0.20,0.175,0.205,0.15,0.275,0.474,0.3,0.278
-South DeKalb,"Combined, justified size errors",none,0.175,0.15,0.15,0.21,0.954,0.886,0.868
-South DeKalb,"Combined, wide size errors (+-10% everywhere)",0.25,0.175,0.245,0.152375,0.32,0.162,0.076,0.068
-South DeKalb,"Combined, wide size errors (+-10% everywhere)",0.20,0.175,0.185,0.15,0.262625,0.666,0.49,0.458
-South DeKalb,"Combined, wide size errors (+-10% everywhere)",none,0.175,0.15,0.15,0.2,0.978,0.936,0.91
-South DeKalb,Final: instrument-specific size errors,0.25,0.175,0.25,0.175,0.32,0.078,0.036,0.032
-South DeKalb,Final: instrument-specific size errors,0.20,0.175,0.19,0.15,0.267625,0.604,0.394,0.334
-South DeKalb,Final: instrument-specific size errors,none,0.175,0.15,0.15,0.205,0.972,0.916,0.896
-South DeKalb,"Final: same, 0.90-1.10 at Manchester",0.25,0.175,0.25,0.175,0.32,0.078,0.036,0.032
-South DeKalb,"Final: same, 0.90-1.10 at Manchester",0.20,0.175,0.19,0.15,0.267625,0.604,0.394,0.334
-South DeKalb,"Final: same, 0.90-1.10 at Manchester",none,0.175,0.15,0.15,0.205,0.972,0.916,0.896
+South DeKalb,"Combined, justified size errors",0.20,0.175,0.205,0.05,0.275,0.474,0.302,0.282
+South DeKalb,"Combined, justified size errors",none,0.175,0.05,0.05,0.21,0.954,0.886,0.868
+South DeKalb,"Combined, wide size errors (+-10% everywhere)",0.25,0.175,0.245,0.15,0.32,0.162,0.076,0.068
+South DeKalb,"Combined, wide size errors (+-10% everywhere)",0.20,0.175,0.185,0.05,0.262625,0.666,0.49,0.458
+South DeKalb,"Combined, wide size errors (+-10% everywhere)",none,0.175,0.05,0.05,0.2,0.978,0.936,0.91
+South DeKalb,Final: instrument-specific size errors,0.25,0.175,0.25,0.175,0.32,0.078,0.038,0.034
+South DeKalb,Final: instrument-specific size errors,0.20,0.175,0.19,0.05,0.267625,0.604,0.394,0.336
+South DeKalb,Final: instrument-specific size errors,none,0.175,0.05,0.05,0.205,0.972,0.916,0.896
+South DeKalb,"Final: same, 0.90-1.10 at Manchester",0.25,0.175,0.25,0.175,0.32,0.078,0.038,0.034
+South DeKalb,"Final: same, 0.90-1.10 at Manchester",0.20,0.175,0.19,0.05,0.267625,0.604,0.394,0.336
+South DeKalb,"Final: same, 0.90-1.10 at Manchester",none,0.175,0.05,0.05,0.205,0.972,0.916,0.896
 South DeKalb,Final: every instrument at its upper end,0.25,0.175,0.23,0.15,0.28,0.184,0.08,0.07
-South DeKalb,Final: every instrument at its upper end,0.20,0.175,0.17,0.15,0.23,0.834,0.632,0.58
-South DeKalb,Final: every instrument at its upper end,none,0.175,0.15,0.15,0.185,0.998,0.966,0.958
+South DeKalb,Final: every instrument at its upper end,0.20,0.175,0.17,0.05,0.23,0.834,0.632,0.58
+South DeKalb,Final: every instrument at its upper end,none,0.175,0.05,0.05,0.185,0.998,0.966,0.958
 South DeKalb,"Final: common error, true/reported 1.00",0.25,0.175,0.24,0.165,0.297625,0.112,0.046,0.04
-South DeKalb,"Final: common error, true/reported 1.00",0.20,0.175,0.18,0.15,0.245,0.694,0.508,0.45
-South DeKalb,"Final: common error, true/reported 1.00",none,0.175,0.15,0.15,0.195,0.988,0.942,0.918
+South DeKalb,"Final: common error, true/reported 1.00",0.20,0.175,0.18,0.05,0.245,0.694,0.508,0.452
+South DeKalb,"Final: common error, true/reported 1.00",none,0.175,0.05,0.05,0.195,0.988,0.942,0.918
 South DeKalb,"Final: common error, true/reported 1.03",0.25,0.175,0.23,0.15,0.28,0.184,0.08,0.07
-South DeKalb,"Final: common error, true/reported 1.03",0.20,0.175,0.17,0.15,0.23,0.834,0.632,0.58
-South DeKalb,"Final: common error, true/reported 1.03",none,0.175,0.15,0.15,0.185,0.998,0.966,0.958
-South DeKalb,"Final: common error, true/reported 1.05",0.25,0.175,0.22,0.15,0.27,0.29,0.122,0.098
-South DeKalb,"Final: common error, true/reported 1.05",0.20,0.175,0.16,0.15,0.22,0.898,0.706,0.666
-South DeKalb,"Final: common error, true/reported 1.05",none,0.175,0.15,0.15,0.18,1,0.984,0.97
-South DeKalb,"Final: common error, true/reported 1.08",0.25,0.175,0.21,0.15,0.26,0.42,0.194,0.164
-South DeKalb,"Final: common error, true/reported 1.08",0.20,0.175,0.15,0.15,0.212625,0.946,0.826,0.784
-South DeKalb,"Final: common error, true/reported 1.08",none,0.175,0.15,0.15,0.17,1,0.992,0.984
-South DeKalb,"Final: common error, true/reported 1.10",0.25,0.175,0.2,0.15,0.252625,0.518,0.284,0.226
-South DeKalb,"Final: common error, true/reported 1.10",0.20,0.175,0.15,0.15,0.205,0.962,0.88,0.836
-South DeKalb,"Final: common error, true/reported 1.10",none,0.175,0.15,0.15,0.165,1,0.998,0.99
-South DeKalb,"Final: common error, true/reported 1.15",0.25,0.175,0.18,0.15,0.235,0.76,0.516,0.462
-South DeKalb,"Final: common error, true/reported 1.15",0.20,0.175,0.15,0.15,0.19,0.996,0.952,0.932
-South DeKalb,"Final: common error, true/reported 1.15",none,0.175,0.15,0.15,0.15,1,1,1
+South DeKalb,"Final: common error, true/reported 1.03",0.20,0.175,0.17,0.05,0.23,0.834,0.632,0.58
+South DeKalb,"Final: common error, true/reported 1.03",none,0.175,0.05,0.05,0.185,0.998,0.966,0.958
+South DeKalb,"Final: common error, true/reported 1.05",0.25,0.175,0.22,0.12975,0.27,0.29,0.124,0.1
+South DeKalb,"Final: common error, true/reported 1.05",0.20,0.175,0.16,0.05,0.22,0.898,0.706,0.666
+South DeKalb,"Final: common error, true/reported 1.05",none,0.175,0.05,0.05,0.18,1,0.984,0.97
+South DeKalb,"Final: common error, true/reported 1.08",0.25,0.175,0.21,0.05,0.26,0.42,0.196,0.166
+South DeKalb,"Final: common error, true/reported 1.08",0.20,0.175,0.145,0.05,0.212625,0.946,0.826,0.784
+South DeKalb,"Final: common error, true/reported 1.08",none,0.175,0.05,0.05,0.17,1,0.992,0.984
+South DeKalb,"Final: common error, true/reported 1.10",0.25,0.175,0.2,0.05,0.252625,0.518,0.284,0.226
+South DeKalb,"Final: common error, true/reported 1.10",0.20,0.175,0.1325,0.05,0.205,0.962,0.882,0.838
+South DeKalb,"Final: common error, true/reported 1.10",none,0.175,0.05,0.05,0.165,1,0.998,0.99
+South DeKalb,"Final: common error, true/reported 1.15",0.25,0.175,0.18,0.05,0.235,0.76,0.516,0.462
+South DeKalb,"Final: common error, true/reported 1.15",0.20,0.175,0.1,0.05,0.19,0.996,0.952,0.932
+South DeKalb,"Final: common error, true/reported 1.15",none,0.175,0.05,0.05,0.15,1,1,1
 Table Mountain,noise only,0.25,0.2,0.25,0.2,0.295,0.03,0.004,0.03
-Table Mountain,noise only,0.20,0.2,0.2,0.15,0.245,0.564,0.302,0.564
-Table Mountain,noise only,none,0.2,0.15,0.15,0.205,0.968,0.876,0.968
+Table Mountain,noise only,0.20,0.2,0.2,0.05,0.245,0.564,0.304,0.564
+Table Mountain,noise only,none,0.2,0.08,0.05,0.205,0.968,0.88,0.968
 Table Mountain,"E: index 1.48, threshold in diameter",0.25,0.2,0.25,0.205,0.3,0.024,0.004,0.024
-Table Mountain,"E: index 1.48, threshold in diameter",0.20,0.2,0.2,0.15,0.245,0.542,0.294,0.542
-Table Mountain,"E: index 1.48, threshold in diameter",none,0.2,0.15,0.15,0.205,0.962,0.868,0.962
+Table Mountain,"E: index 1.48, threshold in diameter",0.20,0.2,0.2,0.05,0.245,0.542,0.296,0.542
+Table Mountain,"E: index 1.48, threshold in diameter",none,0.2,0.08,0.05,0.205,0.964,0.874,0.964
 Table Mountain,"E: index 1.60, threshold in diameter",0.25,0.2,0.245,0.2,0.29,0.034,0.004,0.034
-Table Mountain,"E: index 1.60, threshold in diameter",0.20,0.2,0.195,0.15,0.24,0.606,0.334,0.606
-Table Mountain,"E: index 1.60, threshold in diameter",none,0.2,0.15,0.15,0.202625,0.974,0.884,0.974
+Table Mountain,"E: index 1.60, threshold in diameter",0.20,0.2,0.195,0.05,0.24,0.606,0.334,0.606
+Table Mountain,"E: index 1.60, threshold in diameter",none,0.2,0.0825,0.05,0.202625,0.974,0.886,0.974
 Table Mountain,"E: index 1.60 + 0.07i, threshold in diameter",0.25,0.2,0.24,0.192375,0.28,0.056,0.012,0.056
-Table Mountain,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.2,0.185,0.15,0.225,0.778,0.496,0.778
-Table Mountain,"E: index 1.60 + 0.07i, threshold in diameter",none,0.2,0.15,0.15,0.19,0.994,0.956,0.994
+Table Mountain,"E: index 1.60 + 0.07i, threshold in diameter",0.20,0.2,0.185,0.05,0.225,0.778,0.496,0.778
+Table Mountain,"E: index 1.60 + 0.07i, threshold in diameter",none,0.2,0.05,0.05,0.19,0.994,0.956,0.994
 Table Mountain,"E: daily composition index, threshold in diameter",0.25,0.2,0.25,0.2,0.295,0.03,0.004,0.03
-Table Mountain,"E: daily composition index, threshold in diameter",0.20,0.2,0.2,0.15,0.245,0.564,0.302,0.564
-Table Mountain,"E: daily composition index, threshold in diameter",none,0.2,0.15,0.15,0.205,0.968,0.876,0.968
+Table Mountain,"E: daily composition index, threshold in diameter",0.20,0.2,0.2,0.05,0.245,0.564,0.304,0.564
+Table Mountain,"E: daily composition index, threshold in diameter",none,0.2,0.08,0.05,0.205,0.968,0.88,0.968
 Table Mountain,"E: index 1.48, threshold in light",0.25,0.2,0.26,0.215,0.31,0.012,0.002,0.012
-Table Mountain,"E: index 1.48, threshold in light",0.20,0.2,0.21,0.15,0.255,0.392,0.178,0.392
-Table Mountain,"E: index 1.48, threshold in light",none,0.2,0.15,0.15,0.205,0.962,0.868,0.962
+Table Mountain,"E: index 1.48, threshold in light",0.20,0.2,0.21,0.05,0.255,0.392,0.178,0.392
+Table Mountain,"E: index 1.48, threshold in light",none,0.2,0.08,0.05,0.205,0.964,0.874,0.964
 Table Mountain,"E: index 1.60, threshold in light",0.25,0.2,0.24,0.185,0.285,0.072,0.014,0.072
-Table Mountain,"E: index 1.60, threshold in light",0.20,0.2,0.19,0.15,0.237625,0.68,0.4,0.68
-Table Mountain,"E: index 1.60, threshold in light",none,0.2,0.15,0.15,0.202625,0.974,0.884,0.974
+Table Mountain,"E: index 1.60, threshold in light",0.20,0.2,0.19,0.05,0.237625,0.68,0.4,0.68
+Table Mountain,"E: index 1.60, threshold in light",none,0.2,0.0825,0.05,0.202625,0.974,0.886,0.974
 Table Mountain,"E: index 1.60 + 0.07i, threshold in light",0.25,0.2,0.23,0.185,0.275,0.094,0.024,0.094
-Table Mountain,"E: index 1.60 + 0.07i, threshold in light",0.20,0.2,0.1775,0.15,0.225,0.818,0.564,0.818
-Table Mountain,"E: index 1.60 + 0.07i, threshold in light",none,0.2,0.15,0.15,0.19,0.994,0.956,0.994
+Table Mountain,"E: index 1.60 + 0.07i, threshold in light",0.20,0.2,0.1775,0.05,0.225,0.818,0.564,0.818
+Table Mountain,"E: index 1.60 + 0.07i, threshold in light",none,0.2,0.05,0.05,0.19,0.994,0.956,0.994
 Table Mountain,"E: daily composition index, threshold in light",0.25,0.2,0.255,0.205,0.3,0.024,0.004,0.024
-Table Mountain,"E: daily composition index, threshold in light",0.20,0.2,0.205,0.15,0.25,0.492,0.26,0.492
-Table Mountain,"E: daily composition index, threshold in light",none,0.2,0.15,0.15,0.205,0.968,0.876,0.968
+Table Mountain,"E: daily composition index, threshold in light",0.20,0.2,0.205,0.05,0.25,0.492,0.26,0.492
+Table Mountain,"E: daily composition index, threshold in light",none,0.2,0.08,0.05,0.205,0.968,0.88,0.968
 Table Mountain,"Combined, justified size errors",0.25,0.2,0.245,0.2,0.29,0.04,0.006,0.04
-Table Mountain,"Combined, justified size errors",0.20,0.2,0.19,0.15,0.24,0.652,0.372,0.652
-Table Mountain,"Combined, justified size errors",none,0.2,0.15,0.15,0.195,0.988,0.92,0.988
+Table Mountain,"Combined, justified size errors",0.20,0.2,0.19,0.05,0.24,0.652,0.372,0.652
+Table Mountain,"Combined, justified size errors",none,0.2,0.06,0.05,0.195,0.988,0.92,0.988
 Table Mountain,"Combined, wide size errors (+-10% everywhere)",0.25,0.2,0.245,0.19,0.31,0.076,0.01,0.076
-Table Mountain,"Combined, wide size errors (+-10% everywhere)",0.20,0.2,0.195,0.15,0.255,0.602,0.402,0.602
-Table Mountain,"Combined, wide size errors (+-10% everywhere)",none,0.2,0.15,0.15,0.205,0.964,0.914,0.964
+Table Mountain,"Combined, wide size errors (+-10% everywhere)",0.20,0.2,0.195,0.05,0.255,0.602,0.402,0.602
+Table Mountain,"Combined, wide size errors (+-10% everywhere)",none,0.2,0.0675,0.05,0.205,0.966,0.916,0.966
 Table Mountain,Final: instrument-specific size errors,0.25,0.2,0.255,0.205,0.31,0.018,0.004,0.018
-Table Mountain,Final: instrument-specific size errors,0.20,0.2,0.2,0.15,0.25,0.51,0.266,0.51
-Table Mountain,Final: instrument-specific size errors,none,0.2,0.15,0.15,0.21,0.96,0.878,0.96
+Table Mountain,Final: instrument-specific size errors,0.20,0.2,0.2,0.05,0.25,0.51,0.266,0.51
+Table Mountain,Final: instrument-specific size errors,none,0.2,0.0775,0.05,0.21,0.96,0.88,0.96
 Table Mountain,"Final: same, 0.90-1.10 at Manchester",0.25,0.2,0.255,0.205,0.31,0.018,0.004,0.018
-Table Mountain,"Final: same, 0.90-1.10 at Manchester",0.20,0.2,0.2,0.15,0.25,0.51,0.266,0.51
-Table Mountain,"Final: same, 0.90-1.10 at Manchester",none,0.2,0.15,0.15,0.21,0.96,0.878,0.96
+Table Mountain,"Final: same, 0.90-1.10 at Manchester",0.20,0.2,0.2,0.05,0.25,0.51,0.266,0.51
+Table Mountain,"Final: same, 0.90-1.10 at Manchester",none,0.2,0.0775,0.05,0.21,0.96,0.88,0.96
 Table Mountain,Final: every instrument at its upper end,0.25,0.2,0.235,0.185,0.277625,0.078,0.022,0.078
-Table Mountain,Final: every instrument at its upper end,0.20,0.2,0.18,0.15,0.23,0.8,0.502,0.8
-Table Mountain,Final: every instrument at its upper end,none,0.2,0.15,0.15,0.195,0.99,0.948,0.99
+Table Mountain,Final: every instrument at its upper end,0.20,0.2,0.18,0.05,0.23,0.8,0.502,0.8
+Table Mountain,Final: every instrument at its upper end,none,0.2,0.05,0.05,0.195,0.99,0.948,0.99
 Table Mountain,"Final: common error, true/reported 1.00",0.25,0.2,0.245,0.195,0.29,0.044,0.006,0.044
-Table Mountain,"Final: common error, true/reported 1.00",0.20,0.2,0.19,0.15,0.24,0.668,0.386,0.668
-Table Mountain,"Final: common error, true/reported 1.00",none,0.2,0.15,0.15,0.2,0.984,0.926,0.984
+Table Mountain,"Final: common error, true/reported 1.00",0.20,0.2,0.19,0.05,0.24,0.668,0.386,0.668
+Table Mountain,"Final: common error, true/reported 1.00",none,0.2,0.06,0.05,0.2,0.984,0.926,0.984
 Table Mountain,"Final: common error, true/reported 1.03",0.25,0.2,0.23,0.182375,0.275,0.088,0.026,0.088
-Table Mountain,"Final: common error, true/reported 1.03",0.20,0.2,0.18,0.15,0.23,0.822,0.546,0.822
-Table Mountain,"Final: common error, true/reported 1.03",none,0.2,0.15,0.15,0.192625,0.99,0.954,0.99
+Table Mountain,"Final: common error, true/reported 1.03",0.20,0.2,0.18,0.05,0.23,0.822,0.546,0.822
+Table Mountain,"Final: common error, true/reported 1.03",none,0.2,0.05,0.05,0.192625,0.99,0.954,0.99
 Table Mountain,"Final: common error, true/reported 1.05",0.25,0.2,0.225,0.172375,0.265,0.146,0.052,0.146
-Table Mountain,"Final: common error, true/reported 1.05",0.20,0.2,0.17,0.15,0.22,0.88,0.67,0.88
-Table Mountain,"Final: common error, true/reported 1.05",none,0.2,0.15,0.15,0.187625,0.998,0.964,0.998
+Table Mountain,"Final: common error, true/reported 1.05",0.20,0.2,0.17,0.05,0.22,0.88,0.67,0.88
+Table Mountain,"Final: common error, true/reported 1.05",none,0.2,0.05,0.05,0.187625,0.998,0.964,0.998
 Table Mountain,"Final: common error, true/reported 1.08",0.25,0.2,0.2125,0.155,0.255,0.324,0.108,0.324
-Table Mountain,"Final: common error, true/reported 1.08",0.20,0.2,0.155,0.15,0.21,0.938,0.788,0.938
-Table Mountain,"Final: common error, true/reported 1.08",none,0.2,0.15,0.15,0.18,0.998,0.976,0.998
-Table Mountain,"Final: common error, true/reported 1.10",0.25,0.2,0.205,0.15,0.245,0.446,0.176,0.446
-Table Mountain,"Final: common error, true/reported 1.10",0.20,0.2,0.15,0.15,0.207625,0.96,0.844,0.96
-Table Mountain,"Final: common error, true/reported 1.10",none,0.2,0.15,0.15,0.177625,0.998,0.978,0.998
-Table Mountain,"Final: common error, true/reported 1.15",0.25,0.2,0.185,0.15,0.23,0.758,0.442,0.758
-Table Mountain,"Final: common error, true/reported 1.15",0.20,0.2,0.15,0.15,0.195,0.992,0.928,0.992
-Table Mountain,"Final: common error, true/reported 1.15",none,0.2,0.15,0.15,0.172625,1,0.996,1
+Table Mountain,"Final: common error, true/reported 1.08",0.20,0.2,0.155,0.05,0.21,0.938,0.788,0.938
+Table Mountain,"Final: common error, true/reported 1.08",none,0.2,0.05,0.05,0.18,0.998,0.976,0.998
+Table Mountain,"Final: common error, true/reported 1.10",0.25,0.2,0.205,0.13,0.245,0.446,0.176,0.446
+Table Mountain,"Final: common error, true/reported 1.10",0.20,0.2,0.145,0.05,0.207625,0.96,0.844,0.96
+Table Mountain,"Final: common error, true/reported 1.10",none,0.2,0.05,0.05,0.177625,0.998,0.978,0.998
+Table Mountain,"Final: common error, true/reported 1.15",0.25,0.2,0.185,0.05,0.23,0.758,0.442,0.758
+Table Mountain,"Final: common error, true/reported 1.15",0.20,0.2,0.115,0.05,0.195,0.992,0.928,0.992
+Table Mountain,"Final: common error, true/reported 1.15",none,0.2,0.05,0.05,0.172625,1,0.996,1

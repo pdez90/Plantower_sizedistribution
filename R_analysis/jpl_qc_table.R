@@ -10,7 +10,7 @@ q3 <- function(x, d = 2) sprintf(paste0("%.", d, "f (IQR %.", d, "f to %.", d, "
 raw <- fread(data_file("PurpleAir PA-II_2-min.csv")); setnames(raw, 1, "time")
 raw[, sec := to_seconds(time, "%m/%d/%Y %I:%M:%S %p")]
 S <- "PurpleAir"
-add(S, "Units in the file", uniqueN(raw$sensor_index)); add(S, "Sensor index", paste(unique(raw$sensor_index), collapse = ", "))
+add(S, "Units in the file", uniqueN(raw$sensor_index));
 add(S, "Two-minute records", nrow(raw)); add(S, "Records with unreadable time", sum(is.na(raw$sec)))
 add(S, "Records with a repeated time", sum(duplicated(raw[!is.na(sec), sec])))
 add(S, "Records missing a channel (A or B)", pa[, sum(is.na(pm2.5_cf_1_a) | is.na(pm2.5_cf_1_b))])

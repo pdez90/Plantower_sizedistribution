@@ -1,6 +1,11 @@
 # common_model.R: the same physical model evaluation at every site, and transfer between sites. Plan: plan_common_model.md
-# Rscript common_model.R <main pipeline> <London folder with its Manchester tables> <output folder> [Manchester weather file]
+# Rscript common_model.R <main folder> <London folder> <output folder> [Manchester weather file]
+# Needs the stages v3 (hourly_bins.rds), manchester and london. From london/ it reads london_hourly_air.csv, uk_air_smps_15min.csv.gz, manchester_pa_weather.csv, code from 3_london_test.R,
+#   and london_test_log.txt, for the time shift between the UK-AIR and PurpleAir hours. Only run_all_london.R writes that log, so run the whole London stage first, not single London scripts.
+# common_local.csv and common_checks.csv give two 95% intervals for every difference in RMSE, from the same 2,000 resamples of weeks. The paper uses *_refit_lo and *_refit_hi: all models fitted again in every resample.
+#   *_fixed_lo and *_fixed_hi keep the predictions of the excluded months fixed; they are narrower and are given for comparison. See R/refitted_rmse.R.
 suppressMessages(library(data.table)); a <- commandArgs(TRUE); PIPE <- a[1]; UK <- a[2]; OUT <- a[3]; WX <- if(length(a)>3) a[4] else file.path(UK,"manchester_pa_weather.csv"); options(width=230,datatable.print.nrows=400); setDTthreads(4)
+source(file.path(PIPE,"R/refitted_rmse.R")); lg <- file.path(UK,"london_test_log.txt"); if(!file.exists(lg)) stop(lg," is missing. Run the whole London stage first (Rscript run_all.R london)")
 LO <- .0165; HI <- .6045; KAPPA <- .30; NB1 <- 2000; NB2 <- 1000; gz <- function(f) fread(cmd=paste("gzip -dc",shQuote(f)))
 src <- readLines(file.path(UK,"3_london_test.R")); eval(parse(text=src[grep("^qsca",src):grep("^TF<-",src)]))   # Mie code and response curves, the same as in the UK analysis
 es <- function(t) 6.1094*exp(17.625*t/(t+243.04)); utc <- function(x) as.POSIXct(x,tz="UTC")
@@ -32,9 +37,10 @@ XX <- function(d,xs) as.matrix(cbind(1,d[,..xs])); fit <- function(X,y,w=NULL) {
 lomo <- function(d,xs) { X <- XX(d,xs); e <- numeric(nrow(d)); for(m in unique(d$mon)) { i <- d$mon==m; e[i] <- X[i,,drop=FALSE]%*%fit(X[!i,,drop=FALSE],d$y[!i])-d$y[i] }; e }
 draw <- function(d) { g <- split(seq_len(nrow(d)),d$wk); unlist(g[sample.int(length(g),replace=TRUE)],use.names=FALSE) }
 rm2 <- function(E) sqrt(colMeans(E^2)); ci <- function(M) apply(M,1,quantile,c(.025,.975)); MOD <- c(weather="Weather only",PR)
-local <- function(d,n) { E <- cbind(weather=lomo(d,MET),sapply(names(PR),function(p) lomo(d,c(p,MET)))); set.seed(1); B <- replicate(NB1,rm2(E[draw(d),])); r <- rm2(E); q1 <- ci(sweep(B,2,B["vol",])); q2 <- ci(sweep(B,2,B["fig5",]))
-  data.table(site=n,days=nrow(d),months=uniqueN(d$mon),sd_ln_pa=sd(d$y),model=MOD,R2=1-colSums(E^2)/sum((d$y-mean(d$y))^2),RMSE=r,vs_volume=r-r["vol"],vv_lo=q1[1,],vv_hi=q1[2,],vs_figure5=r-r["fig5"],vf_lo=q2[1,],vf_hi=q2[2,],
-    slope=c(NA,sapply(names(PR),function(p) fit(XX(d,c(p,MET)),d$y)[2]))) }
+local <- function(d,n) { E <- cbind(weather=lomo(d,MET),sapply(names(PR),function(p) lomo(d,c(p,MET)))); r <- rm2(E); W <- week_draws(d$wk,NB1,1); R <- refitted_rmse(XX(d,MET),as.matrix(d[,names(PR),with=FALSE]),d$y,d$mon,d$wk,W,none=TRUE); k <- c("none",names(PR)); stopifnot(abs(R$est[k]-r)<1e-9)
+  q <- function(M,ref) apply(M[,k]-M[,ref],2,q95r); v1 <- q(R$refit,"vol"); v0 <- q(R$fixed,"vol"); f1 <- q(R$refit,"fig5"); f0 <- q(R$fixed,"fig5")
+  data.table(site=n,days=nrow(d),months=uniqueN(d$mon),sd_ln_pa=sd(d$y),model=MOD,R2=1-colSums(E^2)/sum((d$y-mean(d$y))^2),RMSE=r,vs_volume=r-r["vol"],vs_volume_refit_lo=v1[1,],vs_volume_refit_hi=v1[2,],vs_volume_fixed_lo=v0[1,],vs_volume_fixed_hi=v0[2,],
+    vs_figure5=r-r["fig5"],vs_figure5_refit_lo=f1[1,],vs_figure5_refit_hi=f1[2,],vs_figure5_fixed_lo=f0[1,],vs_figure5_fixed_hi=f0[2,],slope=c(NA,sapply(names(PR),function(p) fit(XX(d,c(p,MET)),d$y)[2])),resamples_not_fitted=R$failed) }
 sets <- function(met) c(list(weather=met),lapply(setNames(names(PR),names(PR)),function(p) c(p,met)))
 transfer <- function(Z,tr,te,met=MET) { SS <- if(length(met)) sets(met) else sets(met)[-1]; T <- Z[tr]; d <- Z[[te]]; Xt <- lapply(SS,function(s) lapply(T,XX,xs=s)); Xe <- lapply(SS,XX,d=d)
   go <- function(it,j) sapply(names(SS),function(m) { X <- do.call(rbind,Map(function(x,i) x[i,,drop=FALSE],Xt[[m]],it)); y <- unlist(Map(function(t,i) t$y[i],T,it)); w <- rep(1/lengths(it),lengths(it)); as.vector(Xe[[m]][j,,drop=FALSE]%*%fit(X,y,w))-d$y[j] })

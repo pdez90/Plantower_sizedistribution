@@ -31,7 +31,8 @@ SRC <- list(                                                  # the path in the 
   man_all    = c("manchester/manchester_calibration_refitted.csv", "manuscript/restructured_draft_v5_3_1/source/manchester_calibration_refitted.csv"),
   us_sites   = "aim1_composition/output/transfer_scores.csv")
 find_file <- function(k) { f <- as.vector(t(outer(ROOTS, SRC[[k]], file.path))); f <- f[file.exists(f)]; if (!length(f)) stop("No result file for ", k, ": ", paste(SRC[[k]], collapse = " or ")); f[1] }
-src <- function(k) read.csv(find_file(k), check.names = FALSE)
+src <- function(k) structure(read.csv(find_file(k), check.names = FALSE), class = c("result", "data.frame"))
+`$.result` <- function(x, name) { if (!name %in% names(x)) stop("A result file no longer has the column ", name, call. = FALSE); x[[name]] }   # a renamed column must not become an empty one
 out <- function(d, name) { num <- vapply(d, is.numeric, TRUE); d[num] <- lapply(d[num], signif, 10); write.csv(d, file.path("data", paste0(name, ".csv")), row.names = FALSE); invisible(d) }
 
 NAMES <- c(Rubidoux = "Rubidoux", LookRock = "Look Rock", SouthDeKalb = "South DeKalb", QueensCollege = "Queens College", Lawrenceville = "Lawrenceville",
@@ -79,13 +80,13 @@ q <- src("midpoint"); MID <- q$best[q$version == "main" & q$model == 1 & q$growt
 D <- exp(seq(log(.05), log(5), length.out = 231)); per_volume <- 1.5*qsca(D)/D                                           # scattering cross-section / volume
 out(data.frame(diameter_um = D, light_per_volume = per_volume, with_loss = per_volume*S(D)*P(D), without_loss = per_volume*S(D), estimated_loss = per_volume*S(D)*plogis((D-MID)/.01)), "response_curve")
 
-## Testing the model at six sites
+## Testing the model at six sites. Every interval comes from resampled weeks with the models fitted again in each resample (columns "refit" of the result files)
 SITE6 <- c("Manchester, to Aug 2020" = "Manchester, 2019-20", "Manchester, Sep 2020 to 23 Aug 2021" = "Manchester, 2020-21", "Manchester, from 24 Aug 2021" = "Manchester, 2021-22")
 nm <- function(x) ifelse(x %in% names(SITE6), SITE6[x], x)
 MOD <- c("Weather only" = "Weather only", "Total volume" = "Total particle volume", "Figure 5 model" = "Physical model", "No attenuation" = "Physical model without additional attenuation",
          "No attenuation, water at laser RH" = "Physical model with particle growth and no additional attenuation", "Figure 5 with water at laser RH" = "Physical model with particle growth")
 l <- src("local"); l <- l[l$model %in% names(MOD), ]
-out(data.frame(site = nm(l$site), days = l$days, months = l$months, predictor = MOD[l$model], explained = l$R2, error = l$RMSE, error_vs_amount = l$vs_volume, lo = l$vv_lo, hi = l$vv_hi, error_vs_model = l$vs_figure5, model_lo = l$vf_lo, model_hi = l$vf_hi), "model_local")
+out(data.frame(site = nm(l$site), days = l$days, months = l$months, predictor = MOD[l$model], explained = l$R2, error = l$RMSE, error_vs_amount = l$vs_volume, lo = l$vs_volume_refit_lo, hi = l$vs_volume_refit_hi, error_vs_model = l$vs_figure5, model_lo = l$vs_figure5_refit_lo, model_hi = l$vs_figure5_refit_hi), "model_local")
 t6 <- src("transfer"); later <- names(SITE6)[2:3]
 t6 <- t6[t6$model %in% names(MOD) & t6$train != "All other sites" & !t6$train %in% later & !t6$test %in% later & t6$train != t6$test, ]
 t6$train <- nm(t6$train); t6$test <- nm(t6$test); t6$train[grepl("Manchester", t6$train)] <- "Manchester"; t6$test[grepl("Manchester", t6$test)] <- "Manchester"
@@ -93,13 +94,13 @@ out(data.frame(fitted_at = t6$train, used_at = t6$test, weather_terms = as.logic
   error_fitted_locally = t6$RMSE_local, vs_amount = t6$shape_vs_volume, vs_lo = t6$sv_lo, vs_hi = t6$sv_hi), "model_transfer")
 p <- src("pairs"); out(p[p$site_left_out %in% names(NAMES) | p$site_left_out == "none" | grepl("Manchester|Casa|Rock|DeKalb", p$site_left_out), c("site_left_out", "pairs", "first", "second", "difference", "lo", "hi", "pairs_lower")], "model_transfer_differences")
 q <- src("midpoint"); q <- q[q$version == "main" & q$model == 1, ]
-out(data.frame(growth = q$growth, midpoint_um = q$D50, relative_error = q$relative_RMSE, lo = q$lo, hi = q$hi, best = q$best, lowest = q$lowest, highest = q$highest), "small_particles")
+out(data.frame(growth = q$growth, midpoint_um = q$D50, relative_error = q$relative_RMSE, lo = q$refit_lo, hi = q$refit_hi, best = q$best, lowest = q$lowest_refit, highest = q$highest_refit), "small_particles")
 z <- src("by_place"); z <- z[z$version == "main" & z$model == 1 & z$growth, ]                                              # midpoint at each place, with particle growth
-out(data.frame(site = nm(z$site), days = z$days, best = z$best, lowest = z$lowest, highest = z$highest), "small_particles_by_place")
+out(data.frame(site = nm(z$site), days = z$days, best = z$best, lowest = z$lowest_refit, highest = z$highest_refit), "small_particles_by_place")
 q <- src("recovery"); names(q) <- gsub("[.]", "_", names(q)); out(q[q$true_midpoint == .25, ], "small_particles_simulation")
 
 q <- src("dry"); q <- q[q$version == "hours, PurpleAir at least 0.5" & q$kappa == "all" & q$site == "All (6 places)", ]     # error reduction without the attenuation, by humidity at the laser
-out(data.frame(laser_humidity = q$laser_RH, hours = q$hours, error_reduction = q$gain, lo = q$lo, hi = q$hi, expected_from_growth = q[["expected: Figure 5 + growth"]]), "small_particles_by_humidity")
+out(data.frame(laser_humidity = q$laser_RH, hours = q$hours, error_reduction = q$gain, lo = q$refit_lo, hi = q$refit_hi, expected_from_growth = q[["expected: Figure 5 + growth"]]), "small_particles_by_humidity")
 one <- function(k, group) { x <- src(k); x <- x[x$true_midpoint == "0.25", ]; z <- x[x$case == "noise only", ]; x <- x[x$case == "Final: instrument-specific size errors", ]
   data.frame(site = if (group) "Combined" else nm(x$site), median_estimate = x$median, lo = x$lo, hi = x$hi, at_or_below_0_20 = x[["at_or_below_0.20"]], noise_only_at_or_below_0_20 = z[["at_or_below_0.20"]][if (group) 1 else match(x$site, z$site)]) }
 out(rbind(one("errors_all", TRUE), one("errors_one", FALSE)), "small_particles_supported_errors")                          # simulations with diameter errors in a plausible range for each instrument
@@ -132,8 +133,8 @@ out(data.frame(days = z$days, without = q$value[q$model == "M1"], with = z$value
 ## Corrections used at other places
 f <- src("us_sites"); f <- f[f$set == "Main", ]; lab <- c("Uncorrected" = "No correction", "EPA correction" = "US EPA correction", "+ humidity, temp." = "Calibration from other stations", "+ core composition" = "Same, with composition")
 f <- f[f$model %in% names(lab), ]
-one <- function(d, case, to, from) { x <- d[d$case == case, ]; g <- x[x$model == "M1", ]; data.frame(used_at = to, fitted_at = from, days = g$test_days, method = c(lab[["Uncorrected"]], if (!is.null(g$MAE_EPA)) lab[["EPA correction"]], lab[["+ humidity, temp."]], lab[["+ core composition"]], "Calibration fitted locally"),
-  error = c(g$MAE_uncorrected, g$MAE_EPA, g$MAE, x$MAE[x$model == "M3"], g$MAE_local_M1)) }
+one <- function(d, case, to, from) { x <- d[d$case == case, ]; g <- x[x$model == "M1", ]; epa <- "MAE_EPA" %in% names(g); data.frame(used_at = to, fitted_at = from, days = g$test_days, method = c(lab[["Uncorrected"]], if (epa) lab[["EPA correction"]], lab[["+ humidity, temp."]], lab[["+ core composition"]], "Calibration fitted locally"),
+  error = c(g$MAE_uncorrected, if (epa) g$MAE_EPA, g$MAE, x$MAE[x$model == "M3"], g$MAE_local_M1)) }
 v <- src("us_to_uk"); y <- src("uk_swap"); US3 <- "Three US stations"
 cr <- rbind(data.frame(used_at = NAMES[f$site], fitted_at = "The other four US stations", days = f$n, method = lab[f$model], error = f$MAE),
   one(y, "Manchester to London", "London", "Manchester"), one(y, "London to Manchester", "Manchester", "London"), one(v, "ASCENT to London", "London", US3), one(v, "ASCENT to Manchester", "Manchester", US3),

@@ -48,3 +48,5 @@ The days of Table 6 of version 5.4: London 417, Manchester 441 (PurpleAir housin
 The UK reference is a FIDAS, whose own error may depend on size, and a calibration can only be as good as its reference. Growth is modeled, not measured. A null result says nothing about a laboratory-measured response.
 
 Anything added after results are seen is labelled ADDED.
+
+**ADDED 27 December 2026, after the results were known:** (a) the midpoints of row E now run from 0.05 um, not 0.15 um; (b) the daily averages of PurpleAir and the reference use only the hours that have particle sizes, at every site. The days are unchanged. Neither change moved any interval to or from zero.

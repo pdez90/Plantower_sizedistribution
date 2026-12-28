@@ -3,14 +3,18 @@
 #   Rscript run_all.R jpl v3          only the named stages (setup must have been run once)
 #   Rscript run_all.R from=v3         that stage and all later ones
 #   Rscript run_all.R comp2 tables start=figure1_sites.R   those stages, beginning at that script of the first one (to resume after a stop)
-# Stages: setup wu_boor jpl ascent comp1 original median v3 comp2 optics detection_humidity limit figure5 tm versions manchester london common_model small_particles optical_calibration figures_us_uk tables
+# Stages: setup tests wu_boor jpl ascent comp1 original median v3 comp2 optics detection_humidity limit figure5 tm versions manchester london common_model small_particles optical_calibration figures_us_uk tables
+# Stages that need data that are not here (NEED, below) are named with the reason. A run that starts part of the way, or a stage asked for by name, stops at once if an input is missing.
 # A script that fails is reported and the run stops, so that later results never rest on a missing step. Logs in logs/, times in logs/status_<stage>.csv
 if(!file.exists("run_all.R")) stop("Run this from the main folder of the repository"); Sys.setenv(LC_ALL="C") # one text and sorting convention for every script, whatever the computer uses
 UTF8 <- local({ old <- Sys.getlocale("LC_CTYPE"); on.exit(Sys.setlocale("LC_CTYPE",old)); for(l in c("en_US.UTF-8","C.UTF-8")) if(nzchar(suppressWarnings(Sys.setlocale("LC_CTYPE",l)))) return(paste0("LC_ALL=",l)); stop("This computer has neither en_US.UTF-8 nor C.UTF-8") }) # for scripts with symbols such as the micro sign
 a <- commandArgs(TRUE); O <- "ascent_purpleair/mechanism"
-source("config.R"); US <- file.exists("aim1_composition/output/connect_days.csv")||file.exists(RAW$purpleair) # US results at hand, or the data to make them
+source("config.R"); Sys.unsetenv(c("MR_OUT","SCAN_ZETA","TEST","NB","K3_TEST","DROP_MONITORS","SUFFIX","TAG","STATES","ROOT","TABLES","LONDON_WEATHER","MANCHESTER_WEATHER","MANCHESTER_TABLES")) # settings left over in the shell would change results; each script gets its own below
+US <- file.exists("aim1_composition/output/connect_days.csv")||file.exists(RAW$purpleair) # US results at hand, or the data to make them
 S <- list(); st <- function(stage,script,args="",env="",wd=".",log=NULL,also=NULL) S[[length(S)+1]] <<- list(stage=stage,script=script,args=args,env=env,wd=wd,log=log,also=also)
 st("setup","00_setup.R")
+## Tests of shared code: the calculation of light scattering against independent values, and the refitted intervals against ordinary least squares
+for(f in c("test_mie","test_refitted_rmse")) st("tests",paste0("tests/",f,".R"),env=UTF8)
 ## Published urban size distributions (Wu and Boor 2021)
 for(f in c("wu_boor_parse.R","wu_boor_response.R","wu_boor_extrapolation.R")) st("wu_boor",f,wd="wu_boor")
 ## JPL
@@ -57,21 +61,65 @@ st("manchester","run_all.R",env=UTF8,wd="manchester")
 ## London Honor Oak Park and Manchester: see london/README_london.md
 st("london","run_all_london.R",env=UTF8,wd="london")
 ## The same physical model at every site, and its transfer. Needs the size bins of the v3 stage (PurpleAir data)
-if(US) for(f in c("common_model","transfer_pairs")) st("common_model",paste0(f,".R"),args=c("..","../london","."),wd="common_model")
+for(f in c("common_model","transfer_pairs")) st("common_model",paste0(f,".R"),args=c("..","../london","."),wd="common_model")
 ## Effective response of the sensor to small particles. Needs the ASCENT stages (PurpleAir data), Manchester, London and the Table Mountain files
-if(US) st("small_particles","run_all.R",args=c("../london","../manchester","../ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds","../aim1_composition/output/connect_days.csv","../inputs/table_mountain","local_only","results"),env="OPENBLAS_NUM_THREADS=1",wd="small_particle_response")
+st("small_particles","run_all.R",args=c("../london","../manchester","../ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds","../aim1_composition/output/connect_days.csv","../inputs/table_mountain","local_only","results"),env="OPENBLAS_NUM_THREADS=1",wd="small_particle_response")
 ## Does a better optical response give a better calibration? Needs the ASCENT stages (PurpleAir data) and London
-if(US) st("optical_calibration","optical_response_to_calibration.R",args=c("../london","../ascent_optics_composition/local_only/ascent_size_bins_518_days.csv.gz","results"),env="OPENBLAS_NUM_THREADS=1",wd="optical_response_to_calibration")
+st("optical_calibration","optical_response_to_calibration.R",args=c("../london","../ascent_optics_composition/local_only/ascent_size_bins_518_days.csv.gz","results"),env="OPENBLAS_NUM_THREADS=1",wd="optical_response_to_calibration")
 ## Figures 1 to 6 and S7. The tables of Figure 1 need the ASCENT stages (PurpleAir data); without them the released tables are used
 if(US) st("figures_us_uk","figure_1_us_uk_data.R",args=c("..","../london","."),env=UTF8,wd="figures_us_uk")
 for(f in c("refitted_intervals","figure_1_us_uk","figure_S7_uk_sites","figures_2_3_4","figures_5_6_cross_site")) st("figures_us_uk",paste0(f,".R"),env=UTF8,wd="figures_us_uk")
 for(f in list.files("R","^[5-9][0-9]_.*R$")) st("tables",paste0("R/",f))
 
-al <- unique(vapply(S,`[[`,"","stage")); fr <- sub("from=","",grep("^from=",a,value=TRUE)); sk <- sub("start=","",grep("^start=",a,value=TRUE)); a <- a[!grepl("^start=",a)]; w <- if(length(fr)) al[match(fr,al):length(al)] else if(length(a)) a else al; stopifnot(all(w%in%al)); dir.create("logs",FALSE)
+## Main inputs of the stages, one per line: stage | file or folder | stage that makes it | for raw data, the name in config.R (the stage setup links it). Files that are in the repository are not listed
+NEED <- read.table(sep="|",strip.white=TRUE,col.names=c("stage","file","made_by","raw"),text="
+jpl | inputs/jpl_instruments | setup | jpl
+jpl | aim1_composition/spartan/FilterBased_ReconstrPM25_USPA.csv | |
+ascent | inputs/PurpleAir_EPA | setup | purpleair
+ascent | ascent_purpleair/downloads/ascent_L2 | setup | ascent_L2
+ascent | ascent_purpleair/downloads/epa_aqs | setup | epa_aqs
+comp1 | ascent_purpleair/output/merged_hourly.parquet | ascent |
+original | ascent_purpleair/output/merged_hourly.parquet | ascent |
+median | ascent_purpleair/mechanism/output/K3_size_bins_all_hours.rds | original |
+v3 | ascent_purpleair/mechanism/median_rule/output/kept_monitor_hours.rds | median |
+v3 | aim1_composition/output/connect_days.csv | comp1 |
+comp2 | ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds | v3 |
+comp2 | aim1_composition/output/connect_days.csv | comp1 |
+optics | ascent_purpleair/output/merged_hourly.parquet | ascent |
+optics | aim1_composition/output/connect_days.csv | comp1 |
+detection_humidity | ascent_optics_composition/local_only/hours.rds | optics |
+limit | inputs/jpl_instruments | setup | jpl
+figure5 | ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds | v3 |
+figure5 | ascent_optics_composition/local_only/hours.rds | optics |
+tm | inputs/table_mountain | setup | table_mountain
+versions | inputs/jpl_instruments | setup | jpl
+versions | ascent_purpleair/mechanism/primary_v3/output/kept_monitor_hours.rds | v3 |
+common_model | ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds | v3 |
+common_model | london/london_test_log.txt | london |
+small_particles | ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds | v3 |
+small_particles | aim1_composition/output/connect_days.csv | comp1 |
+small_particles | london/london_test_log.txt | london |
+small_particles | inputs/table_mountain | setup | table_mountain
+optical_calibration | ascent_optics_composition/local_only/ascent_size_bins_518_days.csv.gz | optics |
+optical_calibration | london/ascent_tables/ascent_daily.csv | london |")
+OPT <- c("common_model","small_particles","optical_calibration") # may be left out of a longer run: their released tables then stay as they are
+al <- unique(vapply(S,`[[`,"","stage")); fr <- sub("from=","",grep("^from=",a,value=TRUE)); sk <- sub("start=","",grep("^start=",a,value=TRUE)); named <- a[!grepl("^(start|from)=",a)]
+if(length(bad <- setdiff(c(fr,named),al))) stop("Unknown stage: ",paste(bad,collapse=", "),". Stages: ",paste(al,collapse=" "))
+w <- if(length(fr)) al[match(fr,al):length(al)] else if(length(named)) named else al
+## A missing input matters unless an earlier stage of this run makes it
+there <- function(i) { n <- NEED[i,]; file.exists(n$file)||(n$made_by%in%w[seq_len(match(n$stage,w)-1)]&&(!nzchar(n$raw)||file.exists(RAW[[n$raw]]))) }
+miss <- NEED[NEED$stage%in%w,]; miss <- miss[!vapply(as.integer(rownames(miss)),there,NA),]
+if(nrow(miss)) { say <- function(m) cat(sprintf("  %s: %s is missing%s\n",m$stage,m$file,ifelse(nzchar(m$raw),sprintf(" (raw data `%s` in config.R; then run the stage setup)",m$raw),ifelse(nzchar(m$made_by),sprintf(" (made by the stage %s)",m$made_by)," (see DATA_SOURCES.md)"))),sep="")
+  hard <- miss$stage%in%c(setdiff(w,OPT),fr,named); if(any(hard)) { cat("These stages cannot run:\n"); say(miss[hard,]); cat("Nothing was run. README.md says what can be rerun with this repository alone. Name those stages, or make the missing files first.\n"); quit(status=1) }
+  cat("Left out, because an input is missing:\n"); say(miss); w <- setdiff(w,miss$stage) }
+if(!US&&"figures_us_uk"%in%w) { cat("Left out: figure_1_us_uk_data.R of the stage figures_us_uk needs the ASCENT stages (PurpleAir data). The released tables of Figure 1 are used.\n"); S <- Filter(function(z) z$script!="figure_1_us_uk_data.R",S) }
+nmlog <- function(z) sprintf("%s_%s%s.log",z$stage,if(is.null(z$log)) tools::file_path_sans_ext(basename(z$script)) else z$log,if(nzchar(z$args[1])) paste0("_",gsub("[^A-Za-z0-9]","",basename(z$args[1]))) else "")
+if(length(sk)) { X <- Filter(function(z) z$stage==w[1],S); i <- match(sk,basename(vapply(X,`[[`,"","script"))); if(is.na(i)) stop("The stage ",w[1]," has no script ",sk); lg <- vapply(X[seq_len(i-1)],nmlog,""); if(any(o <- !file.exists(file.path("logs",lg)))) stop("start=",sk,": these scripts of the stage ",w[1]," come before it and have not been run here: ",paste(unique(basename(vapply(X[seq_len(i-1)][o],`[[`,"","script"))),collapse=", "),". Run the whole stage") }
+dir.create("logs",FALSE)
 bin <- file.path(R.home("bin"),"Rscript"); root <- getwd(); T0 <- Sys.time()
 for(g in w) { X <- Filter(function(z) z$stage==g,S); out <- NULL
   if(length(sk)&&g==w[1]) X <- X[match(sk,basename(vapply(X,`[[`,"","script"))):length(X)]
-  for(z in X) { setwd(root); lg <- file.path(root,"logs",sprintf("%s_%s%s.log",g,if(is.null(z$log)) tools::file_path_sans_ext(basename(z$script)) else z$log,if(nzchar(z$args[1])) paste0("_",gsub("[^A-Za-z0-9]","",basename(z$args[1]))) else "")); setwd(z$wd); t0 <- Sys.time()
+  for(z in X) { setwd(root); lg <- file.path(root,"logs",nmlog(z)); setwd(z$wd); t0 <- Sys.time()
     e <- z$env[nzchar(z$env)]; r <- system2(bin,c("--no-save","--no-restore","--no-init-file","--no-site-file",shQuote(z$script),shQuote(z$args[nzchar(z$args)])),stdout=lg,stderr=lg,env=e); setwd(root)
     if(!is.null(z$also)) file.copy(lg,z$also,overwrite=TRUE); m <- round(as.numeric(difftime(Sys.time(),t0,units="mins")),2); out <- rbind(out,data.frame(stage=g,script=z$script,args=paste(z$args,collapse=" "),minutes=m,exit=r)); write.csv(out,sprintf("logs/status_%s.csv",g),row.names=FALSE)
     cat(format(Sys.time(),"%H:%M:%S"),g,basename(z$script),z$args[1],m,"min",if(r) "FAILED" else "","\n"); if(r) { cat("Stopped. See",lg,"\n"); quit(status=1) } } }

@@ -27,7 +27,7 @@ install.packages(c("shiny", "bslib"))
 
 ## Run time
 
-A full run takes about 1.5 to 2.5 hours on a 16-core computer, depending on what else is running. `Rscript run_all.R from=v3` restarts at a stage. Each script runs in its own clean R session, and the run stops at the first failure.
+A full run takes about 1.5 to 2.5 hours on a 16-core computer, depending on what else is running. `Rscript run_all.R from=v3` restarts at a stage. If an input of a stage is missing, `run_all.R` names the file and the stage or data source it comes from, and either stops before running anything or says which stages it leaves out. Each script runs in its own clean R session, and the run stops at the first failure.
 
 ## What can be rerun
 
@@ -50,6 +50,7 @@ Results that others cannot repeat, because they need the JPL instrument files: T
 | Stage | What it does | Folder |
 |:--|:--|:--|
 | setup | Links the raw data, records file sizes, MD5 sums and package versions | `00_setup.R` |
+| tests | Checks the light-scattering function in every script against independent values, and the refitted intervals against ordinary least squares | `tests/` |
 | wu_boor | Published urban size distributions | `wu_boor/` |
 | jpl | JPL: daily files, size range, diameters, comparison of size instruments, filter composition | `R/01`, `R_analysis/` |
 | ascent | PurpleAir, EPA and ASCENT files to one hourly table. Leaves out failed humidity sensors (`ascent_purpleair/rh_sensor_plan.md`) | `ascent_purpleair/scripts/` |
@@ -74,7 +75,7 @@ Results that others cannot repeat, because they need the JPL instrument files: T
 
 `PAPER_NUMBERS.md` lists the file and the script behind every table and figure of the paper.
 
-Code that several scripts use is in its own file, which each script loads with `source()`. In `aim1_composition/` these are `composition_data.R`, `matched_days.R`, `held_out_months.R`, `flexible_models_functions.R`, `flexible_models_setup.R`, `paper_setup.R`, `simulation.R` and `explain_calibrate_figure.R`. The first line of each shared file says which scripts use it.
+Code that several scripts use is in its own file, which each script loads with `source()`. `R/refitted_rmse.R` gives the intervals in which all models are fitted again in every resample. In `aim1_composition/` these are `composition_data.R`, `matched_days.R`, `held_out_months.R`, `flexible_models_functions.R`, `flexible_models_setup.R`, `paper_setup.R`, `simulation.R` and `explain_calibrate_figure.R`. The first line of each shared file says which scripts use it.
 
 Plans written before the results were known are in `ascent_purpleair/mechanism/analysis_plan.md`, `ascent_optics_composition/plan.md`, `detection_limit_check/plan.md`, `figure5_check/plan_ambient_check.md`, `detection_humidity/plan.md`, `detection_humidity/plan_two_by_two.md`, `ascent_purpleair/rh_sensor_plan.md`, `ascent_purpleair/humidity_scenarios_plan.md`, `common_model/plan_common_model.md`, `small_particle_response/plan.md`, `optical_response_to_calibration/plan.md` and `table_mountain/plan.md`.
 
@@ -116,8 +117,9 @@ The small-particle analysis reads one file with the ASCENT size bins of 518 stat
 
 - Every script that draws random numbers sets its own seed.
 - Parallel simulations repeat exactly only with the same number of cores, so this is fixed in the scripts at 14 (6 in `wu_boor_extrapolation.R`). A computer with fewer cores gives the same results more slowly.
+- **Two kinds of interval.** Tables that compare models by their error in excluded months give both. In columns ending `_refit_lo` and `_refit_hi` every model is fitted again in each of 2,000 resamples of weeks. The paper uses these. In columns ending `_fixed_lo` and `_fixed_hi` the predictions of the excluded months are kept and only the weeks are resampled. They are narrower, because they leave out the uncertainty of the fitted coefficients. Figure S1 (A to D) and Table S18 use 1,000 and 500 resamples, because their models take longer to fit. Table S18 has the narrower intervals in its last three columns.
 - `run_all.R` fixes the text and sorting convention, so results do not depend on the language settings of the computer. It needs the UTF-8 setting `en_US.UTF-8` or, where that is missing, `C.UTF-8`.
-- The tables in `small_particle_response/results/` were made on Linux. On macOS the estimates are the same. The limits of the intervals differ, because the resampling draws differ between systems: by less than 0.01 for the error reductions, by one step of 0.005 um for midpoints, and by more for the shares of the attenuation removed (`dry_share_of_attenuation_removed.csv`), where some single-site intervals are very wide. In that file, the row for Look Rock at 75% humidity and a hygroscopicity (kappa) of 0.35 is unstable, and it widens the interval of "All (5 places)" in the same case. These two should not be quoted.
+- The tables in `small_particle_response/results/` were made on macOS. On Linux the estimates are the same. The limits of the intervals can differ slightly, because the resampling draws differ between systems. In `dry_share_of_attenuation_removed.csv` some single-site intervals are very wide. The row for Look Rock at 75% humidity and a hygroscopicity (kappa) of 0.35 is unstable, and it widens the interval of "All (5 places)" in the same case. These two should not be quoted.
 - The London and common-model tables were made from a copy of the Manchester tables with fewer digits. A rerun from `manchester/` gives the same results after rounding: the differences are about 0.00001 or less.
 - One value of Table S37 (`tables/si_extrapurban.csv`, method B2) differs in the last digit: -0.7 on macOS, as in the paper, and -0.8 on Linux (-0.747 and -0.754 in `wu_boor/`). The interval is the same.
 - Lettering in the figures depends on the fonts of the computer.

@@ -2,6 +2,9 @@
 #   A: Figure 5 attenuation, no growth    B: no attenuation, no growth    C: attenuation, growth at laser RH    D: no attenuation, growth at laser RH
 # Laser RH: dew point unchanged, air 4.8 C (or 3.2 C) warmer than outdoors (Ouimette 2026, Sensors 26, 7353). Outdoor temperature = PurpleAir housing temperature - 2.7 C (Malings et al. 2020).
 # Uses objects from steps 3 and 4: A, HL, XL, DL, qsca, TF, LO, HI, MET, lomo, r2, lon_comp, draws, q95, show. Writes london_attenuation_and_water_uptake.csv
+# Two 95% intervals for every difference, from the same 2,000 resamples of weeks. *_refit_lo and *_refit_hi: the four models fitted again in every resample; the paper uses these.
+#   *_fixed_lo and *_fixed_hi: predictions of the excluded months kept fixed; narrower, for comparison. See ../R/refitted_rmse.R.
+source("../R/refitted_rmse.R")
 HOUSING<-2.7
 es<-function(t) 6.112*exp(17.62*t/(243.12+t))                                   # Magnus, hPa
 rh_laser<-function(rh,th,dT) pmin(rh*es(th)/es(th-HOUSING+dT),100)              # rh and th as measured in the housing; dT = laser minus outdoors
@@ -22,11 +25,11 @@ grown<-function(rh=NULL,k=KL,sample=0){n<-nrow(h7); if(is.null(rh)){g<-gd<-rep(1
 dry<-grown()
 two<-function(case,gr,keep=function(d) rep(TRUE,length(d)),k=KL){d<-cbind(h7[,.(day,pa,rh,temp)],A=dry$S[,1],B=dry$S[,2],C=gr$S[,1],D=gr$S[,2]); d<-d[,lapply(.SD,mean),by=day]; d<-d[keep(day)]
   d[,`:=`(rh2=rh^2,mon=format(day,"%Y-%m"),wk=as.integer(floor((as.integer(day)-4)/7)))]; setorder(d,day); y<-log(d$pa); M<-c("A","B","C","D")
-  E<-sapply(M,function(m){z<-copy(d); set(z,j="q",value=log(d[[m]])); lomo(z,y,c("q",MET))}); f<-function(i){r<-sqrt(colMeans(E[i,,drop=FALSE]^2)); r<-unname(r); c(BA=r[2]-r[1],CA=r[3]-r[1],DB=r[4]-r[2],DC=r[4]-r[3],inter=(r[4]-r[3])-(r[2]-r[1]),CB=r[3]-r[2])}
-  e<-f(seq_len(nrow(d))); b<-vapply(draws(d,1),f,numeric(6)); ci<-apply(b,1,q95); hh<-keep(h7$day)
+  E<-sapply(M,function(m){z<-copy(d); set(z,j="q",value=log(d[[m]])); lomo(z,y,c("q",MET))}); f<-function(r){r<-unname(r); c(BA=r[2]-r[1],CA=r[3]-r[1],DB=r[4]-r[2],DC=r[4]-r[3],inter=(r[4]-r[3])-(r[2]-r[1]),CB=r[3]-r[2])}
+  R7<-refitted_rmse(cbind(1,as.matrix(d[,..MET])),log(as.matrix(d[,..M])),y,d$mon,d$wk,week_draws(d$wk,NB,1)); stopifnot(abs(R7$est-sqrt(colMeans(E^2)))<1e-9); e<-f(R7$est); ci<-lapply(R7[c("refit","fixed")],function(b) apply(apply(b,1,f),1,q95r)); hh<-keep(h7$day)
   o<-data.table(case=case,days=nrow(d),months=uniqueN(d$mon),kappa=k,median_growth=median(gr$g[hh]),growth_p95=unname(quantile(gr$g[hh],.95)),median_rh=median(gr$rh[hh]))
   for(m in M) set(o,j=paste0("R2_",m),value=r2(E[,m],y)); for(m in M) set(o,j=paste0("RMSE_",m),value=sqrt(mean(E[,m]^2)))
-  for(n in names(e)) {set(o,j=n,value=e[[n]]); set(o,j=paste0(n,"_lo"),value=ci[1,n]); set(o,j=paste0(n,"_hi"),value=ci[2,n])}; o}
+  for(n in names(e)) {set(o,j=n,value=e[[n]]); for(w in names(ci)) {set(o,j=paste0(n,"_",w,"_lo"),value=ci[[w]][1,n]); set(o,j=paste0(n,"_",w,"_hi"),value=ci[[w]][2,n])}}; set(o,j="resamples_not_fitted",value=R7$failed); o}
 r48<-rh_laser(h7$rh,h7$temp,4.8); r32<-rh_laser(h7$rh,h7$temp,3.2); r0<-rh_laser(h7$rh,h7$temp,0); main<-grown(r48)
 W7<-list(two("Main: laser 4.8 C warmer",main),two("Laser 3.2 C warmer",grown(r32)),two("Growth at outdoor RH",grown(r0)),two("kappa 0.267 (Manchester)",grown(r48,.267),k=.267),two("kappa, sulfate scaled",grown(r48,KS),k=KS))
 for(s in c(30,40,50)) W7<-c(W7,list(two(paste0("SMPS sample at ",s,"% RH"),grown(r48,sample=s))))

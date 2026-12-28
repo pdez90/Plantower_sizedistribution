@@ -21,7 +21,7 @@ m[,bc:=fifelse(bc_qc%in%1|(bc_qc%in%3&bc_flag%in%"644A"),bc6_STP_ng_m3/1000,NA_r
 for(e in c("Al","Si","Ca","Fe","Ti")) set(m,j=paste0("el_",e),value=el(e))
 cat("\n== Share of hours with each crustal element (qc 1)\n"); print(m[,lapply(.SD,function(x) round(mean(!is.na(x)),2)),by=site,.SDcols=patterns("^el_")])
 cat("\n== Median crustal elements, ug/m3\n"); print(m[,lapply(.SD,function(x) signif(median(x,na.rm=TRUE),2)),by=site,.SDcols=patterns("^el_")])
-# Dust from Ca, Fe and Ti only (IMPROVE factors, scaled for the missing Al and Si), so that the definition is the same at every site
+# Dust from Ca, Fe and Ti only (as oxides, with the IMPROVE factors). Al and Si are missing at some sites and are not made up for, so this is less than all dust, so that the definition is the same at every site
 m[,dust:=(1.63*el_Ca+2.42*el_Fe+1.94*el_Ti)]
 
 daily <- function(d,rh,tc,min_hours=18,min_pm=1) {   # one value per site-hour first, then days

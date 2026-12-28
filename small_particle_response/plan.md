@@ -56,6 +56,13 @@ Common midpoint near 0.22: response extends below our reading of Figure 5. Near 
 
 ---
 
+# Changes made on 27 December 2026, after all results were known
+
+- **Midpoints** now run from 0.05 to 0.32 um, not from 0.15. The lowest value tested before, 0.15 um, was the best or inside the range at several sites, so the lower end of the range could not be read. An estimate of 0.05 means "0.05 or lower", which is close to no attenuation.
+- **Intervals** come in two kinds, from the same 2,000 resamples of weeks (5,000 before). `refit_lo` and `refit_hi`: all models fitted again in every resample; the paper uses these. `fixed_lo` and `fixed_hi`: predictions of the excluded months kept, as planned below; they are narrower. A midpoint chosen earlier (points 3 and 4 of the scoring) is kept in the resamples. In the simulations the bounds still keep the predictions fixed.
+
+---
+
 # Second round, written 27 December 2026 before anything in it was scored
 
 Exploratory. Known beforehand: everything in `results/` above, and the number of hours, days and weeks in each humidity and composition category (counted before this plan to see what is feasible). No error, gain or midpoint by category had been calculated.
