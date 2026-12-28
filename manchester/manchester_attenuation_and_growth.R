@@ -1,4 +1,4 @@
-# Two-by-two: attenuation below 0.30 um (Figure 5-informed, or none) x water uptake (none, or at the humidity where the PMS5003 detects particles).
+# Two-by-two: attenuation below 0.30 um (default optical model, or none) x water uptake (none, or at the humidity where the PMS5003 detects particles).
 # A: attenuation, no growth. B: no attenuation, no growth. C: attenuation, growth. D: no attenuation, growth.
 # Laser humidity: outdoor temperature + 4.8 C (3.2 C as sensitivity) with the dew point kept (Ouimette 2026, Sensors 26, 7353).
 # Run from this folder after manchester_followup_checks.R: Rscript manchester_attenuation_and_growth.R

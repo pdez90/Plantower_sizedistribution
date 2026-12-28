@@ -1,55 +1,55 @@
 place,measure,row,value,change_from_M1,M1_lo,M1_hi,change_from_A,A_lo,A_hi
 ASCENT: other two stations to Rubidoux,"MAE, transferred calibration",M1: no optical term,3.6207,0,0,0,-0.085556,-0.2319,0.014377
-ASCENT: other two stations to Rubidoux,"MAE, transferred calibration",A: Figure 5-informed,3.7062,0.085556,-0.014377,0.2319,0,0,0
+ASCENT: other two stations to Rubidoux,"MAE, transferred calibration",A: default optical model,3.7062,0.085556,-0.014377,0.2319,0,0,0
 ASCENT: other two stations to Rubidoux,"MAE, transferred calibration",B: no additional attenuation,3.6505,0.029808,-0.037645,0.1195,-0.055748,-0.12333,-0.0056965
 ASCENT: other two stations to Rubidoux,"MAE, transferred calibration",C: growth,3.7168,0.09615,-0.0054272,0.24296,0.010593,-0.016556,0.038512
 ASCENT: other two stations to Rubidoux,"MAE, transferred calibration","D: growth, no additional attenuation",3.6613,0.040599,-0.020569,0.1393,-0.044957,-0.12184,0.0048018
 ASCENT: other two stations to Rubidoux,"MAE, transferred calibration","E: estimated attenuation, with growth",3.6607,0.040079,-0.023762,0.1405,-0.045478,-0.11609,0.00063771
 ASCENT: other two stations to Rubidoux,"MAE, transferred calibration","E0: estimated attenuation, sizes as reported",3.6462,0.025567,-0.045734,0.1138,-0.059989,-0.12849,-0.0075562
 ASCENT: other two stations to Look Rock,"MAE, transferred calibration",M1: no optical term,1.8798,0,0,0,0.017477,-0.016358,0.056022
-ASCENT: other two stations to Look Rock,"MAE, transferred calibration",A: Figure 5-informed,1.8623,-0.017477,-0.056022,0.016358,0,0,0
+ASCENT: other two stations to Look Rock,"MAE, transferred calibration",A: default optical model,1.8623,-0.017477,-0.056022,0.016358,0,0,0
 ASCENT: other two stations to Look Rock,"MAE, transferred calibration",B: no additional attenuation,1.8908,0.011034,-0.022703,0.049569,0.028511,0.00052072,0.053041
 ASCENT: other two stations to Look Rock,"MAE, transferred calibration",C: growth,1.8762,-0.0035815,-0.043096,0.03458,0.013895,-0.0024608,0.027796
 ASCENT: other two stations to Look Rock,"MAE, transferred calibration","D: growth, no additional attenuation",1.9097,0.02991,-0.0086722,0.078903,0.047386,0.0045327,0.082722
 ASCENT: other two stations to Look Rock,"MAE, transferred calibration","E: estimated attenuation, with growth",1.9063,0.026445,-0.01203,0.074294,0.043921,0.0037109,0.077446
 ASCENT: other two stations to Look Rock,"MAE, transferred calibration","E0: estimated attenuation, sizes as reported",1.891,0.011179,-0.023168,0.050015,0.028656,2.2705e-05,0.052299
 ASCENT: other two stations to South DeKalb,"MAE, transferred calibration",M1: no optical term,1.6914,0,0,0,-0.084036,-0.30179,0.032857
-ASCENT: other two stations to South DeKalb,"MAE, transferred calibration",A: Figure 5-informed,1.7755,0.084036,-0.032857,0.30179,0,0,0
+ASCENT: other two stations to South DeKalb,"MAE, transferred calibration",A: default optical model,1.7755,0.084036,-0.032857,0.30179,0,0,0
 ASCENT: other two stations to South DeKalb,"MAE, transferred calibration",B: no additional attenuation,1.7329,0.041499,-0.044575,0.22325,-0.042537,-0.11759,0.0053449
 ASCENT: other two stations to South DeKalb,"MAE, transferred calibration",C: growth,1.8875,0.1961,0.0242,0.47644,0.11206,0.045955,0.18373
 ASCENT: other two stations to South DeKalb,"MAE, transferred calibration","D: growth, no additional attenuation",1.8429,0.15147,0.0097275,0.40981,0.067429,0.0023917,0.15357
 ASCENT: other two stations to South DeKalb,"MAE, transferred calibration","E: estimated attenuation, with growth",1.838,0.14661,0.0072317,0.40713,0.06257,0.00039635,0.14595
 ASCENT: other two stations to South DeKalb,"MAE, transferred calibration","E0: estimated attenuation, sizes as reported",1.7313,0.039845,-0.048186,0.22438,-0.044192,-0.11837,0.0037464
 ASCENT to London,"MAE, transferred calibration",M1: no optical term,1.7402,0,0,0,0.02136,-0.040943,0.079234
-ASCENT to London,"MAE, transferred calibration",A: Figure 5-informed,1.7189,-0.02136,-0.079234,0.040943,0,0,0
+ASCENT to London,"MAE, transferred calibration",A: default optical model,1.7189,-0.02136,-0.079234,0.040943,0,0,0
 ASCENT to London,"MAE, transferred calibration",B: no additional attenuation,1.7255,-0.014718,-0.056907,0.035942,0.0066423,-0.013401,0.025921
 ASCENT to London,"MAE, transferred calibration",C: growth,1.7045,-0.035725,-0.093611,0.017971,-0.014364,-0.031922,0.00063369
 ASCENT to London,"MAE, transferred calibration","D: growth, no additional attenuation",1.7182,-0.022065,-0.06531,0.017669,-0.00070444,-0.031051,0.027509
 ASCENT to London,"MAE, transferred calibration","E: estimated attenuation, with growth",1.7142,-0.026021,-0.072266,0.017974,-0.0046606,-0.032448,0.021521
 ASCENT to London,"MAE, transferred calibration","E0: estimated attenuation, sizes as reported",1.7241,-0.016179,-0.060819,0.036061,0.0051813,-0.013633,0.023512
 ASCENT to Manchester,"MAE, transferred calibration",M1: no optical term,1.5313,0,0,0,-0.007108,-0.092744,0.065754
-ASCENT to Manchester,"MAE, transferred calibration",A: Figure 5-informed,1.5384,0.007108,-0.065754,0.092744,0,0,0
+ASCENT to Manchester,"MAE, transferred calibration",A: default optical model,1.5384,0.007108,-0.065754,0.092744,0,0,0
 ASCENT to Manchester,"MAE, transferred calibration",B: no additional attenuation,1.526,-0.0053464,-0.062119,0.067833,-0.012454,-0.03559,0.013148
 ASCENT to Manchester,"MAE, transferred calibration",C: growth,1.5224,-0.0089345,-0.077907,0.063638,-0.016043,-0.03509,-0.002775
 ASCENT to Manchester,"MAE, transferred calibration","D: growth, no additional attenuation",1.516,-0.015263,-0.066996,0.040476,-0.022371,-0.059994,0.016106
 ASCENT to Manchester,"MAE, transferred calibration","E: estimated attenuation, with growth",1.5164,-0.01494,-0.071018,0.045845,-0.022048,-0.055805,0.011071
 ASCENT to Manchester,"MAE, transferred calibration","E0: estimated attenuation, sizes as reported",1.5265,-0.004838,-0.063641,0.069683,-0.011946,-0.03426,0.011056
 Manchester to London,"MAE, transferred calibration",M1: no optical term,1.6931,0,0,0,-0.0075111,-0.20181,0.1181
-Manchester to London,"MAE, transferred calibration",A: Figure 5-informed,1.7006,0.0075111,-0.1181,0.20181,0,0,0
+Manchester to London,"MAE, transferred calibration",A: default optical model,1.7006,0.0075111,-0.1181,0.20181,0,0,0
 Manchester to London,"MAE, transferred calibration",B: no additional attenuation,1.6896,-0.0035075,-0.095089,0.13354,-0.011019,-0.073906,0.034869
 Manchester to London,"MAE, transferred calibration",C: growth,1.6927,-0.00032321,-0.083286,0.12239,-0.0078343,-0.081418,0.046426
 Manchester to London,"MAE, transferred calibration","D: growth, no additional attenuation",1.6855,-0.0075975,-0.069688,0.081319,-0.015109,-0.12674,0.068499
 Manchester to London,"MAE, transferred calibration","E: estimated attenuation, with growth",1.6867,-0.0063335,-0.065158,0.087516,-0.013845,-0.12168,0.070859
 Manchester to London,"MAE, transferred calibration","E0: estimated attenuation, sizes as reported",1.6895,-0.0035569,-0.092029,0.13222,-0.011068,-0.076782,0.037306
 London to Manchester,"MAE, transferred calibration",M1: no optical term,1.3864,0,0,0,-0.00024148,-0.085664,0.026084
-London to Manchester,"MAE, transferred calibration",A: Figure 5-informed,1.3866,0.00024148,-0.026084,0.085664,0,0,0
+London to Manchester,"MAE, transferred calibration",A: default optical model,1.3866,0.00024148,-0.026084,0.085664,0,0,0
 London to Manchester,"MAE, transferred calibration",B: no additional attenuation,1.387,0.00059279,-0.02131,0.080624,0.00035131,-0.016659,0.013534
 London to Manchester,"MAE, transferred calibration",C: growth,1.3884,0.0020024,-0.02149,0.084228,0.0017609,-0.039883,0.034281
 London to Manchester,"MAE, transferred calibration","D: growth, no additional attenuation",1.3867,0.00036202,-0.022683,0.072201,0.00012054,-0.040604,0.028512
 London to Manchester,"MAE, transferred calibration","E: estimated attenuation, with growth",1.3867,0.00036211,-0.02254,0.071059,0.00012062,-0.040984,0.028879
 London to Manchester,"MAE, transferred calibration","E0: estimated attenuation, sizes as reported",1.3869,0.00053516,-0.021501,0.081148,0.00029367,-0.018131,0.014454
 "ASCENT: each station from the other two, mean","MAE, transferred calibration",M1: no optical term,2.3973,0,0,0,-0.050705,-0.13559,0.0049971
-"ASCENT: each station from the other two, mean","MAE, transferred calibration",A: Figure 5-informed,2.448,0.050705,-0.0049971,0.13559,0,0,0
+"ASCENT: each station from the other two, mean","MAE, transferred calibration",A: default optical model,2.448,0.050705,-0.0049971,0.13559,0,0,0
 "ASCENT: each station from the other two, mean","MAE, transferred calibration",B: no additional attenuation,2.4247,0.027447,-0.013705,0.094122,-0.023258,-0.057457,0.00096952
 "ASCENT: each station from the other two, mean","MAE, transferred calibration",C: growth,2.4935,0.096222,0.024637,0.19875,0.045517,0.019842,0.069576
 "ASCENT: each station from the other two, mean","MAE, transferred calibration","D: growth, no additional attenuation",2.4713,0.073991,0.015793,0.16868,0.023286,-0.012562,0.058627

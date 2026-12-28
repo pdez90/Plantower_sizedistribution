@@ -1,4 +1,4 @@
-# Figures S1, S2, S3, S4 and S6 of the paper (version 6.7.2). Every value is read from existing output tables; no model is refitted.
+# Figures S1, S2, S3, S4 and S6 of the paper (version 7.2). Every value is read from existing output tables; no model is refitted.
 # Run in a folder holding the CSV files named below and pms5003_response.R:  LC_ALL=C.UTF-8 Rscript figures_S1_to_S6.R
 suppressMessages({library(data.table); library(ggplot2); library(grid)})
 source("pms5003_response.R")
@@ -16,14 +16,14 @@ CO <- setNames(c(OR, BL, GY), MM); SHP <- setNames(c(16, 17, 15), MM)
 
 ## Response function table and Figure S6
 amb <- pms_model(D = exp(seq(log(0.05), log(12), length.out = 400)))
-W1 <- "Figure 5-informed response (primary)"; W2 <- "Equation 16-based response"
+W1 <- "Default response (primary)"; W2 <- "Equation 16-based response"
 d <- exp(seq(log(.1), log(2.5), length.out = 500))
 cv <- rbind(data.table(d, r = amb$scattering(d) * eff_table1(d) * det_fig5(d), v = W1), data.table(d, r = amb$scattering(d) * eff_eq16(d), v = W2))[, v := factor(v, c(W1, W2))]
 p2a <- ggplot(cv, aes(d, r, colour = v, linetype = v)) + annotate("segment", x = c(.1, .25), xend = c(.81, 2.5), y = c(5.4, 6.5), yend = c(5.4, 6.5), linewidth = 1, colour = "grey45") + annotate("text", x = c(.1, .25), y = c(5.8, 6.9), label = c("ASCENT SMPS (from 0.013 \u00b5m)", "JPL GRIMM"), hjust = 0, size = 2.8) +
   geom_line(linewidth = .8) + scale_x_log10(breaks = c(.1, .2, .3, .5, 1, 2.5)) + scale_colour_manual(values = c(BL, OR)) + scale_linetype_manual(values = c("solid", "22")) + scale_y_continuous(limits = c(0, 7.1), breaks = 0:5) +
   labs(x = "Particle diameter (\u00b5m)", y = "Optical response per particle volume (\u00b5m\u207b\u00b9)", colour = NULL, linetype = NULL, title = "A  Optical response functions of the PMS5003") + TH + guides(colour = guide_legend(nrow = 2), linetype = guide_legend(nrow = 2))
 v <- fread("04_versions_r2.csv")[site %in% S3 & measure %in% c("V3", "V1", "mmd", "smd")]
-lm4 <- c(V3 = "R, Figure 5-informed response (primary)", V1 = "R, Equation 16-based response", mmd = "Mass median diameter", smd = "Sauter mean diameter")
+lm4 <- c(V3 = "R, default response (primary)", V1 = "R, Equation 16-based response", mmd = "Mass median diameter", smd = "Sauter mean diameter")
 v[, m := factor(lm4[measure], lm4)]; v[, y := 4 - match(site, S3) + c(.27, .09, -.09, -.27)[as.integer(m)]]
 p2b <- ggplot(v, aes(R2, y, colour = m, shape = m)) + geom_linerange(aes(xmin = R2_lo, xmax = R2_hi), linewidth = .6) + geom_point(size = 2, fill = "white") + scale_colour_manual(values = c(BL, OR, "grey45", "grey45")) + scale_shape_manual(values = c(16, 21, 17, 0)) +
   scale_y_continuous(breaks = 3:1, labels = paste0(NM[S3], "\n(", c(311, 218, 261), " days)"), limits = c(.5, 3.5)) + scale_x_continuous(limits = c(0, .75), expand = expansion(c(.01, .02))) + labs(x = "Variation in daily PurpleAir/reference ratio explained (R\u00b2)", y = NULL, colour = NULL, shape = NULL, title = "B  Association with PurpleAir/reference ratio") + TH + guides(colour = guide_legend(nrow = 4), shape = guide_legend(nrow = 4))
@@ -65,7 +65,7 @@ rn <- c("Idealized, error-free" = "Idealized optical response, error-free measur
 key <- c("Published response, all measured" = "Idealized, error-free", "  but particles above 0.81 \u00b5m missed" = "omitted", "  but noisy size and composition data" = "aerosol", "  but 10% reference noise" = "reference", "  with all three limits" = "combined", "Response fitted at each site" = "observed sensitivity", "Observed" = "Observed")
 C1 <- fread("fig4_panel_c.csv", strip.white = FALSE)[row %in% names(key)][, .(k = key[row], est, lo, hi, version)]
 XS <- fread("fig_extra_simulations.csv")[case == "Theory, link to PM2.5 removed" & stat == "MAE cut, mean", .(k = "removed", est = median, lo, hi, version)]; stopifnot(nrow(XS) == 2)
-C1 <- rbind(C1, XS); C1[, `:=`(yy = 9 - match(k, names(rn)) + fifelse(version == "V3", .15, -.15), vv = factor(version, c("V3", "V1"), c("Figure 5-informed response (primary)", "Equation 16-based response")))]; stopifnot(nrow(C1) == 16)
+C1 <- rbind(C1, XS); C1[, `:=`(yy = 9 - match(k, names(rn)) + fifelse(version == "V3", .15, -.15), vv = factor(version, c("V3", "V1"), c("Default response (primary)", "Equation 16-based response")))]; stopifnot(nrow(C1) == 16)
 pC <- ggplot(C1, aes(est, yy, shape = vv, colour = vv)) + annotate("rect", xmin = -Inf, xmax = Inf, ymin = .5, ymax = 1.5, fill = "grey92") + geom_vline(xintercept = 0, colour = "grey45", linewidth = .4) + geom_linerange(aes(xmin = lo, xmax = hi), linewidth = .6) + geom_point(size = 2, fill = "white") + scale_shape_manual(values = c(16, 21)) + scale_colour_manual(values = c(BL, OR)) +
   scale_y_continuous(breaks = 8:1, labels = rn, limits = c(.5, 8.5), expand = c(0, 0)) + scale_x_continuous(labels = function(v) mn(sprintf("%.1f", v))) + labs(x = paste("Reduction in calibration MAE from adding modeled optical response", mu3), y = NULL, shape = NULL, colour = NULL, title = "C  Simulated and observed reduction in MAE, excluded months") + TH + theme(axis.text.y = element_text(hjust = 0), plot.margin = margin(5, 9, 5, 5), plot.title.position = "plot")
 gA <- ggplotGrob(pA); gB <- ggplotGrob(pB); gB$heights <- gA$heights

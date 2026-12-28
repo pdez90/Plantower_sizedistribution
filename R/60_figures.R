@@ -1,4 +1,4 @@
-# Figures S1 to S6 of the paper (version 6.7.2). Figures 1 to 6 and S7 are drawn in figures_us_uk/. The input tables are copied here from this folder's own outputs.
+# Figures S1 to S6 of the paper (version 7.2). Figures 1 to 5, S7 and S8 are drawn in figures_us_uk/. The input tables are copied here from this folder's own outputs.
 # The axis of Figure S3 starts at -86, so that every interval is drawn.
 for(l in c("en_US.UTF-8","C.UTF-8")) if(nzchar(suppressWarnings(Sys.setlocale("LC_ALL",l)))) break; M <- "ascent_purpleair/mechanism/primary_v3/output"; A <- "aim1_composition/output"
 f <- c("R_analysis/pms5003_response.R",file.path(M,"04_versions_r2.csv"),file.path(A,c("connect_gains.csv","fu_C_paired_intervals.csv","fig_components.csv","fig4_panel_c.csv","fig_extra_simulations.csv")),"wu_boor/wu_boor_city_values.csv","R_analysis/jpl_diameter_scenarios.csv")

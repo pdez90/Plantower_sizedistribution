@@ -1,6 +1,6 @@
-# Figures 5 and 6 of the paper: measurement bias, calibration and transfer across ASCENT, Manchester and London.
+# Figures 2 and 3 of the paper: measurement bias, calibration and transfer across ASCENT, Manchester and London.
 # UK values are read from the result tables of the London and Manchester analyses.
-# ASCENT values are read from nested_refitted_intervals.csv (Figure 5) and transfer_scores.csv (Figure 6).
+# ASCENT values are read from nested_refitted_intervals.csv (Figure 2) and transfer_scores.csv (Figure 3).
 suppressMessages({library(ggplot2); library(grid)})
 args <- commandArgs(trailingOnly = TRUE)
 uk_dir <- if (length(args) >= 1) args[1] else "../london"
@@ -11,7 +11,7 @@ cm <- read.csv(file.path(uk_dir, "london_composition_models.csv"), check.names =
 tr <- read.csv(file.path(uk_dir, "london_transfer.csv"), check.names = FALSE)
 au <- read.csv(file.path(uk_dir, "ascent_to_uk.csv"), check.names = FALSE)
 
-# ---------------- Figure 5
+# ---------------- Figure 2
 # London and Manchester: estimates and refitted 95% intervals of london_composition_models.csv (2,000 resamples of weeks).
 uk <- cm[cm$case %in% c("London, main", "Manchester, same terms") & cm$model != "M1", ]
 uk$site <- ifelse(uk$case == "London, main", "London (417 days)", "Manchester (441 days)")
@@ -28,7 +28,7 @@ f4 <- rbind(
 f4$site <- factor(f4$site, levels = rev(c("ASCENT (533 station-days)", "Manchester (441 days)", "London (417 days)")))
 f4$model <- factor(f4$model, levels = c("M4", "M3", "M2"),
                    labels = c("Size and composition (M4)", "Composition (M3)", "Size (M2)"))
-write.csv(f4, file.path(out_dir, "figure_5_values.csv"), row.names = FALSE)
+write.csv(f4, file.path(out_dir, "figure_2_values.csv"), row.names = FALSE)
 th <- theme_classic(base_size = 9) + theme(axis.text = element_text(colour = "black", size = 8),
   legend.position = "bottom", legend.title = element_blank(), plot.title = element_text(size = 9),
   panel.grid.major.x = element_line(colour = "grey90", linewidth = 0.3))
@@ -44,9 +44,9 @@ p4 <- ggplot(f4, aes(est, site, colour = model, shape = model)) +
   scale_colour_manual(values = cols, breaks = names(cols)) + scale_shape_manual(values = shp, breaks = names(cols)) +
   labs(x = NULL, y = NULL) + th +
   theme(strip.background = element_blank(), strip.text = element_text(hjust = 0, size = 8.5), panel.spacing = unit(14, "pt"))
-ggsave(file.path(out_dir, "figure5.png"), p4, width = 7.2, height = 3.2, dpi = 400)
+ggsave(file.path(out_dir, "figure2.png"), p4, width = 7.2, height = 3.2, dpi = 400)
 
-# ---------------- Figure 6
+# ---------------- Figure 3
 ts <- read.csv(file.path(us_dir, "transfer_scores.csv"), check.names = FALSE)
 ts <- ts[ts$set %in% c("Main", "JPL outside test"), ]
 ks <- c("EPA correction" = "EPA correction", "+ humidity, temp." = "Transferred, baseline (M1)", "+ core composition" = "Transferred, with composition (M3)")
@@ -78,7 +78,7 @@ f5 <- f5[!(f5$kind == "EPA correction" & grepl("^ASCENT without|^Manchester to|^
 f5$target <- factor(f5$target, levels = rev(unique(c(us$target[1:6], ukp$target))))
 kl <- c("Local baseline (M1)", "Transferred, baseline (M1)", "Transferred, with composition (M3)", "EPA correction")
 f5$kind <- factor(f5$kind, levels = kl)
-write.csv(f5, file.path(out_dir, "figure_6_values.csv"), row.names = FALSE)
+write.csv(f5, file.path(out_dir, "figure_3_values.csv"), row.names = FALSE)
 p5 <- ggplot(f5, aes(MAE, target, colour = kind, shape = kind)) +
   geom_point(size = 2.2, stroke = 0.8) +
   facet_wrap(~panel, ncol = 1, scales = "free_y") +
@@ -89,5 +89,5 @@ p5 <- ggplot(f5, aes(MAE, target, colour = kind, shape = kind)) +
   theme(strip.background = element_blank(), strip.text = element_text(hjust = 0, size = 9),
         panel.grid.major.y = element_line(colour = "grey92", linewidth = 0.3)) +
   guides(colour = guide_legend(nrow = 2), shape = guide_legend(nrow = 2))
-ggsave(file.path(out_dir, "figure6.png"), p5, width = 7.2, height = 5.2, dpi = 400)
+ggsave(file.path(out_dir, "figure3.png"), p5, width = 7.2, height = 5.2, dpi = 400)
 

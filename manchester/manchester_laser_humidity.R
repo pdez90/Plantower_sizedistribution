@@ -20,7 +20,7 @@ signals <- function(Hc, X, D, keep) { for (v in names(vers)) { g <- if (is.na(ve
 score <- function(d, lab) { y <- log(d$pa); vs <- c(outer(c("S5_", "S16_"), names(vers), paste0)); E <- sapply(vs, function(v) { x <- copy(d); x[, q := log(get(v))]; lomo(x, y, c("q", met)) })
   w <- wkdraw(d); ci <- function(a, b) { bt <- vapply(w, function(j) rm(E[j, a]) - rm(E[j, b]), 0); c(rm(E[, a]) - rm(E[, b]), quantile(bt, c(.025, .975))) }
   rbindlist(lapply(c("S5", "S16"), function(r) { f <- function(v) paste0(r, "_", v); c1 <- ci(f("laser_4.8"), f("outdoor")); c2 <- ci(f("laser_4.8"), f("none")); c3 <- ci(f("outdoor"), f("none")); c4 <- ci(f("laser_3.2"), f("outdoor"))
-    data.table(sizes = lab, response = c(S5 = "Figure 5-informed", S16 = "Equation 16-based")[[r]], days = nrow(d), months = uniqueN(d$mon),
+    data.table(sizes = lab, response = c(S5 = "Default optical model", S16 = "Equation 16-based")[[r]], days = nrow(d), months = uniqueN(d$mon),
       R2_none = r2(E[, f("none")], y), R2_outdoor = r2(E[, f("outdoor")], y), R2_laser_4.8 = r2(E[, f("laser_4.8")], y), R2_laser_3.2 = r2(E[, f("laser_3.2")], y),
       laser4.8_minus_outdoor = c1[1], lo1 = c1[2], hi1 = c1[3], laser4.8_minus_none = c2[1], lo2 = c2[2], hi2 = c2[3], outdoor_minus_none = c3[1], lo3 = c3[2], hi3 = c3[3], laser3.2_minus_outdoor = c4[1], lo4 = c4[2], hi4 = c4[3],
       median_gf_outdoor = median(d$gf_outdoor), median_gf_laser_4.8 = median(d$gf_laser_4.8), median_gf_laser_3.2 = median(d$gf_laser_3.2), median_rh_outdoor = median(d$rh), median_rh_laser_4.8 = median(d$rhL)) })) }

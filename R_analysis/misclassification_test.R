@@ -17,7 +17,7 @@ assigned <- function(D) vapply(USE, function(j) approx(log(T2_D), T2[, j], log(D
 counted  <- function(D) exp(approx(log(c(.4, 10)), log(c(.0003, .024)), log(D), rule = 1:2)$y) |> (\(v) ifelse(D < .4, .0003, v))()
 vol1 <- function(D) pi / 6 * D^3; csca <- function(D) scat(D) * vol1(D)
 wsum <- function(D, v) as.vector(matrix(assigned(D), ncol = length(USE)) %*% v)
-RESP <- list(`Figure 5-informed`   = function(d) scat(d) * eff_table1(d) * det_fig5(d),
+RESP <- list(`Default optical model` = function(d) scat(d) * eff_table1(d) * det_fig5(d),
              `Equation 16-based`   = function(d) scat(d) * eff_eq16(d),
              `M1 assigned volume`  = function(d) wsum(d, vol1(BIN_D[USE])) / vol1(d),
              `M2 M1 x counted`     = function(d) wsum(d, vol1(BIN_D[USE])) / vol1(d) * counted(d) / .0003,

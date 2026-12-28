@@ -54,7 +54,7 @@ chart_mix <- function(narrow = FALSE) {
 # What the sensor sees
 x_diameter <- function(lim = c(.05, 5)) scale_x_log10(breaks = c(.05, .1, .2, .3, .5, 1, 2.5, 5), labels = c("0.05", "0.1", "0.2", "", "0.5", "1", "2.5", "5"), limits = lim, expand = expansion(mult = .01))
 chart_response <- function(diameter, narrow = FALSE) {
-  d <- TAB$response_curve; m <- max(d$with_loss); k <- c("Published response (Figure 5 approximation)" = "with_loss", "No additional small-particle attenuation" = "without_loss")
+  d <- TAB$response_curve; m <- max(d$with_loss); k <- c("Default optical model (published response)" = "with_loss", "No additional small-particle attenuation" = "without_loss")
   l <- do.call(rbind, lapply(names(k), function(n) data.frame(x = d$diameter_um, y = 100 * d[[k[n]]] / m, series = n))); l$series <- factor(l$series, names(k))
   l$tip <- tip_html(paste(formatC(l$x, digits = 2, format = "fg", flag = "#"), UM), Response = paste0(num(l$y, 0), "% of the peak"))
   short <- if (narrow) sub(" (", "\n(", names(k), fixed = TRUE) else names(k)
@@ -147,7 +147,7 @@ sample_circles <- function(n, radius, size = 200) {
   x <- radius + step * (i %% cols + .5) + room * shake(12.9898); y <- size / 2 + step * (i %/% cols - (rows - 1) / 2) + room * shake(78.233)
   sprintf("<svg viewBox='0 0 %d %d' role='img' aria-label='%s'><rect width='%d' height='%d' rx='6' fill='#f5f8fc'/><path d='%s' stroke='%s' stroke-width='%.2f' stroke-linecap='round' fill='none'/></svg>", size, size, paste(format(n, big.mark = ","), if (n == 1) "particle" else "particles"), size, size, paste0(sprintf("M%.1f %.1fh0", x, y), collapse = ""), BLUE, 2 * radius)
 }
-RESPONSES <- c("Published response (Figure 5 approximation)" = "with_loss", "No additional small-particle attenuation" = "without_loss", "Response estimated from our field measurements" = "estimated_loss")
+RESPONSES <- c("Default optical model (published response)" = "with_loss", "No additional small-particle attenuation" = "without_loss", "Response estimated from our field measurements" = "estimated_loss")
 SAMPLES <- c("Smallest particles" = .15, "Small particles" = .20, "Intermediate particles" = .40, "Large particle" = 1.50); FOCUS <- 2; COMPARED_WITH <- .40
 relative_signal <- function(d, response) response_at(d, response) / response_at(COMPARED_WITH, response)
 share_text <- function(x) if (x < .01) "less than 1%" else pct(x)

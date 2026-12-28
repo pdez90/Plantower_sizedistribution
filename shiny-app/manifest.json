@@ -1213,7 +1213,7 @@
   },
   "files": {
     "R/charts.R": {
-      "checksum": "b19b9169a975bfb35eb00af443bdbb40"
+      "checksum": "0c318ffa6ca292402c18af8a80767fc3"
     },
     "R/helpers.R": {
       "checksum": "fa46c07134a5c1c2211ef47265e444a1"
@@ -1222,7 +1222,7 @@
       "checksum": "ad9dbb233447492598cc24467fb50464"
     },
     "app.R": {
-      "checksum": "8e597451cebf25295511944deac5b0fc"
+      "checksum": "526b432329956e1d402240542ee3233c"
     },
     "data/corrections_elsewhere.csv": {
       "checksum": "96bd9d0861380f456a47095d8b50f896"

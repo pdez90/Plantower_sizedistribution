@@ -42,10 +42,12 @@ Some slow steps save their result and use it again later. A saved file is used o
 | London (`london`), steps 1 to 4, 7 and 8 | | Yes, `london/run_all_london.R` fetches the Zenodo files | Steps 5 and 6 need the ASCENT stages |
 | ASCENT stations (`ascent`, `comp1`, `original`, `median`, `v3`, `comp2`, `optics`, `detection_humidity`) | | ASCENT and EPA files | PurpleAir hourly data and the sensor key. Some steps also use the JPL files |
 | The same physical model at every site (`common_model`), response to small particles (`small_particles`), optical response and calibration (`optical_calibration`) | | | Need the ASCENT stages |
-| Figures 1 to 6 and S7 (`figures_us_uk`) | Yes, from the summary tables | | The US part of the Figure 1 tables needs the ASCENT stages |
+| Figures 1 to 5, S7 and S8 (`figures_us_uk`) | Yes, from the summary tables | | The US part of the Figure 1 tables needs the ASCENT stages |
 | JPL (`jpl`, `limit`) and parts of `comp1`, `comp2`, `figure5`, `versions` | | The SPARTAN filter file alone, which is not enough | JPL instrument files |
 
-Results that others cannot repeat, because they need the JPL instrument files: Tables S20, S33, S34 and S38, the JPL rows of Tables S7 and S19, the JPL points of Figure 6, Figure S4A and Section S3.5. The repository holds their summary values only (means, medians, scores and intervals), and no hourly or daily value measured at JPL.
+Results that others cannot repeat, because they need the JPL instrument files: Tables S20, S33, S34 and S38, the JPL rows of Tables S7 and S19, the JPL points of Figure 3, Figure S4A and Section S3.5. The repository holds their summary values only (means, medians, scores and intervals), and no hourly or daily value measured at JPL.
+
+The paper calls the main response function of the PMS5003 the default optical model. It is based on Figure 5 of Ouimette et al. (2024), and older notes and some file columns call it the Figure 5 model.
 
 ## Stages
 
@@ -72,7 +74,7 @@ Results that others cannot repeat, because they need the JPL instrument files: T
 | small_particles | Diameter at which the effective response to small particles falls by half, how well these data can recover it with realistic sizing errors, and the same test in dry hours | `small_particle_response/` |
 | optical_calibration | Whether optical responses that predict PurpleAir readings better also explain more of the bias or give a better calibration | `optical_response_to_calibration/` |
 | versions | PMS5003 version of each monitor, inferred from its particle counts | `sensor_versions/` |
-| figures_us_uk | Figures 1 to 6 and S7. `refitted_intervals.R` collects the intervals of models M1 to M4 at every site | `figures_us_uk/` |
+| figures_us_uk | Figures 1 to 5, S7 and S8. `refitted_intervals.R` collects the intervals of models M1 to M4 at every site | `figures_us_uk/` |
 | tables | Values of most tables of the Supporting Information (`tables/`) and Figures S1 to S6 (`figures/`) | `R/50`, `R/60` |
 
 `PAPER_NUMBERS.md` lists the file and the script behind every table and figure of the paper.

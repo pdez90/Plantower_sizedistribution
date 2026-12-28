@@ -90,7 +90,7 @@ RES<-mclapply(JOBS,function(j) if(j$kind=="local") local1(SITES[[j$i]],100+j$i) 
 LOC<-setNames(lapply(RES[seq_along(SITES)],`[[`,"R"),names(SITES)); TRA<-setNames(RES[-seq_along(SITES)],sapply(TRS,`[[`,"name")); MIDS<-rbindlist(lapply(RES[seq_along(SITES)],`[[`,"mid"))
 LOC[["ASCENT, mean of three stations"]]<-Reduce(`+`,LOC[AN])/3; TRA[["ASCENT: each station from the other two, mean"]]<-Reduce(`+`,TRA[1:3])/3
 # ---- tables: value, change from M1 and from row A with refitted 95% intervals
-LAB<-c(M1="M1: no optical term",A="A: Figure 5-informed",B="B: no additional attenuation",C="C: growth",D="D: growth, no additional attenuation",E="E: estimated attenuation, with growth",E0="E0: estimated attenuation, sizes as reported")
+LAB<-c(M1="M1: no optical term",A="A: default optical model",B="B: no additional attenuation",C="C: growth",D="D: growth, no additional attenuation",E="E: estimated attenuation, with growth",E0="E0: estimated attenuation, sizes as reported")
 qn<-function(x) unname(quantile(x,c(.025,.975),na.rm=TRUE))
 tab<-function(M,cols,what,place){v<-M[1,cols]; b<-M[-1,cols,drop=FALSE]; d1<-apply(b-b[,1],2,qn); dA<-apply(b-b[,2],2,qn); data.table(place=place,measure=what,row=LAB,value=v,change_from_M1=v-v[1],M1_lo=d1[1,],M1_hi=d1[2,],change_from_A=v-v[2],A_lo=dA[1,],A_hi=dA[2,])}
 TL<-rbindlist(lapply(names(LOC),function(n) rbind(tab(LOC[[n]],1:7,"R2, ln PurpleAir",n),tab(LOC[[n]],8:14,"R2, bias",n),tab(LOC[[n]],15:21,"MAE, local calibration",n))))

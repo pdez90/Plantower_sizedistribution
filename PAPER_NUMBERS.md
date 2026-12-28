@@ -1,17 +1,18 @@
 # Where each table and figure of the paper comes from
 
-The numbers are those of version 6.7.2 of the paper, "Particle size and composition explain variation in PurpleAir measurements but have limited benefits for PM2.5 calibration", 27 December 2026. Tables in the paper are rounded and laid out by hand from these files.
+The numbers are those of version 7.2 of the paper, "Particle size and composition help explain PurpleAir measurement bias but improve PM2.5 calibration inconsistently", 28 December 2026. Tables in the paper are rounded and laid out by hand from these files.
 
 ## Figures
 
 | Figure | File | Script |
 |:--|:--|:--|
 | 1 | `figures_us_uk/figure1.png` | `figures_us_uk/figure_1_us_uk.R`, with tables made by `figure_1_us_uk_data.R` |
-| 2, 3, 4 | `figures_us_uk/figure2.png`, `figure3.png`, `figure4.png` | `figures_us_uk/figures_2_3_4.R` |
-| 5, 6 | `figures_us_uk/figure5.png`, `figure6.png` | `figures_us_uk/figures_5_6_cross_site.R` |
+| 2, 3 | `figures_us_uk/figure2.png`, `figure3.png` | `figures_us_uk/figures_2_3_cross_site.R` |
+| 4, 5 | `figures_us_uk/figure4.png`, `figure5.png` | `figures_us_uk/figures_4_5_S8.R` |
 | S1, S2, S3, S4, S6 | `figures/figureS1.png` and so on | `figures/figures_S1_to_S6.R`, called by `R/60_figures.R` |
 | S5 | `figures/figureS5.png` | `figure5_check/3_figure.R` |
 | S7 | `figures_us_uk/figureS7.png` | `figures_us_uk/figure_S7_uk_sites.R` |
+| S8 | `figures_us_uk/figureS8.png` | `figures_us_uk/figures_4_5_S8.R` |
 
 ## Tables
 
@@ -21,10 +22,9 @@ A script given as "the same" is `R/50_manuscript_tables.R`. Tables S3.2.1 to S7.
 |:--|:--|:--|
 | 1 | `manchester/manchester_day_counts.csv`, `common_model/common_days.csv`, `tables/si_qc.csv`, `figures_us_uk/instrument_ranges.csv` | several |
 | 2 | No numbers (definitions of the models) |  |
-| 3 | `common_model/common_local.csv` | `common_model/common_model.R` |
+| 3 | `figures_us_uk/refitted_intervals_bias_calibration.csv`, `tables/si_nested_models.csv`, `london/london_composition_models.csv` | `figures_us_uk/refitted_intervals.R` |
 | 4 | `small_particle_response/results/recovery_test_all_places.csv`, `recovery_combined_errors.csv` | `small_particle_response/` |
-| 5 | `figures_us_uk/refitted_intervals_bias_calibration.csv`, `tables/si_nested_models.csv`, `london/london_composition_models.csv` | `figures_us_uk/refitted_intervals.R` |
-| 6 | `optical_response_to_calibration/results/local_results.csv`, `transfer_results.csv` | `optical_response_to_calibration/` |
+| 5 | `optical_response_to_calibration/results/local_results.csv`, `transfer_results.csv`. The change from the default optical model is a difference between values of the first file | `optical_response_to_calibration/` |
 | S1 | `tables/si_qc.csv` | `R/50_manuscript_tables.R` |
 | S2 | `tables/si_rubmon.csv` | the same |
 | S3 | `tables/si_monchoice.csv` | the same |
@@ -94,7 +94,7 @@ A script given as "the same" is `R/50_manuscript_tables.R`. Tables S3.2.1 to S7.
 | S68 | `detection_humidity/model_C_minus_A.csv` | `detection_humidity/detection_humidity_ascent.R` |
 | S69 | `manchester/manchester_laser_humidity.csv` | `manchester/` |
 | S70 | `manchester/manchester_attenuation_and_growth.csv`, `london/london_attenuation_and_water_uptake.csv`, `detection_humidity/two_by_two_values.csv` | `manchester/`, `london/7_attenuation_and_water_uptake.R`, `detection_humidity/attenuation_by_water_ascent.R` |
-| S71 | The differences in the files of Table S70 and `detection_humidity/two_by_two_differences.csv`, collected in `figures_us_uk/figure_4B_values.csv` | `figures_us_uk/figures_2_3_4.R` |
+| S71 | The differences in the files of Table S70 and `detection_humidity/two_by_two_differences.csv`, collected in `figures_us_uk/figure_5B_values.csv` | `figures_us_uk/figures_4_5_S8.R` |
 | S72 | `manchester/manchester_calibration_refitted.csv` | `manchester/manchester_calibration_refitted.R` |
 | S73 | `london/london_composition_models.csv` | `london/4_london_composition_calibration.R` |
 | S74 | `london/london_transfer.csv`, `ascent_to_uk.csv` | `london/6_ascent_to_uk_and_attenuation.R` |

@@ -1,4 +1,4 @@
-# Figure S7 of the paper. figures_2_3_4.R reads its values too.
+# Figure S7 of the paper. figures_4_5_S8.R reads its values too.
 # Reads result tables written by the Manchester, London and Table Mountain analyses.
 # Run in this folder, after the Manchester, London and Table Mountain stages: Rscript figure_S7_uk_sites.R
 library(data.table); library(ggplot2)
@@ -21,7 +21,7 @@ set.seed(1); g <- split(seq_len(nrow(L)), L$wk)
 B <- t(replicate(2000, { i <- unlist(g[sample.int(length(g), replace = TRUE)]); sqrt(colMeans(E[i, , drop = FALSE]^2)) }))
 lond <- c(diff = unname(sqrt(mean(E[, "noatt"]^2)) - sqrt(mean(E[, "fig5"]^2))),
           quantile(B[, "noatt"] - B[, "fig5"], c(.025, .975)))
-cat("London, no attenuation minus Figure 5-informed, RMSE:", round(lond, 4), "\n")
+cat("London, no attenuation minus default optical model, RMSE:", round(lond, 4), "\n")
 
 # 2. Collect the values.
 pb <- fread(file.path(man, "manchester_period_boundary.csv"))
@@ -59,12 +59,12 @@ print(D[, lapply(.SD, function(z) if (is.numeric(z)) round(z, 3) else z)])
 # dot plot, six datasets down, (A) R2 for four predictors, (B) change in RMSE when the attenuation is removed, with 95% CI.
 # Methods:
 # 1. Values are read from the result tables of the three analyses (months left out in turn).
-# 2. Predictors: particle volume below 0.5 µm, Figure 5-informed signal, the same without attenuation below 0.30 µm, Equation 16-based signal.
+# 2. Predictors: particle volume below 0.5 µm, signal of the default optical model, the same without attenuation below 0.30 µm, Equation 16-based signal.
 # 3. Panel B is RMSE of ln(PurpleAir PM2.5) without attenuation minus with attenuation; intervals resample weeks.
 # 4. The London interval is computed in this script; all others are read from the tables.
 D[, lab := factor(paste0(site, " (", days, " days)"), levels = rev(paste0(site, " (", days, " days)")))]
 A <- melt(D, id.vars = "lab", measure.vars = c("v05", "fig5", "noatt", "eq16"))
-nm <- c(v05 = "Particle volume below 0.5 µm", fig5 = "Figure 5-informed response",
+nm <- c(v05 = "Particle volume below 0.5 µm", fig5 = "Default response",
         noatt = "Without small-particle attenuation", eq16 = "Equation 16-based response")
 A[, Predictor := factor(nm[as.character(variable)], levels = nm)]
 A[, panel := "(A) Variation explained (R²)"]

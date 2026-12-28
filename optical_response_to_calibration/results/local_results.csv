@@ -1,125 +1,125 @@
 place,measure,row,value,change_from_M1,M1_lo,M1_hi,change_from_A,A_lo,A_hi
 London,"R2, ln PurpleAir",Weather alone,-0.072988,0,0,0,-1.0045,-1.1318,-0.9469
-London,"R2, ln PurpleAir",A: Figure 5-informed,0.93153,1.0045,0.9469,1.1318,0,0,0
+London,"R2, ln PurpleAir",A: default optical model,0.93153,1.0045,0.9469,1.1318,0,0,0
 London,"R2, ln PurpleAir",B: no additional attenuation,0.942,1.015,0.95731,1.1424,0.010468,0.0059843,0.016256
 London,"R2, ln PurpleAir",C: growth,0.93954,1.0125,0.95486,1.1399,0.0080125,0.005326,0.012027
 London,"R2, ln PurpleAir","D: growth, no additional attenuation",0.94527,1.0183,0.96045,1.1451,0.013737,0.0080797,0.021161
 London,"R2, ln PurpleAir","E: estimated attenuation, with growth",0.94539,1.0184,0.96009,1.1457,0.01386,0.0085151,0.020996
 London,"R2, ln PurpleAir","E0: estimated attenuation, sizes as reported",0.94199,1.015,0.95719,1.1424,0.010455,0.0061702,0.016188
 London,"R2, bias",M1: no optical term,0.31037,0,0,0,-0.06219,-0.13758,0.012103
-London,"R2, bias",A: Figure 5-informed,0.37256,0.06219,-0.012103,0.13758,0,0,0
+London,"R2, bias",A: default optical model,0.37256,0.06219,-0.012103,0.13758,0,0,0
 London,"R2, bias",B: no additional attenuation,0.3724,0.062035,-0.009408,0.13776,-0.00015455,-0.014327,0.015047
 London,"R2, bias",C: growth,0.3834,0.073031,-0.0041456,0.14956,0.010842,0.00053408,0.023674
 London,"R2, bias","D: growth, no additional attenuation",0.37835,0.067977,-0.0043067,0.14733,0.0057877,-0.014676,0.029113
 London,"R2, bias","E: estimated attenuation, with growth",0.37686,0.066493,-0.0041913,0.14553,0.004303,-0.016815,0.027448
 London,"R2, bias","E0: estimated attenuation, sizes as reported",0.37216,0.061795,-0.0092125,0.13744,-0.00039459,-0.015222,0.015267
 London,"MAE, local calibration",M1: no optical term,1.6023,0,0,0,-0.015886,-0.070098,0.014424
-London,"MAE, local calibration",A: Figure 5-informed,1.6182,0.015886,-0.014424,0.070098,0,0,0
+London,"MAE, local calibration",A: default optical model,1.6182,0.015886,-0.014424,0.070098,0,0,0
 London,"MAE, local calibration",B: no additional attenuation,1.6185,0.016182,-0.015305,0.067421,0.00029539,-0.0082078,0.007204
 London,"MAE, local calibration",C: growth,1.6187,0.016337,-0.018306,0.059706,0.00045044,-0.023028,0.01194
 London,"MAE, local calibration","D: growth, no additional attenuation",1.6198,0.017478,-0.016692,0.062751,0.001592,-0.021734,0.014288
 London,"MAE, local calibration","E: estimated attenuation, with growth",1.6197,0.017406,-0.016674,0.061892,0.0015192,-0.02339,0.014214
 London,"MAE, local calibration","E0: estimated attenuation, sizes as reported",1.6186,0.016218,-0.015238,0.066914,0.0003317,-0.008507,0.0073836
 Manchester,"R2, ln PurpleAir",Weather alone,-0.019277,0,0,0,-0.54943,-0.69406,-0.41194
-Manchester,"R2, ln PurpleAir",A: Figure 5-informed,0.53015,0.54943,0.41194,0.69406,0,0,0
+Manchester,"R2, ln PurpleAir",A: default optical model,0.53015,0.54943,0.41194,0.69406,0,0,0
 Manchester,"R2, ln PurpleAir",B: no additional attenuation,0.54284,0.56212,0.42495,0.70795,0.012686,0.00039261,0.027769
 Manchester,"R2, ln PurpleAir",C: growth,0.54369,0.56297,0.42725,0.70666,0.013536,0.0072014,0.021268
 Manchester,"R2, ln PurpleAir","D: growth, no additional attenuation",0.54789,0.56717,0.4311,0.71476,0.01774,0.0021493,0.036368
 Manchester,"R2, ln PurpleAir","E: estimated attenuation, with growth",0.54589,0.56516,0.42967,0.71328,0.015735,0.0045412,0.034757
 Manchester,"R2, ln PurpleAir","E0: estimated attenuation, sizes as reported",0.5403,0.55957,0.42345,0.7064,0.010145,0.001072,0.026717
 Manchester,"R2, bias",M1: no optical term,0.26577,0,0,0,0.010004,-0.005185,0.031633
-Manchester,"R2, bias",A: Figure 5-informed,0.25576,-0.010004,-0.031633,0.005185,0,0,0
+Manchester,"R2, bias",A: default optical model,0.25576,-0.010004,-0.031633,0.005185,0,0,0
 Manchester,"R2, bias",B: no additional attenuation,0.25958,-0.0061867,-0.025339,0.013492,0.0038175,-0.014799,0.022557
 Manchester,"R2, bias",C: growth,0.26003,-0.0057374,-0.025295,0.014818,0.0042668,-0.015674,0.024283
 Manchester,"R2, bias","D: growth, no additional attenuation",0.26859,0.0028288,-0.019421,0.032397,0.012833,-0.017346,0.044142
 Manchester,"R2, bias","E: estimated attenuation, with growth",0.26841,0.0026488,-0.020498,0.030503,0.012653,-0.017256,0.042474
 Manchester,"R2, bias","E0: estimated attenuation, sizes as reported",0.25993,-0.0058327,-0.02526,0.013472,0.0041715,-0.015028,0.022928
 Manchester,"MAE, local calibration",M1: no optical term,1.4679,0,0,0,-0.0017049,-0.064565,0.082947
-Manchester,"MAE, local calibration",A: Figure 5-informed,1.4697,0.0017049,-0.082947,0.064565,0,0,0
+Manchester,"MAE, local calibration",A: default optical model,1.4697,0.0017049,-0.082947,0.064565,0,0,0
 Manchester,"MAE, local calibration",B: no additional attenuation,1.4807,0.012791,-0.046035,0.064013,0.011086,-0.0099193,0.042788
 Manchester,"MAE, local calibration",C: growth,1.4807,0.012785,-0.044321,0.0632,0.01108,-0.011917,0.041085
 Manchester,"MAE, local calibration","D: growth, no additional attenuation",1.4831,0.015191,-0.025575,0.056521,0.013486,-0.024477,0.064246
 Manchester,"MAE, local calibration","E: estimated attenuation, with growth",1.4844,0.016426,-0.025981,0.058435,0.014721,-0.024646,0.062939
 Manchester,"MAE, local calibration","E0: estimated attenuation, sizes as reported",1.4813,0.013362,-0.043343,0.064556,0.011657,-0.010553,0.044302
 Rubidoux,"R2, ln PurpleAir",Weather alone,0.1718,0,0,0,-0.76299,-1.1553,-0.58563
-Rubidoux,"R2, ln PurpleAir",A: Figure 5-informed,0.93479,0.76299,0.58563,1.1553,0,0,0
+Rubidoux,"R2, ln PurpleAir",A: default optical model,0.93479,0.76299,0.58563,1.1553,0,0,0
 Rubidoux,"R2, ln PurpleAir",B: no additional attenuation,0.93818,0.76638,0.59012,1.1636,0.0033894,-0.010292,0.014911
 Rubidoux,"R2, ln PurpleAir",C: growth,0.9384,0.7666,0.58975,1.1608,0.0036125,-0.0028968,0.010763
 Rubidoux,"R2, ln PurpleAir","D: growth, no additional attenuation",0.93925,0.76746,0.59191,1.1655,0.0044648,-0.014323,0.01987
 Rubidoux,"R2, ln PurpleAir","E: estimated attenuation, with growth",0.93944,0.76764,0.59179,1.1651,0.0046514,-0.012875,0.019718
 Rubidoux,"R2, ln PurpleAir","E0: estimated attenuation, sizes as reported",0.93816,0.76636,0.58997,1.1635,0.0033719,-0.0098289,0.014862
 Rubidoux,"R2, bias",M1: no optical term,0.51245,0,0,0,-0.029447,-0.10759,0.040221
-Rubidoux,"R2, bias",A: Figure 5-informed,0.5419,0.029447,-0.040221,0.10759,0,0,0
+Rubidoux,"R2, bias",A: default optical model,0.5419,0.029447,-0.040221,0.10759,0,0,0
 Rubidoux,"R2, bias",B: no additional attenuation,0.54352,0.031065,-0.047891,0.12533,0.0016175,-0.016668,0.021127
 Rubidoux,"R2, bias",C: growth,0.5505,0.03805,-0.036341,0.12674,0.0086031,-0.00063169,0.022846
 Rubidoux,"R2, bias","D: growth, no additional attenuation",0.55371,0.041255,-0.04316,0.14426,0.011808,-0.010646,0.041689
 Rubidoux,"R2, bias","E: estimated attenuation, with growth",0.55231,0.039859,-0.04306,0.142,0.010412,-0.011192,0.038595
 Rubidoux,"R2, bias","E0: estimated attenuation, sizes as reported",0.54333,0.030881,-0.048329,0.12359,0.0014344,-0.018037,0.020554
 Rubidoux,"MAE, local calibration",M1: no optical term,1.8681,0,0,0,-0.037361,-0.1653,0.05698
-Rubidoux,"MAE, local calibration",A: Figure 5-informed,1.9055,0.037361,-0.05698,0.1653,0,0,0
+Rubidoux,"MAE, local calibration",A: default optical model,1.9055,0.037361,-0.05698,0.1653,0,0,0
 Rubidoux,"MAE, local calibration",B: no additional attenuation,1.9155,0.047416,-0.069979,0.17773,0.010055,-0.025322,0.032305
 Rubidoux,"MAE, local calibration",C: growth,1.8991,0.030978,-0.088016,0.15348,-0.0063829,-0.047409,0.018377
 Rubidoux,"MAE, local calibration","D: growth, no additional attenuation",1.9073,0.039128,-0.10157,0.16577,0.0017676,-0.066426,0.037734
 Rubidoux,"MAE, local calibration","E: estimated attenuation, with growth",1.9079,0.039736,-0.10123,0.16489,0.0023748,-0.065703,0.037683
 Rubidoux,"MAE, local calibration","E0: estimated attenuation, sizes as reported",1.9157,0.047547,-0.072233,0.1779,0.010186,-0.026328,0.032727
 Look Rock,"R2, ln PurpleAir",Weather alone,0.034255,0,0,0,-0.75377,-0.99708,-0.61908
-Look Rock,"R2, ln PurpleAir",A: Figure 5-informed,0.78803,0.75377,0.61908,0.99708,0,0,0
+Look Rock,"R2, ln PurpleAir",A: default optical model,0.78803,0.75377,0.61908,0.99708,0,0,0
 Look Rock,"R2, ln PurpleAir",B: no additional attenuation,0.8114,0.77714,0.64258,1.0224,0.023371,0.0017771,0.050552
 Look Rock,"R2, ln PurpleAir",C: growth,0.81058,0.77632,0.64739,1.0229,0.022548,0.011426,0.040728
 Look Rock,"R2, ln PurpleAir","D: growth, no additional attenuation",0.82089,0.78663,0.65547,1.0306,0.032862,0.0097992,0.062307
 Look Rock,"R2, ln PurpleAir","E: estimated attenuation, with growth",0.82246,0.7882,0.65495,1.0338,0.034428,0.0127,0.061665
 Look Rock,"R2, ln PurpleAir","E0: estimated attenuation, sizes as reported",0.81224,0.77798,0.64201,1.0225,0.024213,0.0042968,0.049485
 Look Rock,"R2, bias",M1: no optical term,0.21493,0,0,0,-0.16078,-0.31235,-0.061946
-Look Rock,"R2, bias",A: Figure 5-informed,0.37571,0.16078,0.061946,0.31235,0,0,0
+Look Rock,"R2, bias",A: default optical model,0.37571,0.16078,0.061946,0.31235,0,0,0
 Look Rock,"R2, bias",B: no additional attenuation,0.3869,0.17196,0.068566,0.32279,0.011186,-0.0097163,0.03585
 Look Rock,"R2, bias",C: growth,0.40267,0.18774,0.087204,0.33576,0.026961,-0.0027625,0.057786
 Look Rock,"R2, bias","D: growth, no additional attenuation",0.40802,0.19309,0.089376,0.33813,0.032312,-0.013069,0.077091
 Look Rock,"R2, bias","E: estimated attenuation, with growth",0.40767,0.19273,0.085296,0.33959,0.031954,-0.012062,0.076534
 Look Rock,"R2, bias","E0: estimated attenuation, sizes as reported",0.38889,0.17396,0.068472,0.32767,0.013181,-0.0083852,0.03863
 Look Rock,"MAE, local calibration",M1: no optical term,0.98,0,0,0,-0.003974,-0.088671,0.068438
-Look Rock,"MAE, local calibration",A: Figure 5-informed,0.98397,0.003974,-0.068438,0.088671,0,0,0
+Look Rock,"MAE, local calibration",A: default optical model,0.98397,0.003974,-0.068438,0.088671,0,0,0
 Look Rock,"MAE, local calibration",B: no additional attenuation,0.98978,0.0097827,-0.058092,0.087864,0.0058086,-0.0067688,0.021759
 Look Rock,"MAE, local calibration",C: growth,0.97733,-0.0026643,-0.080841,0.071053,-0.0066383,-0.029277,0.0050904
 Look Rock,"MAE, local calibration","D: growth, no additional attenuation",0.98231,0.0023069,-0.069505,0.07117,-0.0016672,-0.025362,0.017315
 Look Rock,"MAE, local calibration","E: estimated attenuation, with growth",0.98132,0.001317,-0.073024,0.069652,-0.0026571,-0.028551,0.014364
 Look Rock,"MAE, local calibration","E0: estimated attenuation, sizes as reported",0.98886,0.0088573,-0.061198,0.087971,0.0048833,-0.0075223,0.018183
 South DeKalb,"R2, ln PurpleAir",Weather alone,-0.021798,0,0,0,-0.9059,-1.0903,-0.79095
-South DeKalb,"R2, ln PurpleAir",A: Figure 5-informed,0.8841,0.9059,0.79095,1.0903,0,0,0
+South DeKalb,"R2, ln PurpleAir",A: default optical model,0.8841,0.9059,0.79095,1.0903,0,0,0
 South DeKalb,"R2, ln PurpleAir",B: no additional attenuation,0.91199,0.93379,0.8192,1.121,0.027891,0.011117,0.053044
 South DeKalb,"R2, ln PurpleAir",C: growth,0.90001,0.9218,0.80905,1.1084,0.015905,0.008248,0.028928
 South DeKalb,"R2, ln PurpleAir","D: growth, no additional attenuation",0.91433,0.93612,0.82185,1.1227,0.030227,0.0082115,0.0609
 South DeKalb,"R2, ln PurpleAir","E: estimated attenuation, with growth",0.91507,0.93687,0.82216,1.123,0.030971,0.013215,0.060174
 South DeKalb,"R2, ln PurpleAir","E0: estimated attenuation, sizes as reported",0.91171,0.93351,0.81987,1.1208,0.027607,0.013102,0.052108
 South DeKalb,"R2, bias",M1: no optical term,0.27346,0,0,0,-0.10417,-0.25019,-0.0014208
-South DeKalb,"R2, bias",A: Figure 5-informed,0.37763,0.10417,0.0014208,0.25019,0,0,0
+South DeKalb,"R2, bias",A: default optical model,0.37763,0.10417,0.0014208,0.25019,0,0,0
 South DeKalb,"R2, bias",B: no additional attenuation,0.38017,0.10671,0.0093944,0.24256,0.0025366,-0.019223,0.024803
 South DeKalb,"R2, bias",C: growth,0.37993,0.10647,0.0070961,0.24239,0.0022999,-0.016676,0.018957
 South DeKalb,"R2, bias","D: growth, no additional attenuation",0.38297,0.10951,0.011632,0.24277,0.0053343,-0.027852,0.041067
 South DeKalb,"R2, bias","E: estimated attenuation, with growth",0.37991,0.10646,0.010658,0.23564,0.002282,-0.033369,0.038918
 South DeKalb,"R2, bias","E0: estimated attenuation, sizes as reported",0.3789,0.10545,0.0099876,0.23694,0.0012728,-0.023832,0.026063
 South DeKalb,"MAE, local calibration",M1: no optical term,0.83486,0,0,0,0.041596,-0.035682,0.097238
-South DeKalb,"MAE, local calibration",A: Figure 5-informed,0.79326,-0.041596,-0.097238,0.035682,0,0,0
+South DeKalb,"MAE, local calibration",A: default optical model,0.79326,-0.041596,-0.097238,0.035682,0,0,0
 South DeKalb,"MAE, local calibration",B: no additional attenuation,0.79271,-0.04215,-0.094054,0.027809,-0.00055415,-0.011251,0.012615
 South DeKalb,"MAE, local calibration",C: growth,0.79245,-0.04241,-0.097547,0.030765,-0.00081416,-0.0093218,0.008701
 South DeKalb,"MAE, local calibration","D: growth, no additional attenuation",0.79185,-0.04301,-0.095418,0.024175,-0.001414,-0.017746,0.017152
 South DeKalb,"MAE, local calibration","E: estimated attenuation, with growth",0.79282,-0.042038,-0.093396,0.023527,-0.00044249,-0.018601,0.019251
 South DeKalb,"MAE, local calibration","E0: estimated attenuation, sizes as reported",0.79325,-0.041611,-0.093374,0.027162,-1.5173e-05,-0.012743,0.014053
 "ASCENT, mean of three stations","R2, ln PurpleAir",Weather alone,0.061418,0,0,0,-0.80755,-0.99058,-0.74518
-"ASCENT, mean of three stations","R2, ln PurpleAir",A: Figure 5-informed,0.86897,0.80755,0.74518,0.99058,0,0,0
+"ASCENT, mean of three stations","R2, ln PurpleAir",A: default optical model,0.86897,0.80755,0.74518,0.99058,0,0,0
 "ASCENT, mean of three stations","R2, ln PurpleAir",B: no additional attenuation,0.88719,0.82577,0.76313,1.0132,0.018217,0.0085643,0.031812
 "ASCENT, mean of three stations","R2, ln PurpleAir",C: growth,0.88299,0.82158,0.76168,1.0063,0.014022,0.0091854,0.022231
 "ASCENT, mean of three stations","R2, ln PurpleAir","D: growth, no additional attenuation",0.89149,0.83007,0.7704,1.0162,0.022518,0.010673,0.038838
 "ASCENT, mean of three stations","R2, ln PurpleAir","E: estimated attenuation, with growth",0.89232,0.8309,0.7703,1.017,0.02335,0.012314,0.038236
 "ASCENT, mean of three stations","R2, ln PurpleAir","E0: estimated attenuation, sizes as reported",0.88737,0.82595,0.76315,1.0127,0.018397,0.0090616,0.031253
 "ASCENT, mean of three stations","R2, bias",M1: no optical term,0.33361,0,0,0,-0.098134,-0.1707,-0.04207
-"ASCENT, mean of three stations","R2, bias",A: Figure 5-informed,0.43175,0.098134,0.04207,0.1707,0,0,0
+"ASCENT, mean of three stations","R2, bias",A: default optical model,0.43175,0.098134,0.04207,0.1707,0,0,0
 "ASCENT, mean of three stations","R2, bias",B: no additional attenuation,0.43686,0.10325,0.046787,0.1777,0.0051132,-0.0059465,0.017974
 "ASCENT, mean of three stations","R2, bias",C: growth,0.44437,0.11076,0.053568,0.18553,0.012621,0.00054594,0.024758
 "ASCENT, mean of three stations","R2, bias","D: growth, no additional attenuation",0.44823,0.11462,0.056544,0.19201,0.016485,-0.0031617,0.038299
 "ASCENT, mean of three stations","R2, bias","E: estimated attenuation, with growth",0.44663,0.11302,0.054531,0.18965,0.014882,-0.0047464,0.036566
 "ASCENT, mean of three stations","R2, bias","E0: estimated attenuation, sizes as reported",0.43704,0.10343,0.046569,0.1779,0.0052961,-0.0066797,0.018693
 "ASCENT, mean of three stations","MAE, local calibration",M1: no optical term,1.2277,0,0,0,8.6934e-05,-0.060829,0.039187
-"ASCENT, mean of three stations","MAE, local calibration",A: Figure 5-informed,1.2276,-8.6934e-05,-0.039187,0.060829,0,0,0
+"ASCENT, mean of three stations","MAE, local calibration",A: default optical model,1.2276,-8.6934e-05,-0.039187,0.060829,0,0,0
 "ASCENT, mean of three stations","MAE, local calibration",B: no additional attenuation,1.2327,0.0050161,-0.040364,0.063155,0.005103,-0.0078454,0.014478
 "ASCENT, mean of three stations","MAE, local calibration",C: growth,1.223,-0.0046987,-0.052291,0.052265,-0.0046118,-0.020331,0.0047684
 "ASCENT, mean of three stations","MAE, local calibration","D: growth, no additional attenuation",1.2271,-0.00052481,-0.05301,0.0563,-0.00043788,-0.025297,0.013757

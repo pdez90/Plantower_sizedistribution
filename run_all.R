@@ -66,9 +66,9 @@ for(f in c("common_model","transfer_pairs")) st("common_model",paste0(f,".R"),ar
 st("small_particles","run_all.R",args=c("../london","../manchester","../ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds","../aim1_composition/output/connect_days.csv","../inputs/table_mountain","local_only","results"),env="OPENBLAS_NUM_THREADS=1",wd="small_particle_response")
 ## Does a better optical response give a better calibration? Needs the ASCENT stages (PurpleAir data) and London
 st("optical_calibration","optical_response_to_calibration.R",args=c("../london","../ascent_optics_composition/local_only/ascent_size_bins_518_days.csv.gz","results"),env="OPENBLAS_NUM_THREADS=1",wd="optical_response_to_calibration")
-## Figures 1 to 6 and S7. The tables of Figure 1 need the ASCENT stages (PurpleAir data); without them the released tables are used
+## Figures 1 to 5, S7 and S8. The tables of Figure 1 need the ASCENT stages (PurpleAir data); without them the released tables are used
 if(US) st("figures_us_uk","figure_1_us_uk_data.R",args=c("..","../london","."),env=UTF8,wd="figures_us_uk")
-for(f in c("refitted_intervals","figure_1_us_uk","figure_S7_uk_sites","figures_2_3_4","figures_5_6_cross_site")) st("figures_us_uk",paste0(f,".R"),env=UTF8,wd="figures_us_uk")
+for(f in c("refitted_intervals","figure_1_us_uk","figure_S7_uk_sites","figures_4_5_S8","figures_2_3_cross_site")) st("figures_us_uk",paste0(f,".R"),env=UTF8,wd="figures_us_uk")
 for(f in list.files("R","^[5-9][0-9]_.*R$")) st("tables",paste0("R/",f))
 
 ## Main inputs of the stages, one per line: stage | file or folder | stage that makes it | for raw data, the name in config.R (the stage setup links it). Files that are in the repository are not listed
