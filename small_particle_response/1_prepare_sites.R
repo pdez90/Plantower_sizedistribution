@@ -21,7 +21,7 @@ q <- data.table(day = as.IDate(U$end + SHIFT * 3600), org = pmax(num0(U$org), 0)
 K$London <- q[, .(day, org, so4, no3, bc = NA_real_)]
 # ---- Manchester, outdoor weather, three periods
 M <- fread(file.path(MAN, "hourly_air.csv")); M[, time := utc(time)]; M <- M[, .(time, pa = pa_med, ref = PM2.5, rh = RelHumidity, temp = Temperature)][!is.na(ref)]
-s <- gz(file.path(MAN, "smps_hourly.csv.gz")); s[, time := utc(time)]; s <- s[n >= 9]; dc <- grep("^d[0-9]", names(s), value = TRUE); h <- merge(M, s[, .(time, row = .I)], by = "time")
+s <- gz(file.path(MAN, "smps_hourly.csv.gz")); s[, time := utc(time)]; s <- s[n >= 9]; dc <- grep("^d[0-9]", names(s), value = TRUE); for (v in dc) set(s, which(is.na(s[[v]])), v, 0); h <- merge(M, s[, .(time, row = .I)], by = "time")   # empty size bins lie outside the range measured that month: sums cover the measured range
 h[, `:=`(day = as.IDate(time), orh = rh, otemp = temp, vraw = rh * es(temp))]; X <- as.matrix(s[h$row, ..dc]) / 64; P <- c("Manchester, to Aug 2020", "Manchester, Sep 2020 to 23 Aug 2021", "Manchester, from 24 Aug 2021")
 p <- P[1 + (h$day > as.IDate("2020-08-31")) + (h$day >= as.IDate("2021-08-24"))]; for (n in P) put(n, h[p == n], X[p == n, ], num(dc) / 1000, .267)
 C <- fread(file.path(MAN, "manchester_composition_daily.csv")); C <- C[n_acsm_h >= 18 & !is.na(Org) & !is.na(SO4) & !is.na(NO3), .(day = as.IDate(date), org = pmax(Org, 0), so4 = pmax(SO4, 0), no3 = pmax(NO3, 0), bc = pmax(BC, 0))]; for (n in P) K[[n]] <- C

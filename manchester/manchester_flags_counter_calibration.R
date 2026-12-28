@@ -13,7 +13,7 @@ print(fl); fwrite(fl,paste0(P0,"manchester_flag2_sensitivity.csv"))
 
 # ---- part 2
 suppressMessages(library(data.table)); setDTthreads(2); P0<-"./"
-rd<-function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); x[,time:=as.POSIXct(time,tz="UTC")]; x}
+rd<-function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); for(v in grep("^d[0-9]",names(x),value=TRUE)) set(x,which(is.na(x[[v]])),v,0); x[,time:=as.POSIXct(time,tz="UTC")]; x}   # empty size bins lie outside the range measured that month: sums cover the measured range
 S<-rd(paste0(P0,"smps_hourly.csv.gz")); Fd<-rd(paste0(P0,"fidas_hourly.csv.gz")); C<-rd(paste0(P0,"manchester_cpc_hourly.csv"))
 Dof<-function(x) as.numeric(sub("d","",grep("^d[0-9]",names(x),value=TRUE))); mat<-function(x) as.matrix(x[,grep("^d[0-9]",names(x)),with=FALSE])
 Ds<-Dof(S); Df<-Dof(Fd); cat("SMPS bins",length(Ds),range(Ds)," n col range",range(S$n),"\nFIDAS bins",length(Df),range(Df),"\n")

@@ -3,7 +3,7 @@
 # Nothing is dropped for failing quality control: every source keeps its qc/flag columns.
 # Run: Rscript build_merged_hourly.R      Reads only files already in ascent_purpleair/output.
 suppressPackageStartupMessages(library(data.table))
-source("./ascent_purpleair/scripts/stations.R"); source(file.path(OUT,"scripts/size_helpers.R"))
+source("./ascent_purpleair/scripts/stations.R"); source(file.path(OUT,"scripts/size_helpers.R")); source(file.path(OUT,"scripts/read_helpers.R"))
 SITES <- c("Rubidoux","LookRock","SouthDeKalb","QueensCollege","Lawrenceville")
 AQS   <- c(Rubidoux="06-065-8001",LookRock="47-009-0101",SouthDeKalb="13-089-0002",QueensCollege="36-081-0124",Lawrenceville="42-003-0008")
 UTC_OFFSET <- c(Rubidoux=-8,LookRock=-5,SouthDeKalb=-5,QueensCollege=-5,Lawrenceville=-5)   # local STANDARD time
@@ -26,7 +26,7 @@ D_LO_MID <- 12; D_HI_MID <- 798.7
 kv <- strsplit(gsub('[{}" ]','',fifelse(is.na(s$concentration_json),"",s$concentration_json)),",")
 lens <- lengths(kv); L <- data.table(i=rep(seq_along(kv),lens),x=unlist(kv)); L <- L[grepl(":",x,fixed=TRUE)]
 L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d),v=suppressWarnings(as.numeric(v)))][,x:=NULL]
-L <- L[d<=D_HI_MID]; ds <- sort(unique(L$d)); W <- matrix(0,nrow(s),length(ds)); W[cbind(L$i,match(L$d,ds))] <- fifelse(is.na(L$v),0,L$v)
+L <- complete_scans(L)[d<=D_HI_MID]; ds <- sort(unique(L$d)); W <- matrix(0,nrow(s),length(ds)); W[cbind(L$i,match(L$d,ds))] <- L$v   # 0 = a measured zero, or below the first bin of that hour (20 nm or less)
 has <- seq_len(nrow(s))%in%L$i; dl <- 1/128; N <- W*dl; um <- ds/1000                 # dN per bin, cm-3
 wV <- pi/6*um^3; wP <- vapply(um,function(d) scatter(d)*sizing_eff(d),0); wPd <- wP*detect_eff(um)
 V <- as.vector(N%*%wV); k1 <- um>=0.1; k2 <- um>=0.25
@@ -44,8 +44,8 @@ a[,(intersect(drop,names(a))):=NULL]; setnames(a,setdiff(names(a),c("site","hour
 b <- rd("ascent_AE33_L2.parquet",col_select=c("site","hour","qc_outcome","flag","sample_count",paste0("bc_",1:7,"_STP_ng_m3")))[site%in%SITES]
 b <- unique(b[order(site,hour,qc_outcome,-sample_count)],by=c("site","hour")); setnames(b,c("qc_outcome","flag","sample_count",paste0("bc_",1:7,"_STP_ng_m3")),c("bc_qc","bc_flag","bc_minutes",paste0("bc",1:7,"_STP_ng_m3")))   # month-edge hours appear in two files: keep best qc, most minutes
 x <- rd("ascent_Xact_L2.parquet",col_select=c("site","hour","sample_type","element","concentration_stp_ng_m3","uncertainty_stp_ng_m3","qc_outcome","flag","sample_time_min"))[site%in%SITES&sample_type=="sample"]
-x[,nh:=pmax(1L,round(sample_time_min/60))]; x <- x[rep(seq_len(.N),nh)]; x[,hour:=hour+3600*(seq_len(.N)-1),by=.(site,element,h0=hour,sample_time_min,concentration_stp_ng_m3,flag)]   # 4 h samples (Look Rock) repeated over the hours they cover
-x <- unique(x[order(site,hour,element,qc_outcome,sample_time_min)],by=c("site","hour","element"))
+x <- expand_samples(x)   # 4 h samples (Look Rock) repeated over the hours they cover
+x <- unique(x[order(site,hour,element,qc_outcome,sample_time_min)],by=c("site","hour","element"))   # one record per hour: best qc, then the shortest sample, then the first in the files
 xw <- dcast(x,site+hour~element,value.var=c("concentration_stp_ng_m3","uncertainty_stp_ng_m3","qc_outcome","flag"))
 setnames(xw,sub("^concentration_stp_ng_m3_(.*)","xact_\\1_STP_ng_m3",names(xw))); setnames(xw,sub("^uncertainty_stp_ng_m3_(.*)","xact_\\1_unc_STP_ng_m3",names(xw))); setnames(xw,sub("^qc_outcome_(.*)","xact_\\1_qc",names(xw))); setnames(xw,sub("^flag_(.*)","xact_\\1_flag",names(xw)))
 xw <- merge(xw,x[,.(xact_sample_min=min(sample_time_min)),by=.(site,hour)],by=c("site","hour"))
@@ -65,7 +65,7 @@ m[,`:=`(utc_offset_std=UTC_OFFSET[site])]; m[,local_std_day:=as.Date(hour+3600*u
 pl <- unique(m[smps_qc==1&ref_pm25>=1&is.finite(size_vol_lt081)],by=c("site","hour"))[,.(q=median(1.5*size_vol_lt081/ref_pm25),r=cor(size_vol_lt081,ref_pm25,method="spearman")),by=.(site,ym=format(hour,"%Y-%m",tz="UTC"))]
 pl[,smps_month_plausible:=q>=0.4&q<=2&r>=0.3]; print(pl[smps_month_plausible==FALSE|is.na(smps_month_plausible)]); m[,ym:=format(hour,"%Y-%m",tz="UTC")]; m[pl,smps_month_plausible:=i.smps_month_plausible,on=.(site,ym)]; m[,ym:=NULL]
 setcolorder(m,c("site","station","hour","utc_offset_std","local_std_day","pa_name","pa_ascent_named")); setorder(m,site,station,hour); one(m,c("station","hour"))
-arrow::write_parquet(m,file.path(OUT,"output/merged_hourly.parquet")); fwrite(m,file.path(OUT,"output/merged_hourly.csv.gz"))
+arrow::write_parquet(m,file.path(OUT,"output/merged_hourly.parquet")); unlink(file.path(OUT,"output/merged_hourly.csv.gz"))   # rh_sensor_fix.R, the next step, corrects the humidity and writes the final table as Parquet and CSV
 dd <- data.table(column=names(m)); src<-function(n) fcase(grepl("^pa_",n)|n=="station","PurpleAir (outdoor_with_gee_hourly_UTC.parquet)",grepl("^smps_",n),"ASCENT SMPS Level 2",grepl("^size_",n),"Calculated here from ASCENT SMPS size bins 13-806 nm (mobility diameter)",grepl("^ref_",n),"EPA AQS hourly PM2.5, monitor at the station",grepl("^epa_",n),"EPA AQS hourly RH/temperature, nearest monitor (distance in _dist_m)",grepl("^acsm_",n),"ASCENT ACSM Level 2",grepl("^bc",n),"ASCENT AE33 Level 2",grepl("^xact_",n),"ASCENT Xact Level 2",default="Key/derived")
 un<-function(n) fcase(grepl("_flag$",n),"EBAS flag code(s)",grepl("_qc$",n),"1 good, 2 not evaluated, 3 questionable, 4 bad, 9 missing",grepl("STP_ng_m3",n),"ng/m3 at 0 C, 101325 Pa",grepl("STP_ug_m3",n),"ug/m3 at 0 C, 101325 Pa",grepl("^pa_(cf1|atm|ab_diff)",n)|n%in%c("ref_pm25","ref_pm25_uncorrected"),"ug/m3",grepl("_rh$",n),"%",grepl("temp_c$",n),"deg C",n=="pa_pressure_hpa","hPa",grepl("_nm$|smd|mmd",n),"nm",grepl("dist_m$",n),"m",n=="smps_number_cm3","1/cm3, sample conditions",grepl("volume|_vol_",n),"um3/cm3, sample conditions",grepl("pred_abs",n),"relative scattering signal per cm3 (model, arbitrary units)",grepl("size_pred",n),"relative scattering signal per unit volume (model)",grepl("sample_min|minutes",n),"minutes",n%in%c("pa_n_readings"),"count of 2-min readings",n%in%c("smps_scans","acsm_sample_count"),"count",n=="utc_offset_std","hours",default="-")
 dd[,`:=`(unit=un(column),source=src(column),time_convention=fcase(column%in%c("site","station","utc_offset_std","pa_name","pa_ascent_named","pa_dist_m","pa_pms_first","pa_pms_last","epa_temp_c_dist_m","epa_rh_dist_m"),"not time-varying or a label",column=="hour","UTC, START of hour",column=="local_std_day","local standard time day, no daylight saving",grepl("^xact_",column),"hour(s) covered by the sample; 4 h samples (Look Rock) are repeated over 4 rows",default="average over the UTC hour in the hour column"))]

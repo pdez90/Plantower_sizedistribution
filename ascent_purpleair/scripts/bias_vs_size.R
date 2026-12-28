@@ -45,6 +45,7 @@ cnt <- rbindlist(lapply(SITES,function(s) data.table(site=s,sensor=PRIMARY[[s]],
   n=c(P[[s]]$n,H[[s]][ref>=1,.N],H[[s]][ref>=5,.N],nrow(D[[s]]),D[[s]][!is.na(f_org),.N])))); fwrite(cnt,O("bias_filter_counts.csv"))
 cat("\n== Sample sizes\n"); print(dcast(cnt,factor(step,unique(step))~factor(site,SITES),value.var="n"))
 
+SITES <- SITES[vapply(D[SITES],nrow,1L)>0]; cat("stations with days:",SITES,"\n")   # a station without complete size distributions has none
 SETS <- list(`Daily`=D,`Hourly, ref >= 1`=lapply(H,function(d) d[ref>=1]),`Hourly, ref >= 5`=lapply(H,function(d) d[ref>=5]))
 
 ## Range check
@@ -134,4 +135,4 @@ fd <- main[set=="Daily"&bias=="ratio"]; fd[,`:=`(name=factor(SH[var],rev(SH)),Si
 dot <- function(x,lo,hi,ti,xl) ggplot(fd,aes(.data[[x]],name,colour=Site,shape=Site))+geom_pointrange(aes(xmin=.data[[lo]],xmax=.data[[hi]]),position=position_dodge(width=-.75),size=.3,linewidth=.5)+scale_colour_manual(values=setNames(COL,NL))+scale_shape_manual(values=setNames(c(16,17,15,1,2),NL))+
   scale_x_continuous(limits=c(0,1),breaks=seq(0,1,.25))+labs(title=ti,x=xl,y=NULL)+theme(panel.grid.major.x=element_line(colour="#E5E5E5",linewidth=.3))
 fig <- (pan("Rubidoux")+pan("LookRock")+pan("SouthDeKalb"))/((dot("R2","lo","hi","Size alone, daily ratio",expression(R^2*" (95% interval)"))+dot("gain","gain_lo","gain_hi","Added to RH + PM2.5",expression("Gain in "*R^2*" (95% interval)")))+plot_layout(guides="collect"))+plot_layout(heights=c(1,1.25))+plot_annotation(tag_levels="a",theme=theme(legend.position="bottom"))
-ggsave(O("bias_vs_size.png"),fig,width=7.6,height=6.8,dpi=300,bg="white"); cat("Done\n")
+ggsave(O("bias_vs_size.png"),fig,width=7.6,height=6.8,dpi=300,bg="white"); cat("Resamples without an R2, left out in all:",R2_LEFT_OUT$n,"of",R2_LEFT_OUT$of,"\n"); cat("Done\n")

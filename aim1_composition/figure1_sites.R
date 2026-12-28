@@ -71,7 +71,7 @@ C <- ggplot(S,aes(100*value,factor(y),fill=variable))+geom_col(width=.6,colour="
 # D. Daily mean volume distribution on the 533 matched days: same valid size hours as the analysis
 x <- as.data.table(arrow::read_parquet(IN("ascent_SMPS_L2.parquet"),col_select=c("site","hour","concentration_json")))[site%in%S3]
 hh <- merge(h[size==TRUE&site%in%S3,.(site,hour,day)],Z[,.(site,day)],by=c("site","day")); x <- merge(x,hh,by=c("site","hour"))
-kv <- strsplit(gsub('[{}" ]','',x$concentration_json),","); L <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv))[grepl(":",x,fixed=TRUE)]; L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; L <- L[d<=.7987&!is.na(v)]; L[,x:=NULL]; L[,`:=`(site=x$site[i],day=x$day[i])]
+kv <- strsplit(gsub('[{}" ]','',x$concentration_json),","); L <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv))[grepl(":",x,fixed=TRUE)]; L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; source("./ascent_purpleair/scripts/read_helpers.R"); L <- complete_scans(L,1000)[d<=.7987]; L[,x:=NULL]; L[,`:=`(site=x$site[i],day=x$day[i])]
 um <- sort(unique(L$d)); L[,k:=match(d,um)]; nh <- x[,.(nh=.N),by=.(site,day)]
 d1 <- L[,.(dV=sum(v*pi/6*d^3),nb=.N),by=.(site,day,k)][nh,on=.(site,day)][,dV:=dV/nh]      # dV/dlogD, um3/cm3, mean over the day's valid hours
 stopifnot(uniqueN(d1[,.(site,day)])==nrow(Z)); cat("\nPanel D: hours with a value, share of hour x bin:",round(mean(d1$nb/d1$nh),4)," bins",length(um),um[1],"to",um[length(um)],"um\n")

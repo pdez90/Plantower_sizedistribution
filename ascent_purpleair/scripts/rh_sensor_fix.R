@@ -1,5 +1,5 @@
 # rh_sensor_fix.R: leaves out failed humidity sensors and replaces the humidity at Look Rock. Rule: ascent_purpleair/rh_sensor_plan.md
-# Runs after build_merged_hourly.R and changes pa_rh in merged_hourly.parquet; reported values stay in pa_rh_reported. Safe to run twice.
+# Runs after build_merged_hourly.R and changes pa_rh in merged_hourly.parquet; reported values stay in pa_rh_reported. The same table is then written as merged_hourly.csv.gz. Safe to run twice.
 suppressPackageStartupMessages(library(data.table)); options(width=200,datatable.print.nrows=300)
 F <- "./ascent_purpleair/output/merged_hourly.parquet"; m <- as.data.table(arrow::read_parquet(F)); if(!"pa_rh_reported"%in%names(m)) m[,pa_rh_reported:=pa_rh]; m[,pa_rh:=pa_rh_reported]
 es <- function(t) 6.1094*exp(17.625*t/(t+243.04)); m[,ex:=pmin(100,epa_rh*es(epa_temp_c)/es(pa_temp_c))]; m[,ym:=format(hour,"%Y-%m",tz="UTC")]
@@ -18,6 +18,7 @@ g <- o[!is.na(dew)]; f <- approx(as.numeric(g$hour),g$dew,as.numeric(o$hour))$y;
 o[,was:=!is.na(dew)][was==FALSE,dew:=fifelse(wide[!o$was],NA_real_,f[!o$was])]; cat("hours with interpolated dew point:",o[was==FALSE&!is.na(dew),.N],"; still missing:",o[is.na(dew),.N],"\n")
 m[o,dew:=i.dew,on=.(site,hour)]; m[site%in%rec,ex:=pmin(100,100*es(dew)/es(pa_temp_c))]
 m[site%in%rec,pa_rh:=fifelse(is.na(pa_rh_reported),NA_real_,ex)]; m[,c("ex","ym","cut","dew"):=NULL]
-print(m[,.(reported=mean(pa_rh_reported,na.rm=TRUE),used=mean(pa_rh,na.rm=TRUE),hours_reported=sum(!is.na(pa_rh_reported)),hours_used=sum(!is.na(pa_rh))),by=site]); arrow::write_parquet(m,F)
+print(m[,.(reported=mean(pa_rh_reported,na.rm=TRUE),used=mean(pa_rh,na.rm=TRUE),hours_reported=sum(!is.na(pa_rh_reported)),hours_used=sum(!is.na(pa_rh))),by=site]); arrow::write_parquet(m,F); fwrite(m,"./ascent_purpleair/output/merged_hourly.csv.gz")
+D <- "./ascent_purpleair/output/merged_hourly_dictionary.csv"; dd <- fread(D)[column!="pa_rh_reported"]; r <- dd[column=="pa_rh"]; r[,`:=`(column="pa_rh_reported",source=paste0(source,", as reported"))]; dd[column=="pa_rh",source:="PurpleAir; failed sensors left out, and at Look Rock calculated from the outdoor dew point (rh_sensor_fix.R)"]; fwrite(rbind(dd,r),D)
 # Look Rock days on which a sensor read 99% or more in at least 6 hours while less than 90% was expected (used in a sensitivity check)
 w <- m[site=="LookRock"&!is.na(pa_rh_reported)&!is.na(pa_rh)&pa_rh_reported>=99&pa_rh<90,.(hours=uniqueN(hour)),by=.(day=as.integer(local_std_day))][hours>=6][order(day)]; cat("Look Rock days with false saturation:",nrow(w),"\n"); fwrite(w,"./ascent_purpleair/output/look_rock_false_saturation_days.csv")

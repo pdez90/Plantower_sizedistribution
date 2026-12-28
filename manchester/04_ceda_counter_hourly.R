@@ -14,8 +14,10 @@ A <- rbindlist(lapply(fs, function(f) {
 }))
 A <- A[q == 1 & !is.na(n) & n > 0]
 A[, time := as.POSIXct(floor(t / 3600) * 3600, origin = "1970-01-01", tz = "UTC")]
-# Two files hold the same month for the 3772 in October and November 2022, so a minute can appear twice. As in the
-# first version, the hourly mean is over all records and an hour needs at least 45 of them.
+# Two files hold the same month for the 3772 in October and November 2022, so a minute can appear twice, always with the same value.
+# Each minute counts once, and an hour needs at least 45 different minutes.
+stopifnot(A[, uniqueN(n), by = .(serial, t)][V1 > 1, .N] == 0)
+A <- unique(A, by = c("serial", "t"))
 H <- A[, .(cpc = mean(n), nmin = .N), by = .(serial, time)][nmin >= 45]
 setorder(H, serial, time)
 fwrite(H, file.path(OUT, "manchester_cpc_hourly.csv"), dateTimeAs = "write.csv")

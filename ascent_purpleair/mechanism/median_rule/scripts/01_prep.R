@@ -13,8 +13,8 @@ l <- p[,.(site="LaCasa",station,pa_dist_m=dist_m,hour=datetime_hr,local_std_day=
 l[,pa_ab_fail:=abs(pa_cf1_a-pa_cf1_b)>5&abs(pa_cf1_a-pa_cf1_b)/((pa_cf1_a+pa_cf1_b)/2)>.61]
 s <- rd("ascent_SMPS_L2.parquet",col_select=c("site","hour","qc_outcome","volume_concentration_um3_cm3","concentration_json"))[site%in%S4]
 kv <- strsplit(gsub('[{}" ]','',fifelse(is.na(s$concentration_json),"",s$concentration_json)),","); L <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv))[grepl(":",x,fixed=TRUE)]
-L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d),v=suppressWarnings(as.numeric(v)))]; L <- L[d<=798.7]; ds <- sort(unique(L$d))
-W <- matrix(0,nrow(s),length(ds)); W[cbind(L$i,match(L$d,ds))] <- fifelse(is.na(L$v),0,L$v); N <- W/128; um <- ds/1000; has <- seq_len(nrow(s))%in%L$i; s[,`:=`(ix=.I,concentration_json=NULL,V=as.vector(N%*%(pi/6*um^3)))]
+L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d),v=suppressWarnings(as.numeric(v)))]; source(file.path(OUT,"scripts/read_helpers.R")); L <- complete_scans(L)[d<=798.7]; ds <- sort(unique(L$d))
+W <- matrix(0,nrow(s),length(ds)); W[cbind(L$i,match(L$d,ds))] <- L$v; N <- W/128; um <- ds/1000; has <- seq_len(nrow(s))%in%L$i; s[,`:=`(ix=.I,concentration_json=NULL,V=as.vector(N%*%(pi/6*um^3)))]
 q <- s[site=="LaCasa"]; l <- merge(l,q[,.(hour,smps_qc=qc_outcome)],by="hour",all.x=TRUE)
 e <- rbind(rd("epa_88101_near.parquet"),rd("epa_88502_near.parquet"))[site=="LaCasa"&aqs=="08-031-0026"&!is.na(value)]; e[,pr:=fcase(mcode%in%c(736,738),1L,default=2L)]; l <- merge(l,e[order(hour,pr,param)][,.(ref_pm25=value[1]),by=hour],by="hour",all.x=TRUE)
 h <- rd("epa_RH_DP_near.parquet")[site=="LaCasa"&aqs=="08-031-0026"&param==62201&!is.na(value)]; l <- merge(l,h[order(poc)][,.(epa_rh=value[1]),by=hour],by="hour",all.x=TRUE)

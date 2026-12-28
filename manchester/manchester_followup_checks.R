@@ -1,6 +1,6 @@
 # ---- part 1
 suppressMessages(library(data.table)); setDTthreads(2)
-rd <- function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); x[,time:=as.POSIXct(time,tz="UTC")]; x}
+rd <- function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); for(v in grep("^d[0-9]",names(x),value=TRUE)) set(x,which(is.na(x[[v]])),v,0); x[,time:=as.POSIXct(time,tz="UTC")]; x}   # empty size bins lie outside the range measured that month: sums cover the measured range
 air <- rd("hourly_air.csv"); setnames(air,c("PM2.5","RelHumidity","Temperature"),c("ref","rh","temp")); air[,c("PA1","PA6"):=NULL]
 air <- merge(air,rd("hourly_purpleair_by_monitor.csv"),by="time",all.x=TRUE)
 F1 <- rd("fidas_hourly.csv.gz"); S1 <- rd("smps_hourly.csv.gz")

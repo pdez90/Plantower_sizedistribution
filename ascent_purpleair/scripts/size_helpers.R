@@ -1,10 +1,11 @@
-# size_helpers.R: functions copied verbatim from R_analysis/jpl_bias_analysis.R (JPL), so results are comparable
+# size_helpers.R: functions copied from R_analysis/jpl_bias_analysis.R (JPL), so results are comparable
 LAMBDA <- 0.657; REF_INDEX <- complex(real = 1.52, imaginary = 0.002); N_BOOT <- 1000
 r2 <- function(data, y, xs) {
   d <- as.data.frame(data)[, c(y, xs)]
   d <- d[complete.cases(d), ]
   summary(lm(reformulate(xs, y), data = d))$r.squared
 }
+R2_LEFT_OUT <- new.env(); R2_LEFT_OUT$n <- R2_LEFT_OUT$of <- 0   # resamples left out, and all resamples
 r2_ci <- function(data, y, x, B = N_BOOT) {
   d <- data.table(x = data[[x]], y = data[[y]], w = data$week)[is.finite(x) & is.finite(y)]
   s <- as.matrix(d[, .(n = .N, sx = sum(x), sy = sum(y), sxx = sum(x^2),
@@ -13,7 +14,10 @@ r2_ci <- function(data, y, x, B = N_BOOT) {
     (m[6] - m[2] * m[3] / m[1])^2 / ((m[4] - m[2]^2 / m[1]) * (m[5] - m[3]^2 / m[1]))
   }
   boot <- replicate(B, from_sums(colSums(s[sample(nrow(s), replace = TRUE), , drop = FALSE])))
-  q <- quantile(boot, c(.025, .975), names = FALSE)
+  # a resample of a station with very few weeks can have no spread, so it has no R2: it is left out and counted
+  bad <- sum(is.na(boot)); R2_LEFT_OUT$n <- R2_LEFT_OUT$n + bad; R2_LEFT_OUT$of <- R2_LEFT_OUT$of + B
+  if (bad) cat("Resamples without an R2, left out:", bad, "of", B, "|", y, "on", x, "|", nrow(s), "weeks\n")
+  q <- quantile(boot, c(.025, .975), names = FALSE, na.rm = TRUE)
   data.table(n = nrow(d), R2 = from_sums(colSums(s)), lo = q[1], hi = q[2],
              slope_sign = sign(cor(d$x, d$y)))
 }

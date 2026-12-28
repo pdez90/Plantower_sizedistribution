@@ -44,7 +44,7 @@ b<-days(A[,.(time,pa,ref,rh,temp)],HL$time); dl<-fold(merge(b$d,cl,by="day")[org
 SITES<-list(London=site("London",dl,hl$day,XL[hl$row,],DL,hl$rh,hl$temp,median(kap(dl$org,dl$so4,dl$no3))))
 # ---- Manchester on the same terms
 MA<-fread(file.path(MAN,"hourly_air.csv")); MA[,time:=as.POSIXct(time,tz="UTC")]; W<-fread(lf("manchester_pa_weather.csv")); W[,time:=as.POSIXct(time,tz="UTC")]; MA<-merge(MA[,.(time,pa=pa_med,ref=`PM2.5`)],W[,.(time,rh=pa_rh,temp=pa_temp)],by="time")
-S1<-gz(file.path(MAN,"smps_hourly.csv.gz")); S1[,time:=as.POSIXct(time,tz="UTC")]; S1<-S1[n>=9]; mc<-grep("^d[0-9]",names(S1),value=TRUE); DM<-as.numeric(sub("d","",mc))/1000; XM<-as.matrix(S1[,..mc])/64
+S1<-gz(file.path(MAN,"smps_hourly.csv.gz")); S1[,time:=as.POSIXct(time,tz="UTC")]; S1<-S1[n>=9]; mc<-grep("^d[0-9]",names(S1),value=TRUE); for(v in mc) set(S1,which(is.na(S1[[v]])),v,0); DM<-as.numeric(sub("d","",mc))/1000; XM<-as.matrix(S1[,..mc])/64   # empty size bins lie outside the range measured that month: sums cover the measured range
 MC<-fread(file.path(MAN,"manchester_composition_daily.csv")); MC[,day:=as.IDate(date)]; MC<-MC[n_acsm_h>=18&!is.na(Org)&!is.na(SO4)&!is.na(NO3),.(day,org=pmax(Org,0),so4=pmax(SO4,0),no3=pmax(NO3,0))]
 b<-days(MA,S1$time); dm<-fold(merge(b$d,MC,by="day")[org+so4+no3>.2]); hm<-b$h[day%in%dm$day]; SITES$Manchester<-site("Manchester",dm,hm$day,XM[hm$row,],DM,hm$rh,hm$temp,.267)
 # ---- ASCENT: daily table of the London scripts (corrected humidity), hourly sizes and housing weather for 518 of its 533 days

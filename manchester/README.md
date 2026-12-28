@@ -30,6 +30,8 @@ Licences and citations for the data are in `DATA_SOURCES_AND_LICENCES.md`.
 | 12 | `manchester_laser_humidity.R` | steps 1 to 3, `intermediate/mie_response.RData` (step 6), the shared set-up of step 7 | `manchester_laser_humidity.csv` |
 | 13 | `manchester_attenuation_and_growth.R` | steps 1 to 3, `manchester_pa_weather.csv`, `intermediate/mie_response.RData` (step 6), the shared set-up of step 7 | `manchester_attenuation_and_growth.csv`. Needs `../R/refitted_rmse.R` |
 
+An empty size bin in `smps_hourly.csv.gz`, `fidas_hourly.csv.gz` or `fidasall_hourly.csv.gz` was not measured in that hour. The upper limit of the SMPS changed between months, from 573 to 661 nm, and the FIDAS bins below 0.154 µm are missing in October 2022. Sums over the bins cover the measured range. The counter files for October and November 2022 hold some minutes twice, and each minute is counted once.
+
 `06_compare_with_existing.R <new folder> <old folder>` compares two sets of the step 1 to 4 tables; it is a check, not part of the run.
 
 Two files hold code that several steps share and are loaded with `source()`: `manchester_shared_main.R` (loaders, optics, response functions, daily averaging, scoring with months left out) and `manchester_shared_composition.R` (the same for the composition steps, plus the Mie response, diameter conversion and composition models).

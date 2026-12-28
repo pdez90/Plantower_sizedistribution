@@ -6,8 +6,8 @@ rd <- function(f,...) as.data.table(arrow::read_parquet(file.path(OUT,"output",f
 PR <- c(Rubidoux=sensor("M119"),LookRock=sensor("M168"),SouthDeKalb=sensor("M145"),LaCasa=sensor("M022")); OFF <- c(Rubidoux=-8,LookRock=-5,SouthDeKalb=-5,LaCasa=-7)
 s <- rd("ascent_SMPS_L2.parquet",col_select=c("site","hour","qc_outcome","volume_concentration_um3_cm3","concentration_json"))[site%in%names(PR)]
 kv <- strsplit(gsub('[{}" ]','',fifelse(is.na(s$concentration_json),"",s$concentration_json)),","); L <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv))[grepl(":",x,fixed=TRUE)]
-L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d),v=suppressWarnings(as.numeric(v)))]; L <- L[d<=798.7]; ds <- sort(unique(L$d))
-W <- matrix(0,nrow(s),length(ds)); W[cbind(L$i,match(L$d,ds))] <- fifelse(is.na(L$v),0,L$v); N <- W/128; um <- ds/1000; has <- seq_len(nrow(s))%in%L$i
+L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d),v=suppressWarnings(as.numeric(v)))]; source(file.path(OUT,"scripts/read_helpers.R")); L <- complete_scans(L)[d<=798.7]; ds <- sort(unique(L$d))
+W <- matrix(0,nrow(s),length(ds)); W[cbind(L$i,match(L$d,ds))] <- L$v; N <- W/128; um <- ds/1000; has <- seq_len(nrow(s))%in%L$i
 cat("La Casa top bin, share of qc 1 hours with a bin at/above 790 nm:",L[i%in%which(s$site=="LaCasa"&s$qc_outcome==1),any(d>790),by=i][,mean(V1)],"\n"); s[,`:=`(ix=.I,concentration_json=NULL,V=as.vector(N%*%(pi/6*um^3)))]
 v <- c("site","station","hour","local_std_day","pa_n_readings","pa_cf1_a","pa_cf1_b","pa_ab_fail","pa_rh","pa_temp_c","smps_qc","smps_month_plausible","ref_pm25","epa_rh","epa_temp_c","acsm_qc","acsm_organics_STP_ug_m3","acsm_sulfate_STP_ug_m3","acsm_nitrate_STP_ug_m3","acsm_ammonium_STP_ug_m3","bc_qc","bc_flag","bc6_STP_ng_m3","size_pred")
 m <- rd("merged_hourly.parquet",col_select=all_of(v))[station%in%PR]

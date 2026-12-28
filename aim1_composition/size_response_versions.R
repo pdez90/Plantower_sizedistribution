@@ -16,7 +16,7 @@ LV <- c(V1="V1 Eq. 16, no roll-off (first reported)",V2="V2 Eq. 16, Figure 5 rol
 ## Hourly response per unit volume from the SMPS bins
 s <- as.data.table(arrow::read_parquet(file.path(OUTA,"output/ascent_SMPS_L2.parquet"),col_select=c("site","hour","concentration_json")))[site%in%S3]
 kv <- strsplit(gsub('[{}" ]','',fifelse(is.na(s$concentration_json),"",s$concentration_json)),","); L <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv))[grepl(":",x,fixed=TRUE)]
-L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; L <- L[d<=.7987&!is.na(v)]
+L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; source("./ascent_purpleair/scripts/read_helpers.R"); L <- complete_scans(L,1000)[d<=.7987]
 um <- sort(unique(L$d)); cs <- vapply(um,H$scatter,0); L[,`:=`(k=match(d,um),vol=v*pi/6*d^3)]
 for(v in names(RF)) set(L,j=v,value=L$v*(cs*RF[[v]](um))[L$k])
 R4 <- L[,c(list(vol=sum(vol)),lapply(.SD,sum)),by=i,.SDcols=names(RF)]; for(v in names(RF)) set(R4,j=v,value=R4[[v]]/R4$vol)

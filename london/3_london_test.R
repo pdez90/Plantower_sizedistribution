@@ -62,7 +62,7 @@ fwrite(L,"london_daily_analysis.csv")
 # ---- Manchester on the same terms: SMPS alone, same size limits, the PurpleAirs' own weather
 MA<-fread(file.path(MANCHESTER,"hourly_air.csv")); setnames(MA,"PM2.5","ref"); MA[,time:=as.POSIXct(time,tz="UTC")]; W<-fread("manchester_pa_weather.csv"); W[,time:=as.POSIXct(time,tz="UTC")]
 MA<-merge(MA[,.(time,pa_med,ref,orh=RelHumidity,otemp=Temperature)],W[,.(time,rh=pa_rh,temp=pa_temp)],by="time")
-S1<-gz(file.path(MANCHESTER,"smps_hourly.csv.gz")); S1[,time:=as.POSIXct(time,tz="UTC")]; S1<-S1[n>=9]; mc<-grep("^d[0-9]",names(S1),value=TRUE); DM<-as.numeric(sub("d","",mc))/1000; XM<-as.matrix(S1[,..mc])/64
+S1<-gz(file.path(MANCHESTER,"smps_hourly.csv.gz")); S1[,time:=as.POSIXct(time,tz="UTC")]; S1<-S1[n>=9]; mc<-grep("^d[0-9]",names(S1),value=TRUE); for(v in mc) set(S1,which(is.na(S1[[v]])),v,0); DM<-as.numeric(sub("d","",mc))/1000; XM<-as.matrix(S1[,..mc])/64   # empty size bins lie outside the range measured that month: sums cover the measured range
 PM<-preds(S1$time,XM,DM); M<-daily(MA,PM); per<-function(x) fifelse(x<=as.IDate("2020-08-31"),"Manchester, to Aug 2020",fifelse(x<=as.IDate("2021-08-31"),"Manchester, Sep 2020 to Aug 2021","Manchester, from Sep 2021"))
 cat("\n== 5. Manchester, same terms\n"); M[,period:=per(day)]; for(p0 in unique(M$period)){R[[length(R)+1]]<-score(M[period==p0],p0); show(R[[length(R)]])}
 fwrite(M,"manchester_matched_daily.csv")

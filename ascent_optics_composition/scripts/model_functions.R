@@ -1,6 +1,6 @@
 # model_functions.R: inputs and functions shared by 03_models.R and 06_added_checks.R.
 source("scripts/config.R"); source("scripts/optics.R"); X <- readRDS(L("hours.rds")); z <- X$z; N <- X$N; um <- X$um
-if(!file.exists(lut_file)) saveRDS(make_lut(),lut_file); U <- readRDS(lut_file)
+source(file.path(PAPER,"ascent_purpleair/scripts/cached.R")); U <- cached(lut_file,character(0),"scripts/optics.R",make_lut)
 ok <- !is.na(z$bc)&!is.na(z$ebc660)&!is.na(z$org); cat("hours",nrow(z),"with composition and AE33",sum(ok),"\n"); z <- z[ok]; N <- N[ok,]
 source(file.path(PAPER,"ascent_purpleair/mechanism/primary_v3/scripts/scan_diameter.R")); um_c <- scan_true(um)     # section P: diameters after the scan correction
 V <- volumes(z$so4,z$no3,z$org,z$chl,z$bc); Vt <- rowSums(V); stopifnot(all(Vt>0)); f <- V/Vt; colnames(f) <- CP$comp

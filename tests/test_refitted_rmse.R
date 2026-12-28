@@ -5,5 +5,8 @@ slow <- function(k, E = NULL, v) { e <- if (is.null(E)) sapply(X, function(x) { 
   e <- cbind(e, m = e[cbind(1:n, mix$m[month+1])]); list(e = e, r = sqrt(colSums(k*v*e^2)/sum(k*v))) }
 for (weighted in c(FALSE, TRUE)) { v <- if (weighted) w else rep(1, n); r <- refitted_rmse(Z, Q, y, month, week, W, if (weighted) w, none = TRUE, mix = mix); e0 <- slow(rep(1, n), v = v); stopifnot(max(abs(r$est-e0$r)) < 1e-9, r$failed == 0)
   F <- t(apply(W, 1, function(b) slow(b[week+1], e0$e[, 1:4], v)$r)); R <- t(apply(W, 1, function(b) slow(b[week+1], v = v)$r)); cat(if (weighted) "weighted:" else "unweighted:", "largest difference, predictions fixed", signif(max(abs(F-r$fixed)), 2), ", refitted", signif(max(abs(R-r$refit)), 2), "\n"); stopifnot(max(abs(F-r$fixed)) < 1e-9, max(abs(R-r$refit)) < 1e-8) }
+# two choices made before, and a month that holds one week only
+o <- month < 4 | week == max(week); m2 <- list(m = mix$m, k = c(3, 1, 1, 2, 3)); wk2 <- match(week[o], sort(unique(week[o]))); W2 <- week_draws(wk2, 20, 4); f <- function(m) refitted_rmse(Z[o, ], Q[o, ], y[o], month[o], wk2, W2, mix = m); b <- f(m2); a1 <- f(m2["m"]); a2 <- f(m2["k"])
+stopifnot(length(unique(wk2[month[o] == 4])) == 1, all.equal(b$refit[, c("m", "k")], cbind(m = a1$refit[, "m"], k = a2$refit[, "k"])), all.equal(b$est[c("m", "k")], c(a1$est["m"], a2$est["k"])))
 set.seed(5); g <- split(seq_len(n), week); a <- t(replicate(30, tabulate(unlist(g[sample.int(length(g), replace = TRUE)]), n))); stopifnot(all(a == week_draws(week, 30, 5)[, week+1]))
 cat("refitted_rmse.R agrees with ordinary least squares\n")

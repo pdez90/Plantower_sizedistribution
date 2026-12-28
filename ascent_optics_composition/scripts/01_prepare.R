@@ -19,7 +19,7 @@ nz <- z[,.(hz=.N),by=.(site,day)][hz>=18]; D <- merge(DI,nz,by=c("site","day"));
 D[,`:=`(lp=log(pa),ly=log(ref),lr=log(pa)-log(ref),mon=format(as.Date(day,origin="1970-01-01"),"%Y-%m"),week=floor((day+3)/7))]; print(D[,.(days=.N,weeks=uniqueN(week),months=uniqueN(mon)),by=site])
 ## SMPS bins for these hours
 z <- z[D[,.(site,day)],on=.(site,day),nomatch=0]; s <- rp("ascent_purpleair/output/ascent_SMPS_L2.parquet",col_select=c("site","hour","concentration_json"))[site%in%S5]; s <- s[z[,.(site,hour)],on=.(site,hour)]; stopifnot(!anyNA(s$concentration_json),nrow(s)==nrow(z))
-kv <- strsplit(gsub('[{}" ]','',s$concentration_json),","); X <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv)); X[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; X <- X[d<=.7987&!is.na(v)]
+kv <- strsplit(gsub('[{}" ]','',s$concentration_json),","); X <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv)); X[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; source(file.path(PAPER,"ascent_purpleair/scripts/read_helpers.R")); X <- complete_scans(X,1000)[d<=.7987]; stopifnot(uniqueN(X$i)==nrow(z))
 um <- sort(unique(X$d)); N <- matrix(0,nrow(z),length(um)); N[cbind(X$i,match(X$d,um))] <- X$v/128                  # number per bin (128 channels per decade), sample conditions
 setcolorder(z,c("site","hour","day")); z[,row:=.I]; h1 <- h[,.(site,hour,pa_h=pa,rh_in,tc_in,ref_h=fifelse(!is.na(pa)&!is.na(ref)&is.finite(rh_in)&is.finite(tc_in),ref,NA_real_))]; z <- merge(z,h1,by=c("site","hour"),all.x=TRUE)[order(row)]; stopifnot(identical(z$row,seq_len(nrow(N))))
 ## missing hours: mean of the day's valid hours (all hours of the day, not only SMPS hours)

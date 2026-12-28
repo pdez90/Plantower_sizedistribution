@@ -2,7 +2,7 @@
 # conversion (mapfor), signals (sigrow), volume (vol) and the composition models (run_models).
 # Sourced by manchester_composition_and_instrument_checks.R, manchester_acsm_sensitivity.R, manchester_laser_humidity.R and manchester_attenuation_and_growth.R.
 suppressMessages(library(data.table)); setDTthreads(2)
-rd <- function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); x[,time:=as.POSIXct(time,tz="UTC")]; x}
+rd <- function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); for(v in grep("^d[0-9]",names(x),value=TRUE)) set(x,which(is.na(x[[v]])),v,0); x[,time:=as.POSIXct(time,tz="UTC")]; x}   # empty size bins lie outside the range measured that month: sums cover the measured range
 air <- rd("hourly_air.csv"); setnames(air,c("PM2.5","RelHumidity","Temperature"),c("ref","rh","temp")); air[,c("PA1","PA6"):=NULL]
 air <- merge(air,rd("hourly_purpleair_by_monitor.csv"),by="time",all.x=TRUE)
 F1 <- rd("fidas_hourly.csv.gz")

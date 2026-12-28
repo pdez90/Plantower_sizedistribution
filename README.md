@@ -29,6 +29,8 @@ install.packages(c("shiny", "bslib"))
 
 A full run takes about 1.5 to 2.5 hours on a 16-core computer, depending on what else is running. `Rscript run_all.R from=v3` restarts at a stage. If an input of a stage is missing, `run_all.R` names the file and the stage or data source it comes from, and either stops before running anything or says which stages it leaves out. Each script runs in its own clean R session, and the run stops at the first failure.
 
+Some slow steps save their result and use it again later. A saved file is used only if its inputs, the code that makes it and the file itself are unchanged since it was written (`ascent_purpleair/scripts/cached.R`). Otherwise it is made again.
+
 ## What can be rerun
 
 | Part | With this repository | With public downloads | Needs data that are not public |
@@ -50,7 +52,7 @@ Results that others cannot repeat, because they need the JPL instrument files: T
 | Stage | What it does | Folder |
 |:--|:--|:--|
 | setup | Links the raw data, records file sizes, MD5 sums and package versions | `00_setup.R` |
-| tests | Checks the light-scattering function in every script against independent values, and the refitted intervals against ordinary least squares | `tests/` |
+| tests | Checks the light-scattering function in every script against independent values, the refitted intervals against ordinary least squares, how missing size bins and repeated records are read, and when a saved file may be used again | `tests/` |
 | wu_boor | Published urban size distributions | `wu_boor/` |
 | jpl | JPL: daily files, size range, diameters, comparison of size instruments, filter composition | `R/01`, `R_analysis/` |
 | ascent | PurpleAir, EPA and ASCENT files to one hourly table. Leaves out failed humidity sensors (`ascent_purpleair/rh_sensor_plan.md`) | `ascent_purpleair/scripts/` |

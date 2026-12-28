@@ -20,7 +20,7 @@ SHIFT <- as.integer(sub("shift used ","",grep("^shift used",readLines(file.path(
 S[,hr:=as.POSIXct(ceiling(as.numeric(end)/3600-1e-6)*3600,tz="UTC",origin="1970-01-01")+SHIFT*3600]; H <- S[,c(.(n=.N),lapply(.SD,mean)),by=.(time=hr),.SDcols=dc][n>=3]
 h <- merge(A[,.(time,pa=pa_med,ref=PM2.5,rh=pa_rh,temp=pa_temp)],H[,.(time,row=.I)],by="time"); put("London",h[,.(time,day=as.IDate(time),pa,ref,rh,temp)],as.matrix(H[h$row,..dc]),as.numeric(sub("d","",dc))/1000)
 M <- fread(file.path(UK,"../manchester/hourly_air.csv")); M[,time:=utc(time)]; W <- fread(WX); W[,time:=utc(time)]; M <- merge(M[,.(time,pa=pa_med,ref=PM2.5)],W[,.(time,rh=pa_rh,temp=pa_temp)],by="time")
-S1 <- gz(file.path(UK,"../manchester/smps_hourly.csv.gz")); S1[,time:=utc(time)]; S1 <- S1[n>=9]; mc <- grep("^d[0-9]",names(S1),value=TRUE); h <- merge(M,S1[,.(time,row=.I)],by="time")
+S1 <- gz(file.path(UK,"../manchester/smps_hourly.csv.gz")); S1[,time:=utc(time)]; S1 <- S1[n>=9]; mc <- grep("^d[0-9]",names(S1),value=TRUE); for(v in mc) set(S1,which(is.na(S1[[v]])),v,0); h <- merge(M,S1[,.(time,row=.I)],by="time")   # empty size bins lie outside the range measured that month: sums cover the measured range
 put("Manchester",h[,.(time,day=as.IDate(time),pa,ref,rh,temp)],as.matrix(S1[h$row,..mc])/64,as.numeric(sub("d","",mc))/1000)
 ## daily predictors
 signals <- function(s,kappa) { D <- s$D; X <- s$X; v <- pi/6*D^3; o <- data.table(vol=as.vector(X%*%v),v05=as.vector(X[,D<.5]%*%v[D<.5])); m0 <- complex(real=1.52,imaginary=.002)

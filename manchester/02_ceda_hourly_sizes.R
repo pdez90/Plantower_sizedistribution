@@ -23,12 +23,13 @@ read_sizes <- function(folder) {
     x
   }), use.names = TRUE, fill = TRUE)
 }
+# The largest SMPS diameter changes between months (572 to 661 nm) and the FIDAS starts at 0.154 um in October 2022. A bin outside the range of
+# its month is left empty, not zero. The scripts that read these tables add up the measured range.
 hourly <- function(x, sel) {
   y <- x[sel]; dc <- grep("^d[0-9]", names(y), value = TRUE)
   dc <- dc[order(as.numeric(sub("d", "", dc)))]
   y[, time := as.POSIXct(floor(t / 3600) * 3600, origin = "1970-01-01", tz = "UTC")]
   o <- y[, c(.(n = .N), lapply(.SD, mean)), by = time, .SDcols = dc]
-  for (v in dc) set(o, which(is.na(o[[v]])), v, 0)
   setorder(o, time); setcolorder(o, c("time", "n", dc)); o
 }
 wr <- function(o, name) { f <- file.path(OUT, name); fwrite(o, sub("\\.gz$", "", f), dateTimeAs = "write.csv"); system2("gzip", c("-f", sub("\\.gz$", "", f))) }

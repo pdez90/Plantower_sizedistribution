@@ -18,7 +18,7 @@ refitted_rmse <- function(Z, Q, y, group, week, W, weight = NULL, none = FALSE, 
   part <- function(v) list(ZZ = matrix(v[ix[[1]]], p), ZQ = matrix(v[ix[[2]]], p), Zy = v[ix[[3]]], QQ = v[ix[[4]]], Qy = v[ix[[5]]], yy = v[ix[[6]]])
   fit <- function(s) { A <- tryCatch(solve(s$ZZ), error = function(e) NULL); if (is.null(A)) return(NULL); g0 <- as.vector(A %*% s$Zy); H <- A %*% s$ZQ; r <- s$QQ-colSums(s$ZQ*H); r[r <= 1e-10*abs(s$QQ)] <- NA; b <- (s$Qy-as.vector(crossprod(s$ZQ, g0)))/r; list(b = b, g = g0-H*rep(b, each = p), g0 = g0) }
   sse <- function(f, s) { v <- if (is.null(f)) rep(NA_real_, J) else s$yy-2*(colSums(f$g*s$Zy)+f$b*s$Qy)+colSums(f$g*(s$ZZ %*% f$g))+2*f$b*colSums(f$g*s$ZQ)+f$b^2*s$QQ; if (none) v <- c(v, if (is.null(f)) NA_real_ else s$yy-2*sum(f$g0*s$Zy)+sum(f$g0*(s$ZZ %*% f$g0))); v }
-  pickm <- function(M, g) if (is.null(mix)) M else cbind(M, vapply(mix, function(m) M[, m[g]], numeric(nrow(M)))) # M: one row per resample or cell, all of group g
+  pickm <- function(M, g) if (is.null(mix)) M else cbind(M, matrix(vapply(mix, function(m) M[, m[g]], numeric(nrow(M))), nrow = nrow(M))) # M: one row per resample or cell, all of group g
   allc <- colSums(P); f1 <- lapply(seq_len(G), function(g) fit(part(allc-colSums(P[cg == g, , drop = FALSE])))); E <- matrix(0, length(id), J+none+length(mix))
   for (g in seq_len(G)) { i <- which(cg == g); M <- t(vapply(i, function(c) sse(f1[[g]], part(P[c, ])), numeric(J+none))); if (J+none == 1) M <- matrix(M, ncol = 1); E[i, ] <- pickm(M, g) }
   K <- W[, cw, drop = FALSE]; n1 <- P[, at[8]]; nB <- as.vector(K %*% n1); TOT <- K %*% P; S <- matrix(0, nrow(W), ncol(E))

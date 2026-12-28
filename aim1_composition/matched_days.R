@@ -9,7 +9,7 @@ det_fig5 <- function(D) approx(c(.20,.22,.24,.25,.26,.28,.30),c(.01,.08,.30,.48,
 ## Hourly predicted response from the SMPS bins, all five sites
 s <- as.data.table(arrow::read_parquet(file.path(OUTA,"output/ascent_SMPS_L2.parquet"),col_select=c("site","hour","concentration_json")))[site%in%SITES]
 kv <- strsplit(gsub('[{}" ]','',fifelse(is.na(s$concentration_json),"",s$concentration_json)),","); L <- data.table(i=rep(seq_along(kv),lengths(kv)),x=unlist(kv))[grepl(":",x,fixed=TRUE)]
-L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; L <- L[d<=.7987&!is.na(v)]
+L[,c("d","v"):=tstrsplit(x,":",fixed=TRUE)][,`:=`(d=as.numeric(d)/1000,v=suppressWarnings(as.numeric(v)))]; source("./ascent_purpleair/scripts/read_helpers.R"); L <- complete_scans(L,1000)[d<=.7987]
 um <- sort(unique(L$d)); cs <- vapply(um,H$scatter,0); w1 <- cs*H$sizing_eff(um); w3 <- cs*eff_table1(um)*det_fig5(um); L[,k:=match(d,um)]
 R <- L[,.(vol=sum(v*pi/6*d^3),V1=sum(v*w1[k]),V3=sum(v*w3[k])),by=i][,`:=`(V1=V1/vol,V3=V3/vol)]; R <- cbind(s[R$i,.(site,hour)],R[,.(V1,V3)])
 z <- m[smps_qc%in%1&smps_month_plausible%in%TRUE&is.finite(size_pred)&size_pred>0&!(site=="Rubidoux"&hour>=as.POSIXct("2024-07-18",tz="UTC")&hour<as.POSIXct("2024-07-31",tz="UTC"))]

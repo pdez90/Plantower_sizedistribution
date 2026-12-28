@@ -1,7 +1,7 @@
 # Shared loaders, optics, response functions, daily aggregation and month-left-out scoring for the Manchester scripts.
 # Sourced by manchester_main_tests.R, manchester_flags_counter_calibration.R, manchester_period_boundary.R and manchester_small_particle_weight.R.
 suppressMessages(library(data.table)); setDTthreads(2)
-rd <- function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); x[,time:=as.POSIXct(time,tz="UTC")]; x}
+rd <- function(f){x<-if(grepl("gz$",f)) fread(cmd=paste("gzip -dc",f)) else fread(f); for(v in grep("^d[0-9]",names(x),value=TRUE)) set(x,which(is.na(x[[v]])),v,0); x[,time:=as.POSIXct(time,tz="UTC")]; x}   # empty size bins lie outside the range measured that month: sums cover the measured range
 air <- rd("hourly_air.csv"); setnames(air,c("PM2.5","RelHumidity","Temperature"),c("ref","rh","temp"))
 F1 <- rd("fidas_hourly.csv.gz"); Fa <- rd("fidasall_hourly.csv.gz"); S1 <- rd("smps_hourly.csv.gz")
 # ---- optics: total Mie scattering cross-section (um^2), m = 1.52+0.002i, 0.657 um

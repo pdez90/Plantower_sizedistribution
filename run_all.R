@@ -13,8 +13,8 @@ source("config.R"); Sys.unsetenv(c("MR_OUT","SCAN_ZETA","TEST","NB","K3_TEST","D
 US <- file.exists("aim1_composition/output/connect_days.csv")||file.exists(RAW$purpleair) # US results at hand, or the data to make them
 S <- list(); st <- function(stage,script,args="",env="",wd=".",log=NULL,also=NULL) S[[length(S)+1]] <<- list(stage=stage,script=script,args=args,env=env,wd=wd,log=log,also=also)
 st("setup","00_setup.R")
-## Tests of shared code: the calculation of light scattering against independent values, and the refitted intervals against ordinary least squares
-for(f in c("test_mie","test_refitted_rmse")) st("tests",paste0("tests/",f,".R"),env=UTF8)
+## Tests of shared code: the calculation of light scattering against independent values, the refitted intervals against ordinary least squares, and the reading of size bins and long samples
+for(f in c("test_mie","test_refitted_rmse","test_reading_and_reuse")) st("tests",paste0("tests/",f,".R"),env=UTF8)
 ## Published urban size distributions (Wu and Boor 2021)
 for(f in c("wu_boor_parse.R","wu_boor_response.R","wu_boor_extrapolation.R")) st("wu_boor",f,wd="wu_boor")
 ## JPL

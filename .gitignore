@@ -6,6 +6,8 @@ logs/
 **/downloads/
 *.parquet
 *.rds
+*.key
+merged_hourly.csv.gz
 raw_input_files.csv
 .DS_Store
 .Rhistory
