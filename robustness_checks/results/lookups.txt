@@ -1,0 +1,88 @@
+== CF=1. ASCENT, where the archive names both outputs
+channel a : monitor-hours 346205 ; CF=1 above 119661 ; equal 226395 ; below 149 ; below by more than 0.05 45 
+channel b : monitor-hours 346205 ; CF=1 above 109806 ; equal 236259 ; below 140 ; below by more than 0.05 48 
+
+== CF=1. QUANT hourly file
+flags:
+     location   flag      N
+       <char> <char>  <int>
+1: Manchester        391821
+2:     London        223888
+3: Manchester  Error     21
+     location channel_hours   both only_one neither    tie indoor_higher atmospheric_higher
+       <char>         <int>  <int>    <int>   <int>  <int>         <int>              <int>
+1:     London        114648 109240     5408       0  82821            88              26331
+2: Manchester        198768 193099     5623      46 161219         18674              13206
+monitor-channel-months, by whether the indoor label is the higher one in all hours, none, or both ways
+     location months always_indoor always_atmospheric mixed mixed_1_to_99
+       <char>  <int>         <int>              <int> <int>         <int>
+1:     London    155             0                117    38            18
+2: Manchester    297            60                107   130            80
+
+== Humidity: affected analysis days
+[1] "pa_rh"          "epa_rh"         "epa_rh_dist_m"  "pa_rh_reported"
+Rubidoux               days 161; days with a removed or replaced reading 147; median absolute change in daily RH 0.09, largest 4.78 points
+LookRock               days 159; days with a removed or replaced reading 159; median absolute change in daily RH 2.52, largest 16.77 points
+SouthDeKalb            days 213; days with a removed or replaced reading 0; median absolute change in daily RH 0.00, largest 0.00 points
+Rubidoux 1176          days 217; days with a removed or replaced reading 198; median absolute change in daily RH 0.07, largest 4.78 points
+LookRock 1176          days 231; days with a removed or replaced reading 231; median absolute change in daily RH 2.31, largest 16.77 points
+SouthDeKalb 1176       days 343; days with a removed or replaced reading 0; median absolute change in daily RH 0.00, largest 0.00 points
+QueensCollege 1176     days 111; days with a removed or replaced reading 0; median absolute change in daily RH 0.00, largest 0.00 points
+Lawrenceville 1176     days 274; days with a removed or replaced reading 0; median absolute change in daily RH 0.00, largest 0.00 points
+Look Rock false-saturation days in the 533: 37 in the 1,176: 48 
+Manchester, 441 days: with a reading of the monitor left out throughout 434 ; with a reading of the two monitors left out from July 2022 0 ; median monitors left per day 3 
+London, 417 days: days where the monitor used differs from the three-monitor median by >0.01 402 ; by more than 5 points 102 ; largest 27.4 
+
+== Outdoor weather distance (m)
+            site    rh  temp
+          <char> <num> <num>
+1: Lawrenceville     0     0
+2:      LookRock     0     0
+3: QueensCollege 17853     0
+4:      Rubidoux    22    22
+5:   SouthDeKalb     0     0
+
+== Reference records on the days of the five-station analysis: hours by method and qualifier, then days by method
+             site ref_param ref_method_code ref_qualifier hours
+           <char>     <int>           <int>        <char> <int>
+ 1: Lawrenceville     88101             638             6  5663
+ 2: Lawrenceville     88101             738             6   847
+ 3:      LookRock     88502             715                5449
+ 4: QueensCollege     88101             636                2563
+ 5: QueensCollege     88101             736                  44
+ 6: QueensCollege     88101             636            IF    20
+ 7: QueensCollege     88101             636            IP     1
+ 8:      Rubidoux     88101             170                5122
+ 9:      Rubidoux     88101             170            IT     4
+10:   SouthDeKalb     88101             638                7679
+11:   SouthDeKalb     88101             738                 158
+12:   SouthDeKalb     88101             638            IM   152
+13:   SouthDeKalb     88101             638            1V   112
+14:   SouthDeKalb     88101             638             V    44
+15:   SouthDeKalb     88101             638            IH     6
+16:   SouthDeKalb     88101             738            IM     1
+            site ref_method_code  days      first       last
+          <char>           <int> <int>     <Date>     <Date>
+1: Lawrenceville             638   238 2023-07-23 2024-12-30
+2: Lawrenceville             738    36 2023-11-23 2024-01-31
+3:      LookRock             715   231 2023-11-01 2024-12-30
+4: QueensCollege             736     2 2023-07-11 2023-07-12
+5: QueensCollege             636   109 2023-07-14 2024-12-31
+6:      Rubidoux             170   217 2023-09-21 2024-12-30
+7:   SouthDeKalb             738     7 2023-07-11 2023-07-27
+8:   SouthDeKalb             638   336 2023-08-01 2024-12-31
+three primary stations, matched days: days by method
+          site ref_method_code  days
+        <char>           <int> <int>
+1:    Rubidoux             170   161
+2:    LookRock             715   159
+3: SouthDeKalb             638   213
+
+== Denver La Casa: hours and days left after each step of the data screening
+     site                              step hours days_with_18h
+   <char>                            <char> <int>         <int>
+1: LaCasa station hours with a kept monitor  9448           353
+2: LaCasa                         size qc 1  2925           116
+3: LaCasa              size month plausible  2871           115
+4: LaCasa                   reference PM2.5  2826           113
+5: LaCasa                                RH  2808           112

@@ -1,13 +1,13 @@
 # Where each table and figure of the paper comes from
 
-The numbers are those of version 7.2 of the paper, "Particle size and composition help explain PurpleAir measurement bias but improve PM2.5 calibration inconsistently", 28 December 2026. Tables in the paper are rounded and laid out by hand from these files.
+The numbers are those of version 7.9.2 of the paper, "Particle size and composition help explain PurpleAir measurement bias but improve PM2.5 calibration inconsistently", 29 December 2026. Tables in the paper are rounded and laid out by hand from these files.
 
 ## Figures
 
 | Figure | File | Script |
 |:--|:--|:--|
 | 1 | `figures_us_uk/figure1.png` | `figures_us_uk/figure_1_us_uk.R`, with tables made by `figure_1_us_uk_data.R` |
-| 2, 3 | `figures_us_uk/figure2.png`, `figure3.png` | `figures_us_uk/figures_2_3_cross_site.R` |
+| 2, 3 | `figures_us_uk/figure2.png`, `figure3.png` | `figures_us_uk/figures_2_3_cross_site.R`. The values of Figure 3 are in `figure_3_values.csv` and `figure_3_changes.csv` |
 | 4, 5 | `figures_us_uk/figure4.png`, `figure5.png` | `figures_us_uk/figures_4_5_S8.R` |
 | S1, S2, S3, S4, S6 | `figures/figureS1.png` and so on | `figures/figures_S1_to_S6.R`, called by `R/60_figures.R` |
 | S5 | `figures/figureS5.png` | `figure5_check/3_figure.R` |
@@ -98,3 +98,24 @@ A script given as "the same" is `R/50_manuscript_tables.R`. Tables S3.2.1 to S7.
 | S72 | `manchester/manchester_calibration_refitted.csv` | `manchester/manchester_calibration_refitted.R` |
 | S73 | `london/london_composition_models.csv` | `london/4_london_composition_calibration.R` |
 | S74 | `london/london_transfer.csv`, `ascent_to_uk.csv` | `london/6_ascent_to_uk_and_attenuation.R` |
+| S75 | Days of each sample: `manchester/manchester_day_counts.csv`, `common_model/common_days.csv`, `tables/si_qc.csv`, `london/london_complete_days.csv`, `robustness_checks/results/E1_retained_excluded.csv` | several |
+| S76 | `ascent_purpleair/output/rh_sensors_left_out.csv`, `rh_sensor_check.csv`, `robustness_checks/results/lookups.txt`, `la_casa_humidity_rule.csv` | `ascent_purpleair/scripts/rh_sensor_fix.R`, `robustness_checks/7_lookups.R`, `8_la_casa_humidity.R` |
+| S77 | `robustness_checks/results/lookups.txt`. Names of the instruments are from the EPA table of method codes | `robustness_checks/7_lookups.R` |
+| S78 | `optical_response_to_calibration/results/local_results.csv`, `transfer_results.csv`, columns `change_from_A`, `A_lo` and `A_hi` | `optical_response_to_calibration/` |
+| S79 | `robustness_checks/results/C_blocks_buffers.csv` | `robustness_checks/2_blocks_buffers.R` |
+| S80 | `robustness_checks/results/A_inside_outside.csv`, rows "five stations" and "maha_purpleair" | `robustness_checks/3_distance.R` |
+| S81 | `robustness_checks/results/B_error_measures.csv` | `robustness_checks/4_error_measures.R` |
+| S82 | `robustness_checks/results/E2_removed.csv`, `E2_months.csv`, `E2_with_without_rule.csv`, and for Denver La Casa `lookups.txt` | `robustness_checks/6_retained_excluded.R`, `7_lookups.R` |
+
+## Sections with numbers that are not in a table
+
+| Section | Values | Script |
+|:--|:--|:--|
+| S19.1 | `figures_us_uk/panel_b.csv`, `panel_c.csv`, `panel_d.csv` | `figures_us_uk/figure_1_us_uk_data.R` |
+| S19.2 | `figures_us_uk/refitted_intervals_bias_calibration.csv` | `figures_us_uk/refitted_intervals.R` |
+| S19.3 | `aim1_composition/output/transfer_refitted_intervals.csv` | `aim1_composition/transfer_refitted_intervals.R` |
+| S21.1 | `robustness_checks/results/C_blocks_buffers.csv`, `C_transfer_blocks.csv` | `robustness_checks/2_blocks_buffers.R` |
+| S21.2 | `robustness_checks/results/A_inside_outside.csv`, `A_single_ranges.csv` | `robustness_checks/3_distance.R` |
+| S21.3 | `robustness_checks/results/B_error_measures.csv`, `B_error_by_level.csv` | `robustness_checks/4_error_measures.R` |
+| S21.4 | `robustness_checks/results/D_manchester_weather.csv` | `robustness_checks/5_manchester_weather.R` |
+| S21.5 | `robustness_checks/results/E1_retained_excluded.csv` | `robustness_checks/6_retained_excluded.R` |

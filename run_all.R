@@ -3,7 +3,7 @@
 #   Rscript run_all.R jpl v3          only the named stages (setup must have been run once)
 #   Rscript run_all.R from=v3         that stage and all later ones
 #   Rscript run_all.R comp2 tables start=figure1_sites.R   those stages, beginning at that script of the first one (to resume after a stop)
-# Stages: setup tests wu_boor jpl ascent comp1 original median v3 comp2 optics detection_humidity limit figure5 tm versions manchester london common_model small_particles optical_calibration figures_us_uk tables
+# Stages: setup tests wu_boor jpl ascent comp1 original median v3 comp2 optics detection_humidity limit figure5 tm versions manchester london common_model small_particles optical_calibration robustness figures_us_uk tables
 # Stages that need data that are not here (NEED, below) are named with the reason. A run that starts part of the way, or a stage asked for by name, stops at once if an input is missing.
 # A script that fails is reported and the run stops, so that later results never rest on a missing step. Logs in logs/, times in logs/status_<stage>.csv
 if(!file.exists("run_all.R")) stop("Run this from the main folder of the repository"); Sys.setenv(LC_ALL="C") # one text and sorting convention for every script, whatever the computer uses
@@ -66,6 +66,8 @@ for(f in c("common_model","transfer_pairs")) st("common_model",paste0(f,".R"),ar
 st("small_particles","run_all.R",args=c("../london","../manchester","../ascent_purpleair/mechanism/primary_v3/output/hourly_bins.rds","../aim1_composition/output/connect_days.csv","../inputs/table_mountain","local_only","results"),env="OPENBLAS_NUM_THREADS=1",wd="small_particle_response")
 ## Does a better optical response give a better calibration? Needs the ASCENT stages (PurpleAir data) and London
 st("optical_calibration","optical_response_to_calibration.R",args=c("../london","../ascent_optics_composition/local_only/ascent_size_bins_518_days.csv.gz","results"),env="OPENBLAS_NUM_THREADS=1",wd="optical_response_to_calibration")
+## Exploratory checks of Section S21: resampling blocks, distance of excluded stations, error measures, weather source, retained days, screening. Needs the ASCENT stages (PurpleAir data), Manchester and London
+for(f in c("1_inputs","2_blocks_buffers","3_distance","4_error_measures","5_manchester_weather","6_retained_excluded","7_lookups","8_la_casa_humidity")) st("robustness",paste0(f,".R"),env="OPENBLAS_NUM_THREADS=1",wd="robustness_checks",also=switch(f,`7_lookups`="robustness_checks/results/lookups.txt",`8_la_casa_humidity`="robustness_checks/results/la_casa_humidity_rule.txt"))
 ## Figures 1 to 5, S7 and S8. The tables of Figure 1 need the ASCENT stages (PurpleAir data); without them the released tables are used
 if(US) st("figures_us_uk","figure_1_us_uk_data.R",args=c("..","../london","."),env=UTF8,wd="figures_us_uk")
 for(f in c("refitted_intervals","figure_1_us_uk","figure_S7_uk_sites","figures_4_5_S8","figures_2_3_cross_site")) st("figures_us_uk",paste0(f,".R"),env=UTF8,wd="figures_us_uk")
@@ -101,8 +103,13 @@ small_particles | aim1_composition/output/connect_days.csv | comp1 |
 small_particles | london/london_test_log.txt | london |
 small_particles | inputs/table_mountain | setup | table_mountain
 optical_calibration | ascent_optics_composition/local_only/ascent_size_bins_518_days.csv.gz | optics |
-optical_calibration | london/ascent_tables/ascent_daily.csv | london |")
-OPT <- c("common_model","small_particles","optical_calibration") # may be left out of a longer run: their released tables then stay as they are
+optical_calibration | london/ascent_tables/ascent_daily.csv | london |
+robustness | ascent_purpleair/output/merged_hourly.parquet | ascent |
+robustness | aim1_composition/output/connect_days.csv | comp1 |
+robustness | ascent_purpleair/mechanism/median_rule/output/kept_monitor_hours.rds | median |
+robustness | london/raw/QUANT_SensorSystems_hourly.csv | london |
+robustness | london/ascent_tables/ascent_daily.csv | london |")
+OPT <- c("common_model","small_particles","optical_calibration","robustness") # may be left out of a longer run: their released tables then stay as they are
 al <- unique(vapply(S,`[[`,"","stage")); fr <- sub("from=","",grep("^from=",a,value=TRUE)); sk <- sub("start=","",grep("^start=",a,value=TRUE)); named <- a[!grepl("^(start|from)=",a)]
 if(length(bad <- setdiff(c(fr,named),al))) stop("Unknown stage: ",paste(bad,collapse=", "),". Stages: ",paste(al,collapse=" "))
 w <- if(length(fr)) al[match(fr,al):length(al)] else if(length(named)) named else al

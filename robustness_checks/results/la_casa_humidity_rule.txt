@@ -1,0 +1,18 @@
+published result reproduced: 649 monitor-months
+   monitor hours with_rh with_outdoor               first                last kept_for_pm
+    <char> <int>   <int>        <int>              <POSc>              <POSc>      <lgcl>
+1:       A  9211    9211         9155 2022-12-16 01:00:00 2024-12-31 23:00:00        TRUE
+2:       C    88       0           88 2023-06-03 18:00:00 2023-06-07 20:00:00        TRUE
+3:       B   927     927          927 2023-07-20 23:00:00 2024-01-16 17:00:00        TRUE
+   monitor months first_month last_month failing first_failing max_false_saturation     min_r max_abs_median_difference
+    <char>  <int>      <char>     <char>   <int>        <char>                <num>     <num>                     <num>
+1:       A     21     2022-12    2024-12       0          <NA>                    0 0.9768277                 2.9223447
+2:       B      2     2023-08    2023-09       0          <NA>                    0 0.9950889                 0.5762606
+Empty data.table (0 rows and 7 cols): monitor,ym,hours,false_saturation,r,median_difference...
+hours with RH in monitor-months too short to test: 216 
+   monitor      ym     N
+    <char>  <char> <int>
+1:       B 2023-07    99
+2:       B 2023-10    65
+3:       B 2024-01    26
+4:       A 2024-08    26

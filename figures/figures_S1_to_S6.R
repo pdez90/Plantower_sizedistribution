@@ -1,4 +1,4 @@
-# Figures S1, S2, S3, S4 and S6 of the paper (version 7.2). Every value is read from existing output tables; no model is refitted.
+# Figures S1, S2, S3, S4 and S6 of the paper (version 7.9.2). Every value is read from existing output tables; no model is refitted.
 # Run in a folder holding the CSV files named below and pms5003_response.R:  LC_ALL=C.UTF-8 Rscript figures_S1_to_S6.R
 suppressMessages({library(data.table); library(ggplot2); library(grid)})
 source("pms5003_response.R")

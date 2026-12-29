@@ -1,7 +1,7 @@
 # Figures 2 and 3 of the paper: measurement bias, calibration and transfer across ASCENT, Manchester and London.
 # UK values are read from the result tables of the London and Manchester analyses.
-# ASCENT values are read from nested_refitted_intervals.csv (Figure 2) and transfer_scores.csv (Figure 3).
-suppressMessages({library(ggplot2); library(grid)})
+# ASCENT values are read from nested_refitted_intervals.csv (Figure 2), transfer_scores.csv and transfer_refitted_intervals.csv (Figure 3), JPL intervals from jpl_organic_scores.csv.
+suppressMessages({library(ggplot2); library(grid); library(patchwork)})
 args <- commandArgs(trailingOnly = TRUE)
 uk_dir <- if (length(args) >= 1) args[1] else "../london"
 out_dir <- if (length(args) >= 2) args[2] else "."
@@ -78,16 +78,32 @@ f5 <- f5[!(f5$kind == "EPA correction" & grepl("^ASCENT without|^Manchester to|^
 f5$target <- factor(f5$target, levels = rev(unique(c(us$target[1:6], ukp$target))))
 kl <- c("Local baseline (M1)", "Transferred, baseline (M1)", "Transferred, with composition (M3)", "EPA correction")
 f5$kind <- factor(f5$kind, levels = kl)
+f5$panel <- ifelse(grepl("^\\(A", f5$panel), "A", "B")
+# Change in MAE from adding composition (M3 minus M1), with 95% intervals that are already in the result files.
+# ASCENT and UK: models refitted in every resample of weeks. JPL: fitted model held fixed, the only interval in the results.
+ri <- read.csv(file.path(us_dir, "transfer_refitted_intervals.csv"), check.names = FALSE); ri <- ri[ri$set == "five stations" & ri$site %in% names(st), ]
+jp <- read.csv(file.path(us_dir, "jpl_organic_scores.csv"), check.names = FALSE); jp <- jp[jp$calibration == "Transferred" & jp$version == "Reported OM", ]
+ub <- rbind(tr[, c("case", "model", "dMAE", "lo", "hi")], au[, c("case", "model", "dMAE", "lo", "hi")]); ub <- ub[ub$model == "M3", ]; ub$case <- sub("LookRock", "Look Rock", ub$case); ub <- ub[ub$case %in% ukp$target, ]
+fx <- "95% CI, model held fixed"; rx <- "95% CI, models refitted"
+ch <- rbind(data.frame(target = unname(st[ri$site]), change = ri$change, lo = ri$change_lo, hi = ri$change_hi, interval = rx, panel = "A"),
+  data.frame(target = "JPL", change = -jp$cut, lo = -jp$hi, hi = -jp$lo, interval = fx, panel = "A"),
+  data.frame(target = ub$case, change = ub$dMAE, lo = ub$lo, hi = ub$hi, interval = rx, panel = "B"))
+ch$target <- factor(ch$target, levels = levels(f5$target)); ch$interval <- factor(ch$interval, levels = c(rx, fx))
+m <- function(k) f5$MAE[match(paste(ch$target, k), paste(f5$target, f5$kind))]
+stopifnot(nrow(ch) == 14, !anyDuplicated(ch$target), max(abs(ch$change - (m(kl[3]) - m(kl[2])))) < 1e-9)   # the changes are those of the plotted MAE
 write.csv(f5, file.path(out_dir, "figure_3_values.csv"), row.names = FALSE)
-p5 <- ggplot(f5, aes(MAE, target, colour = kind, shape = kind)) +
-  geom_point(size = 2.2, stroke = 0.8) +
-  facet_wrap(~panel, ncol = 1, scales = "free_y") +
-  scale_colour_manual(values = c("grey35", "black", "#C1440E", "#1F5A99")) +
-  scale_shape_manual(values = c(124, 16, 15, 2)) +
-  scale_x_continuous(limits = c(0.8, 4.9), breaks = 1:4) +
-  labs(x = "MAE (\u00b5g/m\u00b3)", y = NULL) + th +
-  theme(strip.background = element_blank(), strip.text = element_text(hjust = 0, size = 9),
-        panel.grid.major.y = element_line(colour = "grey92", linewidth = 0.3)) +
-  guides(colour = guide_legend(nrow = 2), shape = guide_legend(nrow = 2))
-ggsave(file.path(out_dir, "figure3.png"), p5, width = 7.2, height = 5.2, dpi = 400)
-
+write.csv(ch[order(ch$panel, -as.integer(ch$target)), ], file.path(out_dir, "figure_3_changes.csv"), row.names = FALSE)
+hd <- c(A = "(A) United States: developed at the other ASCENT stations", B = "(B) United Kingdom: developed at another site or at the primary ASCENT stations")
+gr <- theme(panel.grid.major.y = element_line(colour = "grey92", linewidth = 0.3), plot.title.position = "plot")
+kb <- c("M1, fitted locally", "M1, transferred", "M3, transferred", "EPA correction")   # short names for the legend
+left <- function(k) ggplot(f5[f5$panel == k, ], aes(MAE, target, colour = kind, shape = kind)) + geom_point(size = 2, stroke = 0.8) +
+  scale_colour_manual(values = setNames(c("grey35", "black", "#C1440E", "#1F5A99"), kl), limits = kl, labels = kb) + scale_shape_manual(values = setNames(c(124, 16, 15, 2), kl), limits = kl, labels = kb) +
+  scale_x_continuous(limits = c(0.8, 4.9), breaks = 1:4) + labs(x = if (k == "B") "MAE (\u00b5g/m\u00b3)" else NULL, y = NULL, title = hd[[k]]) + th + gr +
+  guides(colour = if (k == "B") guide_legend(nrow = 2) else "none", shape = if (k == "B") guide_legend(nrow = 2) else "none")
+right <- function(k) ggplot(ch[ch$panel == k, ], aes(change, target, linetype = interval, shape = interval)) + geom_vline(xintercept = 0, linetype = "dashed", linewidth = 0.3) +
+  geom_errorbarh(aes(xmin = lo, xmax = hi), height = 0, linewidth = 0.6, colour = "#C1440E", show.legend = TRUE) + geom_point(size = 1.5, colour = "#C1440E", fill = "white", show.legend = TRUE) +
+  scale_linetype_manual(values = setNames(c("solid", "21"), c(rx, fx)), limits = c(rx, fx)) + scale_shape_manual(values = setNames(c(15, 22), c(rx, fx)), limits = c(rx, fx)) +
+  scale_x_continuous(limits = c(-0.25, 2.05), breaks = c(0, 0.5, 1, 1.5, 2)) + labs(x = if (k == "B") "Change in MAE with composition,\nM3 \u2212 M1 (\u00b5g/m\u00b3)" else NULL, y = NULL) + th + gr +
+  theme(axis.text.y = element_blank(), axis.ticks.y = element_blank()) + guides(linetype = if (k == "B") guide_legend(nrow = 2) else "none", shape = if (k == "B") guide_legend(nrow = 2) else "none")
+p5 <- (left("A") + right("A") + left("B") + right("B")) + plot_layout(ncol = 2, widths = c(1.15, 1), heights = c(6, 8))
+ggsave(file.path(out_dir, "figure3.png"), p5, width = 7.2, height = 5.4, dpi = 400)

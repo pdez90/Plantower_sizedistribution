@@ -41,7 +41,7 @@ Some slow steps save their result and use it again later. A saved file is used o
 | Manchester (`manchester`) | Yes, from the hourly and daily tables | Yes, with the QUANT files (Zenodo) and the CEDA files (free account) | |
 | London (`london`), steps 1 to 4, 7 and 8 | | Yes, `london/run_all_london.R` fetches the Zenodo files | Steps 5 and 6 need the ASCENT stages |
 | ASCENT stations (`ascent`, `comp1`, `original`, `median`, `v3`, `comp2`, `optics`, `detection_humidity`) | | ASCENT and EPA files | PurpleAir hourly data and the sensor key. Some steps also use the JPL files |
-| The same physical model at every site (`common_model`), response to small particles (`small_particles`), optical response and calibration (`optical_calibration`) | | | Need the ASCENT stages |
+| The same physical model at every site (`common_model`), response to small particles (`small_particles`), optical response and calibration (`optical_calibration`), exploratory checks (`robustness`) | | | Need the ASCENT stages |
 | Figures 1 to 5, S7 and S8 (`figures_us_uk`) | Yes, from the summary tables | | The US part of the Figure 1 tables needs the ASCENT stages |
 | JPL (`jpl`, `limit`) and parts of `comp1`, `comp2`, `figure5`, `versions` | | The SPARTAN filter file alone, which is not enough | JPL instrument files |
 
@@ -73,15 +73,16 @@ The paper calls the main response function of the PMS5003 the default optical mo
 | common_model | The same model of the PMS5003 response fitted at Manchester, London and four ASCENT stations, and carried between them | `common_model/`, see `common_model/results_common_model.md` |
 | small_particles | Diameter at which the effective response to small particles falls by half, how well these data can recover it with realistic sizing errors, and the same test in dry hours | `small_particle_response/` |
 | optical_calibration | Whether optical responses that predict PurpleAir readings better also explain more of the bias or give a better calibration | `optical_response_to_calibration/` |
+| robustness | Exploratory checks of Section S21: longer resampling blocks, days outside the development data, signed error and RMSE, weather source at Manchester, retained days, screening of size data and humidity | `robustness_checks/` |
 | versions | PMS5003 version of each monitor, inferred from its particle counts | `sensor_versions/` |
 | figures_us_uk | Figures 1 to 5, S7 and S8. `refitted_intervals.R` collects the intervals of models M1 to M4 at every site | `figures_us_uk/` |
 | tables | Values of most tables of the Supporting Information (`tables/`) and Figures S1 to S6 (`figures/`) | `R/50`, `R/60` |
 
-`PAPER_NUMBERS.md` lists the file and the script behind every table and figure of the paper.
+`PAPER_NUMBERS.md` lists the file and the script behind every table and figure of the paper (version 7.9.2).
 
 Code that several scripts use is in its own file, which each script loads with `source()`. `R/refitted_rmse.R` gives the intervals in which all models are fitted again in every resample. In `aim1_composition/` these are `composition_data.R`, `matched_days.R`, `held_out_months.R`, `flexible_models_functions.R`, `flexible_models_setup.R`, `paper_setup.R`, `simulation.R` and `explain_calibrate_figure.R`. The first line of each shared file says which scripts use it.
 
-Plans written before the results were known are in `ascent_purpleair/mechanism/analysis_plan.md`, `ascent_optics_composition/plan.md`, `detection_limit_check/plan.md`, `figure5_check/plan_ambient_check.md`, `detection_humidity/plan.md`, `detection_humidity/plan_two_by_two.md`, `ascent_purpleair/rh_sensor_plan.md`, `ascent_purpleair/humidity_scenarios_plan.md`, `common_model/plan_common_model.md`, `small_particle_response/plan.md`, `optical_response_to_calibration/plan.md` and `table_mountain/plan.md`.
+Plans written before the results were known are in `ascent_purpleair/mechanism/analysis_plan.md`, `ascent_optics_composition/plan.md`, `detection_limit_check/plan.md`, `figure5_check/plan_ambient_check.md`, `detection_humidity/plan.md`, `detection_humidity/plan_two_by_two.md`, `ascent_purpleair/rh_sensor_plan.md`, `ascent_purpleair/humidity_scenarios_plan.md`, `common_model/plan_common_model.md`, `small_particle_response/plan.md`, `optical_response_to_calibration/plan.md`, `robustness_checks/plan.md` and `table_mountain/plan.md`.
 
 ## Website
 
@@ -111,7 +112,7 @@ PurpleAir monitors are named by codes (M001 and so on). `sensor_key.R` turns a c
 
 ## Humidity of the PurpleAir monitors
 
-Some PurpleAir humidity sensors drifted until they read 99 to 100% in dry air. `ascent_purpleair/scripts/rh_sensor_fix.R` leaves out a sensor from its first failing month. At Look Rock, where one of the two sensors failed and the other covers too few days, the humidity is calculated from the outdoor dew point and the temperature in the housing. The reported values stay in the column `pa_rh_reported`. `ascent_purpleair/output/humidity_factorial.csv` compares calibration with reported and corrected humidity. London and Manchester have their own checks in `london/`.
+Some PurpleAir humidity sensors drifted until they read 99 to 100% in dry air. `ascent_purpleair/scripts/rh_sensor_fix.R` leaves out a sensor from its first failing month. At Look Rock, where one of the two sensors failed and the other covers too few days, the humidity is calculated from the outdoor dew point and the temperature in the housing. The reported values stay in the column `pa_rh_reported`. `ascent_purpleair/output/humidity_factorial.csv` compares calibration with reported and corrected humidity. London and Manchester have their own checks in `london/`. `robustness_checks/8_la_casa_humidity.R` applies the same rule at Denver La Casa, where no sensor fails.
 
 ## Rebuilding the hourly size file
 

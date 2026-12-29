@@ -8,7 +8,7 @@ Every monitor within 350 m of a station, month by month (UTC), in months with at
 2. The correlation of the reading with the expected RH is below 0.8.
 3. The median difference from the expected RH is larger than 15 points.
 From its first failing month on, all readings of that sensor are left out: a drifting sensor does not recover.
-Queens College has no outdoor temperature nearby; its sensors were compared with outdoor RH only, and none is left out. Denver La Casa is checked with the same rule.
+Queens College has no outdoor temperature nearby; its sensors were compared with outdoor RH only, and none is left out. Denver La Casa is checked with the same rule. (Note of 29 December 2026: this check was first run on that day, in `robustness_checks/8_la_casa_humidity.R`. No sensor fails.)
 
 ## What replaces the readings
 - Where other monitors report in the same hours, the readings of the failed sensor are set to missing and the median of the others is used.
